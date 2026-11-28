@@ -12,7 +12,10 @@ of people.PERSON_TAGS; and people named twice in one tag.
 With --review, also lists things to check by hand: pairs of people whose
 names are near-matches, such as "Masahiko Sawada" and "Masahiko Sawasa";
 names that several people have; people whose Canonical name isn't how
-they've been writing it lately; and lines matching nothing in the data.
+they've been writing it lately; people whose URL-Name isn't made from
+their Canonical name, which may need a new one (keeping the old one
+after it, so links to it still work); and lines matching nothing in the
+data.
 A Distinct line in either stanza keeps a pair off the first two lists.
 
 Exits with status 1 if there are problems.
@@ -181,6 +184,12 @@ def review(p, observations):
             drift.append(f'   {pid!r} has written {name!r} {count} times in {"-".join(map(str, last))}')
     out.append(f'{len(drift)} people writing their name differently from Canonical lately:')
     out += sorted(drift)
+
+    renamed = [f'   {person.where}: {pid!r} has URL-Name {person.url_names[0]!r}'
+               for pid, person in p.persons.items()
+               if person.url_names and person.url_names[0] != people.url_name(person.name)]
+    out.append(f'{len(renamed)} URL-Names not made from the Canonical name:')
+    out += renamed
 
     stale = []
     for pid, person in p.persons.items():

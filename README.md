@@ -192,6 +192,7 @@ A row replaces every generated row for its commit. `kind` is one of:
 Canonical: Robert Haas <robertmhaas(at)gmail(dot)com>
 Alternate: Robert Hass <robertmhaas(at)gmail(dot)com>
 Alternate: Robert Haas <rhaas(at)postgresql(dot)org>
+URL-Name: robert-haas
 ```
 
 - `Canonical:` is the name and address to show the person by. It also
@@ -202,6 +203,10 @@ Alternate: Robert Haas <rhaas(at)postgresql(dot)org>
   person, so `check-people.py --review` stops suggesting them as a merge.
 - `Kind: none` marks something that isn't a person, such as a tool or a
   stray word.
+- `URL-Name:` is a stable name for the person in URLs. The first is the
+  current one; any after it are former ones, kept so that links to them
+  still work. No two people can share one, current or former. They go
+  at the end of the stanza.
 
 Addresses are written as in `data/mail/` (`(at)` and `(dot)`), or
 plainly.
@@ -210,6 +215,18 @@ plainly.
 mail, but it never merges, moves or removes anything. To merge two
 stanzas, move one's lines into the other. To split one, move lines out.
 To change how someone is shown, edit `Canonical:`.
+
+`update-people.py` also gives a URL-Name to everyone who, since 2016, has
+written at least 500 lines (counted either way) in a year or 1,000 in
+all, been credited for something other than authorship at least 10
+times in a year or 20 in all, or sent at least 100 messages to
+pgsql-hackers in a year or 200 in all. It makes the URL-Name from the
+Canonical name, accents folded, lowercased and hyphenated, and after
+that never changes it. If that name is taken, or the Canonical name has
+no ASCII form, it says so and leaves the choice to someone editing the
+file. When a Canonical name changes, `check-people.py --review` lists
+the person, so that a new URL-Name can be put first, keeping the old
+one after it.
 
 ## Files and scripts
 
@@ -224,10 +241,11 @@ To change how someone is shown, edit `Canonical:`.
 | `extract-commits.py`  | writes `data/commits/` and `data/tags/` from a PostgreSQL clone |
 | `classify-commits.py` | writes `data/line-adjustments/`: reverted and mechanical commits |
 | `extract-mail.py`     | writes `data/mail/` from the archive's mbox files         |
-| `update-people.py`    | adds new names and addresses to `people.txt`              |
+| `update-people.py`    | adds new names, addresses and URL-Names to `people.txt`   |
 | `fetch-contributors.py` | writes `data/recognized-contributors.tsv` from the website's Recognized Contributors page |
 | `commitdata.py`       | loads the commit data with the overrides applied          |
 | `people.py`           | loads `people.txt` and maps names and addresses to people |
+| `figures.py`          | counts each person's lines, commits, credits and messages by year |
 | `check-commits.py`    | reports problems with the commit data and overrides       |
 | `check-people.py`     | reports problems with `people.txt`; `--review` lists likely merges |
 | `export-db.py`        | writes everything as a PostgreSQL dump, with report views |

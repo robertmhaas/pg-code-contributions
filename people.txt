@@ -91,6 +91,7 @@ Canonical: Abhi Mehta <abhi15(dot)mehta(at)gmail(dot)com>
 
 Canonical: Abhijit Menon-Sen <ams(at)toroid(dot)org>
 Alternate: Abhijit Menon-Sen <ams(at)2ndquadrant(dot)com>
+URL-Name: abhijit-menon-sen
 
 Canonical: Abhiman Panwar <abhimanpanwar6(at)gmail(dot)com>
 
@@ -246,6 +247,7 @@ Canonical: Ajay Patel <mailajaypatel(at)gmail(dot)com>
 Canonical: AJG <ayden(at)gera(dot)co(dot)nz>
 
 Canonical: Ajin Cherian <itsajin(at)gmail(dot)com>
+URL-Name: ajin-cherian
 
 Canonical: Ajit Awekar <ajitpostgres(at)gmail(dot)com>
 Alternate: Ajit Awekar <ajit(dot)awekar(at)enterprisedb(dot)com>
@@ -265,6 +267,7 @@ Canonical: Akshat Jaimini <destrex271(at)gmail(dot)com>
 Alternate: Akshat Jaimini <akshatjpostgresql(at)gmail(dot)com>
 
 Canonical: Akshay Joshi <akshay(dot)joshi(at)enterprisedb(dot)com>
+URL-Name: akshay-joshi
 
 Canonical: Alaa Attya <alaa(dot)attya91(at)gmail(dot)com>
 
@@ -309,6 +312,7 @@ Alternate: Aleksander Alekseeev <a(dot)alekseev(at)postgrespro(dot)ru>
 Alternate: Aleksander Alekseev <afiskon(at)gmail(dot)com>
 Alternate: Aleksander Alekseev <aleksander(at)timescale(dot)com>
 Alternate: Alexander Alekseev
+URL-Name: aleksander-alekseev
 
 Canonical: Aleksandr Parfenov <a(dot)parfenov(at)postgrespro(dot)ru>
 Alternate: Aleksandr Parfenov <asp437(at)gmail(dot)com>
@@ -329,6 +333,7 @@ Canonical: Alena Rybakina <a(dot)rybakina(at)postgrespro(dot)ru>
 Alternate: a.rybakina <a(dot)rybakina(at)postgrespro(dot)ru>
 Alternate: Алена Рыбакина <lena(dot)ribackina(at)yandex(dot)ru>
 Alternate: Alena Rybakina <lena(dot)ribackina(at)yandex(dot)ru>
+URL-Name: alena-rybakina
 
 Canonical: Alena Vinter <dlaaren8(at)gmail(dot)com>
 Alternate: D Laaren <dlaaren8(at)gmail(dot)com>
@@ -401,6 +406,7 @@ Alternate: Alexander Korotkov <a(dot)korotkov(at)postgrespro(dot)ru>
 Alternate: Alexander Korortkov
 Alternate: Alexandex Korotkov
 Alternate: Alexander Korotkov <akorotkov(at)postgresql(dot)org>
+URL-Name: alexander-korotkov
 
 # Handles, with the person they belong to.
 Canonical: Alexander Kozhemyakin <a(dot)kozhemyakin(at)postgrespro(dot)ru>
@@ -417,16 +423,19 @@ Canonical: Alexander Kuzmenkov <akuzmenkov(at)timescale(dot)com>
 Alternate: Alexander Kumenkov <a(dot)kuzmenkov(at)postgrespro(dot)ru>
 Alternate: Alexander Kuzmenkov <a(dot)kuzmenkov(at)postgrespro(dot)ru>
 Alternate: Alexander Kuzmenkov <akuzmenkov(at)tigerdata(dot)com>
+URL-Name: alexander-kuzmenkov
 
 Canonical: Alexander Kuznetsov <kuznetsovam(at)altlinux(dot)org>
 
 Canonical: Alexander Lakhin <exclusion(at)gmail(dot)com>
 Alternate: Alexander Lakhin <a(dot)lakhin(at)postgrespro(dot)ru>
 Alternate: Alexander Law <exclusion(at)gmail(dot)com>
+URL-Name: alexander-lakhin
 
 Canonical: Alexander Lakhin as per buildfarm
 
 Canonical: Alexander Lebedev
+URL-Name: alexander-lebedev
 
 Canonical: Alexander Levsha <outcastatsabre(at)gmail(dot)com>
 
@@ -438,6 +447,7 @@ Canonical: Alexander Ostrow <aj(at)epcylon(dot)com>
 
 Canonical: Alexander Pyhalov <a(dot)pyhalov(at)postgrespro(dot)ru>
 Alternate: Alexander Pyhalov <a(dot)yhalov(at)postgrespro(dot)ru>
+URL-Name: alexander-pyhalov
 
 Canonical: Alexander Shulgin
 
@@ -460,6 +470,7 @@ Canonical: Alexandre Arruda <adaldeia(at)gmail(dot)com>
 
 Canonical: Alexandre Felipe <alexandre(dot)felipe(at)tpro(dot)io>
 Alternate: Alexandre Felipe <o(dot)alexandre(dot)felipe(at)gmail(dot)com>
+URL-Name: alexandre-felipe
 
 Canonical: Alexandre Garcia
 
@@ -471,6 +482,7 @@ Alternate: Alexey Bashtanov <alexey(at)brandwatch(dot)com>
 Canonical: Alexey Borzov <borz_off(at)cs(dot)msu(dot)su>
 
 Canonical: Alexey Chernyshov <a(dot)chernyshov(at)postgrespro(dot)ru>
+URL-Name: alexey-chernyshov
 
 Canonical: Alexey Dvoichenkov <alexey(at)hyperplane(dot)net>
 
@@ -479,12 +491,14 @@ Canonical: Alexey Ermakov
 Canonical: Alexey Gordeev <goa(at)arenadata(dot)io>
 
 Canonical: Alexey Grishchenko <agrishchenko(at)pivotal(dot)io>
+URL-Name: alexey-grishchenko
 
 Canonical: Alexey Klyukin <alexk(at)commandprompt(dot)com>
 
 Canonical: Alexey Kondratov <a(dot)kondratov(at)postgrespro(dot)ru>
 Alternate: Alexey Kondratov <kondratov(dot)aleksey(at)gmail(dot)com>
 Alternate: Alex K <kondratov(dot)aleksey(at)gmail(dot)com>
+URL-Name: alexey-kondratov
 
 Canonical: Alexey Kryuchkov <alexey(dot)kruchkov(at)gmail(dot)com>
 
@@ -549,6 +563,7 @@ Alternate: Alvaro Herrera <alvherre(at)postgresql(dot)org>
 Alternate: Alvaro Herrera from 2ndQuadrant <alvherre(at)postgresql(dot)org>
 Alternate: Alvaro Herrera from 2ndQuadrant <alvherre(at)alvh(dot)no-ip(dot)org>
 Alternate: Alvaro Herrera <alvaro(dot)herrera(at)2ndquadrant(dot)com>
+URL-Name: alvaro-herrera
 
 Canonical: Álvaro Rodríguez <alvaro(at)datadoghq(dot)com>
 Alternate: Álvaro Rodríguez <alvarorodriguez(dot)garcia(at)datadoghq(dot)com>
@@ -583,16 +598,19 @@ Alternate: Amit Kamila
 Alternate: Amita Kapila
 Alternate: Anit Kapila
 Alternate: Amit Kapila <akapila(at)postgresql(dot)org>
+URL-Name: amit-kapila
 
 # Misspellings and variant spellings in commit messages.
 Canonical: Amit Khandekar <amitdkhan(dot)pg(at)gmail(dot)com>
 Alternate: Amit Khandekar <amit(dot)khandekar(at)enterprisedb(dot)com>
 Alternate: Amit Khendekar
+URL-Name: amit-khandekar
 
 Canonical: Amit Langote <amitlangote09(at)gmail(dot)com>
 Alternate: Amit Langote <langote_amit_f8(at)lab(dot)ntt(dot)co(dot)jp>
 Alternate: Amit Langote <amitlan(at)postgresql(dot)org>
 Alternate: Amit Langote Discussion: <amitlangote09(at)gmail(dot)com>
+URL-Name: amit-langote
 
 Canonical: Amit Langote and
 
@@ -607,6 +625,7 @@ Canonical: <ampxbo=m35hch1g4vg=krj0-77fojcvdrdivf5ksoadog-lvkq(at)mail(dot)gmail
 Canonical: Amul Sul <sulamul(at)gmail(dot)com>
 Alternate: amul sul <sul_amul(at)yahoo(dot)co(dot)in>
 Alternate: Amul Sul <amul(dot)sul(at)enterprisedb(dot)com>
+URL-Name: amul-sul
 
 # Known only by a handle, or an organization with a one-word name.
 Canonical: amutu
@@ -633,6 +652,7 @@ Canonical: Anas-ur-Rasheed Khan <annicheez(at)gmail(dot)com>
 
 Canonical: Anastasia Lubennikova <lubennikovaav(at)gmail(dot)com>
 Alternate: Anastasia Lubennikova <a(dot)lubennikova(at)postgrespro(dot)ru>
+URL-Name: anastasia-lubennikova
 
 Canonical: Anatoliy Kraev <anatoliy(dot)kraev(at)tantorlabs(dot)ru>
 Alternate: Анатолий Олегович Краев <anatoliy(dot)kraev(at)tantorlabs(dot)ru>
@@ -684,6 +704,7 @@ Canonical: Andreas Grob
 Canonical: Andreas Joseph Krogh <andreas(at)visena(dot)com>
 
 Canonical: Andreas Karlsson <andreas(at)proxel(dot)se>
+URL-Name: andreas-karlsson
 
 Canonical: Andreas Kretschmer <andreas(at)a-kretschmer(dot)de>
 Alternate: Andreas Kretschmer <akretschmer(at)spamfence(dot)net>
@@ -703,6 +724,7 @@ Canonical: Andrei Lepikhov <lepihov(at)gmail(dot)com>
 Alternate: Lepikhov Andrei <lepikhov(at)fastmail(dot)com>
 Alternate: Andrey Lepikhov <a(dot)lepikhov(at)postgrespro(dot)ru>
 Alternate: Andrei Lepikhov <a(dot)lepikhov(at)postgrespro(dot)ru>
+URL-Name: andrei-lepikhov
 
 Canonical: Andrei Matei <andreimatei1(at)gmail(dot)com>
 
@@ -710,9 +732,11 @@ Canonical: Andrei Yahorau
 
 Canonical: Andrei Zubkov <zubkov(at)moonset(dot)ru>
 Alternate: Андрей Зубков <zubkov(at)moonset(dot)ru>
+URL-Name: andrei-zubkov
 
 Canonical: Andres Freund <andres(at)anarazel(dot)de>
 Alternate: Andres Freund <andres(at)citusdata(dot)com>
+URL-Name: andres-freund
 
 Canonical: Andres Taylor <andres(at)taylor(dot)se>
 
@@ -735,6 +759,7 @@ Canonical: Andrew Chen <chenopis(at)google(dot)com>
 Canonical: Andrew Dunstan <andrew(at)dunslane(dot)net>
 Alternate: Andrew Dunstan <adunstan(at)postgresql(dot)org>
 Alternate: Andrew Dunstan <andrew(dot)dunstan(at)2ndquadrant(dot)com>
+URL-Name: andrew-dunstan
 
 Canonical: Andrew Farries <andrew(dot)farries(at)xata(dot)io>
 
@@ -742,6 +767,7 @@ Canonical: Andrew Fletcher
 
 Canonical: Andrew Gierth <andrew(at)tao11(dot)riddles(dot)org(dot)uk>
 Alternate: Andrew Gierth <rhodiumtoad(at)postgresql(dot)org>
+URL-Name: andrew-gierth
 
 Canonical: Andrew Grillet <andrew(at)grillet(dot)co(dot)uk>
 
@@ -776,6 +802,7 @@ Alternate: Andrey Borodin <x4m(at)double(dot)cloud>
 Alternate: Andrey Borodin <amborodin86(at)gmail(dot)com>
 Alternate: Andrey Borodin <amborodin(at)acm(dot)org>
 Alternate: Andrei Borodin <x4mmm(at)yandex-team(dot)ru>
+URL-Name: andrey-borodin
 
 Canonical: Andrey Chernyy <andrey(dot)cherny(at)tantorlabs(dot)com>
 
@@ -795,6 +822,7 @@ Canonical: Andrey Krasichkov <buglloc(at)yandex-team(dot)ru>
 Canonical: Andrey Lizenko
 
 Canonical: Andrey Rachitskiy <pl0h0yp1(at)gmail(dot)com>
+URL-Name: andrey-rachitskiy
 
 Canonical: Andrey Rudometov <unlimitedhikari(at)gmail(dot)com>
 
@@ -827,6 +855,7 @@ Canonical: andy andy <brookline(dot)andy(at)gmail(dot)com>
 Canonical: Andy Fan <zhihuifan1213(at)163(dot)com>
 Alternate: Alex <zhihui(dot)fan1213(at)gmail(dot)com>
 Alternate: Andy Fan <zhihui(dot)fan1213(at)gmail(dot)com>
+URL-Name: andy-fan
 
 Canonical: Andy Grundman <andyg(at)activestate(dot)com>
 
@@ -876,9 +905,11 @@ Canonical: Ante Krešić <ante(at)tigerdata(dot)com>
 
 Canonical: Anthonin Bonnefoy <anthonin(dot)bonnefoy(at)datadoghq(dot)com>
 Alternate: Anthonin Bonnefoy <anthonin(dot)bonnefoy(at)gmail(dot)com>
+URL-Name: anthonin-bonnefoy
 
 Canonical: Anthony Bykov <a(dot)bykov(at)postgrespro(dot)ru>
 Alternate: anthony <a(dot)bykov(at)postgrespro(dot)ru>
+URL-Name: anthony-bykov
 
 Canonical: Anthony Communier <anthony(dot)communier(at)gmail(dot)com>
 
@@ -898,6 +929,7 @@ Canonical: Anthony Roberts <anthony(dot)roberts(at)linaro(dot)org>
 Canonical: Anthony Sotolongo <asotolongo(at)gmail(dot)com>
 
 Canonical: Anthropic OSS program
+URL-Name: anthropic-oss-program
 
 Canonical: Anthropic Research
 
@@ -923,6 +955,7 @@ Canonical: Anton Shmigirilov <a(dot)shmigirilov(at)postgrespro(dot)ru>
 Canonical: Anton Voloshin <a(dot)voloshin(at)postgrespro(dot)ru>
 
 Canonical: Antonin Houska <ah(at)cybertec(dot)at>
+URL-Name: antonin-houska
 
 Canonical: Antonio Belloni <antonio(dot)belloni(at)gmail(dot)com>
 Alternate: Antonio Belloni <abelloni(at)rioservice(dot)com>
@@ -1004,6 +1037,7 @@ Alternate: Artur Zakirov <a(dot)zakirov(at)postgrespro(dot)ru>
 Alternate: Arthur Zakirov <a(dot)zakirov(at)postgrespro(dot)ru>
 Alternate: Artur Zakirov <zaartur(at)gmail(dot)com>
 Alternate: Artur Zakirov <artur(dot)zakirov(at)adjust(dot)com>
+URL-Name: arthur-zakirov
 
 Canonical: Artur Formella <artur(dot)formella3(at)gmail(dot)com>
 
@@ -1036,8 +1070,10 @@ Canonical: Ashutosh Bapat <ashutosh(dot)bapat(dot)oss(at)gmail(dot)com>
 Alternate: Ashutosh Bapat <ashutosh(dot)bapat(at)enterprisedb(dot)com>
 Alternate: Ashtosh Bapat
 Alternate: Ashutosh Bapat <ashutosh(dot)bapat(at)2ndquadrant(dot)com>
+URL-Name: ashutosh-bapat
 
 Canonical: Ashutosh Sharma <ashu(dot)coek88(at)gmail(dot)com>
+URL-Name: ashutosh-sharma
 
 Canonical: Ashwin Agrawal <ashwinstar(at)gmail(dot)com>
 Alternate: Ashwin Agrawal <aagrawal(at)pivotal(dot)io>
@@ -1079,6 +1115,7 @@ Alternate: Atsushi Torikoshi <atorik(at)gmail(dot)com>
 Alternate: torikoshia <torikoshia(at)oss(dot)nttdata(dot)com>
 Alternate: torikoshia
 Alternate: Atsushi Torikoshi <torikoshia(dot)tech(at)gmail(dot)com>
+URL-Name: atsushi-torikoshi
 
 Canonical: Attila Soki <pgsql(at)attilasoki(dot)com>
 
@@ -1110,12 +1147,14 @@ Canonical: <axykon(at)gmail(dot)com>
 Canonical: Aya Iwata <iwata(dot)aya(at)fujitsu(dot)com>
 Alternate: Aya Iwata <iwata(dot)aya(at)jp(dot)fujitsu(dot)com>
 Alternate: 岩田 彩 Aya Iwata <iwata(dot)aya(at)fujitsu(dot)com>
+URL-Name: aya-iwata
 
 Canonical: <ayahorau(at)ibagroup(dot)eu>
 
 Canonical: Ayaki Tachikake
 
 Canonical: Ayush Tiwari <ayushtiwari(dot)slg01(at)gmail(dot)com>
+URL-Name: ayush-tiwari
 
 Canonical: Ayush Vatsa <ayushvatsa1810(at)gmail(dot)com>
 
@@ -1176,6 +1215,7 @@ Canonical: Bear Giles <bgiles(at)coyotesong(dot)com>
 Canonical: Beena Emerson <mbeena(dot)emerson(at)gmail(dot)com>
 Alternate: Beena Emerson <memissemerson(at)gmail(dot)com>
 Alternate: MBeena Emerson <mbeena(dot)emerson(at)gmail(dot)com>
+URL-Name: beena-emerson
 
 Canonical: Ben Cornett
 
@@ -1230,6 +1270,7 @@ Canonical: Berend Tober <btober(at)computer(dot)org>
 
 Canonical: Bernd Helmle <mailings(at)oopsware(dot)de>
 Alternate: Bernd Helmle <bernd(dot)helmle(at)oopsware(dot)de>
+URL-Name: bernd-helmle
 
 Canonical: Bernd Reiß <bd_reiss(at)gmx(dot)at>
 
@@ -1246,6 +1287,7 @@ Canonical: Bert Scalzo <bertscalzo2(at)gmail(dot)com>
 Canonical: Bertrand Drouvot <bertranddrouvot(dot)pg(at)gmail(dot)com>
 Alternate: Bertrand DROUVOT <bdrouvot(at)gmail(dot)com>
 Alternate: Bertrand Drouvot <bdrouvot(at)amazon(dot)com>
+URL-Name: bertrand-drouvot
 
 Canonical: best xmg <bestxmg(at)gmail(dot)com>
 
@@ -1255,6 +1297,7 @@ Canonical: BharatDB <bharatdbpg(at)gmail(dot)com>
 
 Canonical: Bharath Rupireddy <bharath(dot)rupireddyforpostgres(at)gmail(dot)com>
 Alternate: Bharath Rupireddy <bharath(dot)rupireddy(at)enterprisedb(dot)com>
+URL-Name: bharath-rupireddy
 
 Canonical: Bhushan Uparkar <bhushan(dot)uparkar(at)gmail(dot)com>
 
@@ -1369,10 +1412,12 @@ Canonical: Brandon Tat <brandontat6(at)gmail(dot)com>
 
 Canonical: Brandur Leach <brandur(at)mutelight(dot)org>
 Alternate: Brandur <brandur(at)mutelight(dot)org>
+URL-Name: brandur-leach
 
 Canonical: Brar Piening <brar(at)gmx(dot)de>
 Alternate: Brar Piening <lists(at)piening(dot)info>
 Alternate: brar <brar(at)gmx(dot)de>
+URL-Name: brar-piening
 
 Canonical: Braulio Fdo Gonzalez <brauliofg(at)gmail(dot)com>
 
@@ -1418,6 +1463,7 @@ Canonical: Bruce Momjian <bruce(at)momjian(dot)us>
 Alternate: Bruce Momjian *EXTERN* <bruce(at)momjian(dot)us>
 Alternate: *EXTERN* <bruce(at)momjian(dot)us>
 Alternate: Bruce Momjian <bruce(dot)momjian(at)enterprisedb(dot)com>
+URL-Name: bruce-momjian
 
 Canonical: Bruno Bonfils <asyd(at)asyd(dot)net>
 
@@ -1430,6 +1476,7 @@ Canonical: Bruno Wolff III <bruno(at)wolff(dot)to>
 Canonical: Bryan Fox <bryfox(at)gmail(dot)com>
 
 Canonical: Bryan Green <dbryan(dot)green(at)gmail(dot)com>
+URL-Name: bryan-green
 
 Canonical: Bryan Henderson
 
@@ -1551,6 +1598,7 @@ Alternate: Chang Wei 昌維 <changwei1006(at)gmail(dot)com>
 
 Canonical: ChangAo Chen <cca5507(at)qq(dot)com>
 Alternate: cca5507 <cca5507(at)qq(dot)com>
+URL-Name: changao-chen
 
 # Not people: tools, services, and words in credit lines that aren't names.
 # AI tools are tools: their credits stay in the tags, but count for no one.
@@ -1568,12 +1616,14 @@ Canonical: Chao Li <li(dot)evan(dot)chao(at)gmail(dot)com>
 Alternate: Chao Li <lic(at)highgo(dot)com>
 Alternate: 厉超 <lic(at)highgo(dot)com>
 Alternate: Chao Li <1356863904(at)qq(dot)com>
+URL-Name: chao-li
 
 Canonical: Chap Flackman
 
 Canonical: Chapman Flack <jcflack(at)acm(dot)org>
 Alternate: J Chapman Flack <jflack(at)math(dot)purdue(dot)edu>
 Alternate: Chapman Flack <chap(at)anastigmatix(dot)net>
+URL-Name: chapman-flack
 
 Canonical: Charan K <charank9223(at)gmail(dot)com>
 
@@ -1604,6 +1654,7 @@ Canonical: Chengchao Yu <chengyu(at)microsoft(dot)com>
 # Misspellings and variant spellings in commit messages.
 Canonical: Chengpeng Yan <chengpeng_yan(at)outlook(dot)com>
 Alternate: Yan Chengpen
+URL-Name: chengpeng-yan
 
 Canonical: ChengWen Wu <drec(dot)wu(at)foxmail(dot)com>
 Alternate: 清浅 <drec(dot)wu(at)foxmail(dot)com>
@@ -1684,11 +1735,13 @@ Canonical: Christoph Berg <myon(at)debian(dot)org>
 Alternate: Christoph Berg <christoph(dot)berg(at)credativ(dot)de>
 Alternate: Christopher Berg
 Alternate: Christoph Berg <cb(at)df7cb(dot)de>
+URL-Name: christoph-berg
 
 Canonical: Christoph Dreis <christoph(dot)dreis(at)freenet(dot)de>
 
 Canonical: Christoph Heiss <christoph(dot)heiss(at)cybertec(dot)at>
 Alternate: Christoph Heiss <christoph(at)c8h4(dot)io>
+URL-Name: christoph-heiss
 
 Canonical: Christoph Moench-Tegeder <cmt(at)burggraben(dot)net>
 
@@ -1738,6 +1791,7 @@ Canonical: Claude Code
 Kind: none
 
 Canonical: Claudio Freire <klaussfreire(at)gmail(dot)com>
+URL-Name: claudio-freire
 
 Canonical: <claytonjsalem(at)gmail(dot)com>
 
@@ -1783,6 +1837,7 @@ Canonical: Constantin S. Pan <kvapen(at)gmail(dot)com>
 Canonical: Core Studios Inc. <corestudiosinc(at)gmail(dot)com>
 
 Canonical: Corey Huinker <corey(dot)huinker(at)gmail(dot)com>
+URL-Name: corey-huinker
 
 # Not people: tools, services, and words in credit lines that aren't names.
 # AI tools are tools: their credits stay in the tags, but count for no one.
@@ -1801,6 +1856,7 @@ Alternate: Craig Ringer <craig(at)2ndquadrant(dot)com>
 Alternate: craig.ringer <craig(dot)ringer(at)2ndquadrant(dot)com>
 Alternate: Craig Ringer <ringerc(at)ringerc(dot)id(dot)au>
 Alternate: Craig Ringer <craig(dot)ringer(at)2ndquadrant(dot)com>
+URL-Name: craig-ringer
 
 Canonical: crbenesch <chris(at)beneschtech(dot)com>
 
@@ -1834,8 +1890,10 @@ Alternate: CharSyam <charsyam(at)gmail(dot)com>
 Alternate: CharSyam
 
 Canonical: Dag Lem <dag(at)nimrod(dot)no>
+URL-Name: dag-lem
 
 Canonical: Dagfinn Ilmari Mannsåker <ilmari(at)ilmari(dot)org>
+URL-Name: dagfinn-ilmari-mannsaker
 
 Canonical: Daisuke Higuchi <higuchi(dot)daisuke11(at)gmail(dot)com>
 Alternate: Daisuke Higuchi <higuchi(dot)daisuke(at)jp(dot)fujitsu(dot)com>
@@ -1903,6 +1961,7 @@ Alternate: Daniel Dustafsson
 Alternate: Daniel Gustafs <daniel(at)yesql(dot)se>
 Alternate: Daniel Gustafsson <dgustafsson(at)postgresql(dot)org>
 Alternate: Daniel Gustafsson < <daniel(at)yesql(dot)sea>
+URL-Name: daniel-gustafsson
 
 Canonical: Daniel Gustafsson and
 
@@ -1921,6 +1980,7 @@ Canonical: Daniel Schreiber <daniel(dot)schreiber(at)hrz(dot)tu-chemnitz(dot)de>
 Canonical: Daniel Shelepanov <deniel1495(at)mail(dot)ru>
 
 Canonical: Daniel Vérité <daniel(at)manitou-mail(dot)org>
+URL-Name: daniel-verite
 
 Canonical: Daniel Watzinger <daniel(dot)watzinger(at)gmail(dot)com>
 
@@ -1942,6 +2002,7 @@ Canonical: Daniele Varrazzo <daniele(dot)varrazzo(at)gmail(dot)com>
 Canonical: Daniil Anisimov
 
 Canonical: Daniil Davydov <3danissimo(at)gmail(dot)com>
+URL-Name: daniil-davydov
 
 Canonical: Daniil Zakhlystov <usernamedt(at)nebius(dot)com>
 Alternate: Daniil Zakhlystov <usernamedt(at)yandex-team(dot)ru>
@@ -1986,9 +2047,11 @@ Canonical: Dave Cramer <davecramer(at)gmail(dot)com>
 Alternate: Dave Cramer <pg(at)fastcrypt(dot)com>
 Alternate: Dave Cramer <davecramer(at)postgres(dot)rocks>
 Alternate: Dave Crammer
+URL-Name: dave-cramer
 
 Canonical: Dave Page <dpage(at)pgadmin(dot)org>
 Alternate: Dave Page <dpage(at)postgresql(dot)org>
+URL-Name: dave-page
 
 Canonical: Dave Sharpe <dave(dot)sharpe(at)lzlabs(dot)com>
 
@@ -2006,19 +2069,24 @@ Canonical: David Christensen <david(at)pgguru(dot)net>
 Alternate: David Christensen <david(at)endpoint(dot)com>
 Alternate: David Christensen <david(dot)christensen(at)crunchydata(dot)com>
 Alternate: David Christensen <david+pg(at)pgguru(dot)net>
+URL-Name: david-christensen
 
 Canonical: David Cook <divergentdave(at)gmail(dot)com>
 
 Canonical: David E. Wheeler <david(at)justatheory(dot)com>
+URL-Name: david-e-wheeler
 
 Canonical: David Fetter <david(at)fetter(dot)org>
+URL-Name: david-fetter
 
 Canonical: David Fiedler <david(dot)fido(dot)fiedler(at)gmail(dot)com>
 
 Canonical: David G. Johnston <david(dot)g(dot)johnston(at)gmail(dot)com>
+URL-Name: david-g-johnston
 
 Canonical: David Geier <geidav(dot)pg(at)gmail(dot)com>
 Alternate: David Geier <david(at)swarm64(dot)com>
+URL-Name: david-geier
 
 Canonical: David Gershuni <dgershun(at)cs(dot)cmu(dot)edu>
 
@@ -2059,12 +2127,14 @@ Canonical: David Pirotte <dpirotte(at)gmail(dot)com>
 
 Canonical: David Rader <davidr(at)openscg(dot)com>
 Alternate: David Rader <david(dot)rader(at)gmail(dot)com>
+URL-Name: david-rader
 
 Canonical: David Rowley <dgrowleyml(at)gmail(dot)com>
 Alternate: David Rowley <david(dot)rowley(at)2ndquadrant(dot)com>
 Alternate: David Rowley <dgrowley(at)gmail(dot)com>
 Alternate: David Rowley <drowley(at)postgresql(dot)org>
 Alternate: David Rowley <drowleyml(at)gmail(dot)com>
+URL-Name: david-rowley
 
 Canonical: David Shorten <shortenda(at)gmail(dot)com>
 
@@ -2072,6 +2142,7 @@ Canonical: David Shorten <shortenda(at)gmail(dot)com>
 Canonical: David Steele <david(at)pgbackrest(dot)org>
 Alternate: David Steele <david(at)pgmasters(dot)net>
 Alternate: David Steel
+URL-Name: david-steele
 
 Canonical: David Turoň <david(dot)turon(at)linuxbox(dot)cz>
 
@@ -2106,6 +2177,7 @@ Canonical: Dean <ds(dot)blue797(at)gmail(dot)com>
 Canonical: Dean Gibson <postgresql(at)mailpen(dot)com>
 
 Canonical: Dean Rasheed <dean(dot)a(dot)rasheed(at)gmail(dot)com>
+URL-Name: dean-rasheed
 
 Canonical: death lock
 
@@ -2207,6 +2279,7 @@ Canonical: <digitaldog4(at)gmail(dot)com>
 Canonical: Dilip Kumar <dilipbalaut(at)gmail(dot)com>
 Alternate: Dilip Kumar <dilip(dot)kumar(at)enterprisedb(dot)com>
 Alternate: Dilip Kumar <dilipkumarb(at)google(dot)com>
+URL-Name: dilip-kumar
 
 Canonical: Dilshod Urazov <urazofficial(at)gmail(dot)com>
 
@@ -2243,6 +2316,7 @@ Alternate: dipesh <ddipeshdan(at)gmail(dot)com>
 Canonical: Dipesh Dhameliya <dipeshdhameliya125(at)gmail(dot)com>
 
 Canonical: Dipesh Pandit <dipesh(dot)pandit(at)gmail(dot)com>
+URL-Name: dipesh-pandit
 
 Canonical: Dirk Rudolph <dirk(dot)rudolph(at)netcentric(dot)biz>
 
@@ -2271,6 +2345,7 @@ Canonical: Dmitry Dolgov <9erthalion6(at)gmail(dot)com>
 Alternate: Dimitri Dolgov
 Alternate: Dimitri Golgov
 Alternate: Dimitry Dolgov <9erthalion6(at)gmail(dot)com>
+URL-Name: dmitry-dolgov
 
 Canonical: Dmitry Fedin <dmitry(dot)fedin(at)gmail(dot)com>
 
@@ -2287,6 +2362,7 @@ Canonical: Dmitry K. <coder1994(at)gmail(dot)com>
 Canonical: Dmitry Koterov <dmitry(dot)koterov(at)gmail(dot)com>
 
 Canonical: Dmitry Koval <d(dot)koval(at)postgrespro(dot)ru>
+URL-Name: dmitry-koval
 
 Canonical: Dmitry Kovalenko <d(dot)kovalenko(at)postgrespro(dot)ru>
 
@@ -2358,6 +2434,7 @@ Canonical: Donald Shtjefni <dnld(dot)sht(at)gmail(dot)com>
 Canonical: Dong Wook Lee <sh95119(at)gmail(dot)com>
 Alternate: 이동욱 <sh95119(at)gmail(dot)com>
 Alternate: sh95119 <sh95119(at)gmail(dot)com>
+URL-Name: dong-wook-lee
 
 Canonical: Donghang Lin <donghanglin(at)gmail(dot)com>
 Alternate: Donghang Lin <donghang(dot)lin(at)servicenow(dot)com>
@@ -2423,6 +2500,7 @@ Canonical: Ed Morley
 Canonical: Edgy Hacker <edgy(dot)hacker(at)gmail(dot)com>
 
 Canonical: Edmund Horner <ejrh00(at)gmail(dot)com>
+URL-Name: edmund-horner
 
 Canonical: Edmund Mergl
 
@@ -2504,6 +2582,7 @@ Canonical: Emmanuel Touzery <emmanuel(dot)touzery(at)plandela(dot)si>
 Canonical: <emorgunov(at)mail(dot)ru>
 
 Canonical: Emre Hasegeli <emre(at)hasegeli(dot)com>
+URL-Name: emre-hasegeli
 
 Canonical: Emrul <emrul(at)emrul(dot)com>
 
@@ -2551,11 +2630,13 @@ Alternate: Erik Nordström <erik(at)tigerdata(dot)com>
 
 Canonical: Erik Rijkers <er(at)xs4all(dot)nl>
 Alternate: Erikjan Rijkers <er(at)xs4all(dot)nl>
+URL-Name: erik-rijkers
 
 Canonical: Erik Sjoblom <sjoblom65(at)gmail(dot)com>
 
 Canonical: Erik Wienhold <ewie(at)ewie(dot)name>
 Alternate: Erik Wienhold <ewie(at)mailbox(dot)org>
+URL-Name: erik-wienhold
 
 Canonical: Erki Eessaar <erki(dot)eessaar(at)taltech(dot)ee>
 
@@ -2592,6 +2673,7 @@ Canonical: Etienne LAFARGE
 Canonical: Etsuro Fujita <etsuro(dot)fujita(at)gmail(dot)com>
 Alternate: Etsuro Fujita <fujita(dot)etsuro(at)lab(dot)ntt(dot)co(dot)jp>
 Alternate: Etsuro Fujita <efujita(at)postgresql(dot)org>
+URL-Name: etsuro-fujita
 
 Canonical: Eugen Konkov <kes-kes(at)yandex(dot)ru>
 Alternate: KES <kes-kes(at)yandex(dot)ru>
@@ -2602,6 +2684,7 @@ Canonical: Euler Taveira <euler(at)eulerto(dot)com>
 Alternate: Euler Taveira <euler(at)timbira(dot)com(dot)br>
 Alternate: Euler Taveira <euler(dot)taveira(at)2ndquadrant(dot)com>
 Alternate: Euler Taveira <euler(dot)taveira(at)enterprisedb(dot)com>
+URL-Name: euler-taveira
 
 Canonical: Euler Taveira de Oliveira <euler(at)timbira(dot)com>
 
@@ -2651,6 +2734,7 @@ Canonical: Ewan Higgs <ewan_higgs(at)yahoo(dot)co(dot)uk>
 
 Canonical: Ewan Young <kdbase(dot)hack(at)gmail(dot)com>
 Alternate: kdbase <kdbase(dot)hack(at)gmail(dot)com>
+URL-Name: ewan-young
 
 Canonical: Fabiano Machado Dias <fabiano(at)wolaksistemas(dot)com(dot)br>
 
@@ -2662,6 +2746,7 @@ Alternate: Fabien Coehlo
 Alternate: Fabian Coelho
 Alternate: Fabien Coelh
 Alternate: Fabien Coelho <fabien(dot)coelho(at)minesparis(dot)psl(dot)eu>
+URL-Name: fabien-coelho
 
 Canonical: Fabio Isabettini <fisabettini(at)voipfuture(dot)com>
 
@@ -2681,6 +2766,7 @@ Alternate: Fabrízio de Royes Mello <fabrizio(at)timbira(dot)com(dot)br>
 Alternate: Fabrízio Mello <fabriziomello(at)gmail(dot)com>
 Alternate: Fabrízio de Royes Mello <fabrizio(at)planetscale(dot)com>
 Alternate: Fabrizio Mello <fabrizio(at)planetscale(dot)com>
+URL-Name: fabrizio-de-royes-mello
 
 Canonical: Fahar Abbas <syed(dot)fahar(dot)abbas(at)gmail(dot)com>
 
@@ -2754,6 +2840,7 @@ Canonical: Flavius Anton <f(dot)v(dot)anton(at)gmail(dot)com>
 Canonical: Florent Saudel <fsaudel(at)protonmail(dot)com>
 
 Canonical: Florents Tselai <florents(dot)tselai(at)gmail(dot)com>
+URL-Name: florents-tselai
 
 Canonical: Florian Koch <florian(dot)murat(dot)koch(at)gmail(dot)com>
 
@@ -2833,6 +2920,7 @@ Canonical: <fte(at)nct(dot)ru>
 Canonical: Fujii Masao <masao(dot)fujii(at)gmail(dot)com>
 Alternate: Fujii Masao <fujii(at)postgresql(dot)org>
 Alternate: Fujii Masao <masao(dot)fujii(at)oss(dot)nttdata(dot)com>
+URL-Name: fujii-masao
 
 Canonical: Furuya Osamu
 
@@ -2939,6 +3027,7 @@ Canonical: George Tarasov <george(dot)v(dot)tarasov(at)gmail(dot)com>
 Canonical: Georgios Kokolatos <gkokolatos(at)pm(dot)me>
 Alternate: Georgios <gkokolatos(at)protonmail(dot)com>
 Alternate: Georgios Kokolatos <gkokolatos(at)protonmail(dot)com>
+URL-Name: georgios-kokolatos
 
 Canonical: Georgy Buranov <gburanov(at)gmail(dot)com>
 
@@ -2965,6 +3054,7 @@ Canonical: Gilles Darold <gilles(at)darold(dot)net>
 Alternate: Gilles Darold <gilles(dot)darold(at)dalibo(dot)com>
 Alternate: Gilles Darold <gillesdarold(at)gmail(dot)com>
 Alternate: Gilles Darold <gilles(at)migops(dot)com>
+URL-Name: gilles-darold
 
 Canonical: Gilles Parc <gparc(at)free(dot)fr>
 
@@ -3007,6 +3097,7 @@ Canonical: Greg Burd <greg(at)burd(dot)me>
 Alternate: Greg Burd <gregburd(at)amazon(dot)com>
 Alternate: Gregory Burd <greg(at)burd(dot)me>
 Alternate: Greg Burd <gregburd(at)protonmail(dot)com>
+URL-Name: greg-burd
 
 Canonical: Greg Burek
 
@@ -3017,15 +3108,18 @@ Canonical: Greg Hennessy <greg(dot)hennessy(at)gmail(dot)com>
 Canonical: Greg Lamberson <greg(at)lamco(dot)io>
 
 Canonical: Greg Nancarrow <gregn4422(at)gmail(dot)com>
+URL-Name: greg-nancarrow
 
 Canonical: Greg Rychlewski <greg(dot)rychlewski(at)gmail(dot)com>
 
 Canonical: Greg Sabino Mullane <htamfids(at)gmail(dot)com>
 Alternate: Greg Sabino Mullane <greg(at)turnstep(dot)com>
+URL-Name: greg-sabino-mullane
 
 Canonical: Greg Smith
 
 Canonical: Greg Stark <stark(at)mit(dot)edu>
+URL-Name: greg-stark
 
 Canonical: Greg Steiner <greg(dot)steiner89(at)gmail(dot)com>
 
@@ -3051,6 +3145,7 @@ Canonical: Grigoriy Novikov <grigoriy(dot)novikov220(at)gmail(dot)com>
 Alternate: Григорий Новиков <grigoriy(dot)novikov220(at)gmail(dot)com>
 
 Canonical: Grigory Kryachko <gskryachko(at)gmail(dot)com>
+URL-Name: grigory-kryachko
 
 Canonical: Grigory Smolkin <smallkeen(at)gmail(dot)com>
 Alternate: Grigory Smolkin <g(dot)smolkin(at)postgrespro(dot)ru>
@@ -3073,6 +3168,7 @@ Canonical: Guillaume FOREAU <guillaumeforeau(at)orange(dot)fr>
 
 Canonical: Guillaume Lelarge <guillaume(dot)lelarge(at)dalibo(dot)com>
 Alternate: Guillaume Lelarge <guillaume(at)lelarge(dot)info>
+URL-Name: guillaume-lelarge
 
 Canonical: Guillaume Smet <guillaume(dot)smet(at)gmail(dot)com>
 
@@ -3099,6 +3195,7 @@ Canonical: Gurjeet <singh(dot)gurjeet(at)gmail(dot)com>
 
 Canonical: Gurjeet Singh <gurjeet(at)singh(dot)im>
 Alternate: Gurjeet <gurjeet(at)singh(dot)im>
+URL-Name: gurjeet-singh
 
 Canonical: Gus Spier <gus(dot)spier(at)gmail(dot)com>
 
@@ -3143,6 +3240,7 @@ Canonical: Haiying Tang <tanghy(dot)fnst(at)fujitsu(dot)com>
 Alternate: Haiying Tang <tanghy(dot)fnst(at)cn(dot)fujitsu(dot)com>
 Alternate: Tang <tanghy(dot)fnst(at)fujitsu(dot)com>
 Alternate: Haiying/唐 海英 Tang <tanghy(dot)fnst(at)fujitsu(dot)com>
+URL-Name: haiying-tang
 
 Canonical: Hajime Matsunaga
 
@@ -3162,6 +3260,7 @@ Canonical: Hang Ammmkilo <ammmkilo(at)163(dot)com>
 Canonical: Hannu Krosing <hannuk(at)google(dot)com>
 Alternate: Hannu Krosing <hkrosing(at)gmail(dot)com>
 Alternate: Hannu Krosing <hannu(dot)krosing(at)2ndquadrant(dot)com>
+URL-Name: hannu-krosing
 
 Canonical: Hans Buschmann <buschmann(at)nidsa(dot)net>
 
@@ -3214,6 +3313,7 @@ Canonical: Hariadi Wicaksana <hariadi(dot)wicaksana(at)gmail(dot)com>
 Canonical: Haribabu Kommi <kommi(dot)haribabu(at)gmail(dot)com>
 Alternate: Hari Babu <kommi(dot)haribabu(at)gmail(dot)com>
 Alternate: Hari Babu Kommi
+URL-Name: haribabu-kommi
 
 Canonical: Harinath Kanchu <hkanchu(at)apple(dot)com>
 Alternate: harinath kanchu <kanchuharinath(at)gmail(dot)com>
@@ -3250,6 +3350,7 @@ Alternate: Hayato Kuroda <kuroda(dot)hayato(at)jp(dot)fujitsu(dot)com>
 Alternate: Kuroda-san <kuroda(dot)hayato(at)jp(dot)fujitsu(dot)com>
 Alternate: 黒田 隼人 Hayato Kuroda <kuroda(dot)hayato(at)fujitsu(dot)com>
 Alternate: Hayato Kuroda (Fujitsu) <kuroda(dot)hayato(at)fujitsu(dot)com>
+URL-Name: hayato-kuroda
 
 Canonical: Hayk Manukyan <manukyantt(at)gmail(dot)com>
 
@@ -3265,6 +3366,7 @@ Alternate: Heikki Linnankangas
 Alternate: Heikki Linnakangas <hlinnakangas(at)pivotal(dot)io>
 Alternate: Heikki Linnakangas <hlinnaka(at)gmail(dot)com>
 Alternate: Heikki Linnakangas <heikki(dot)linnakangas(at)iki(dot)fi>
+URL-Name: heikki-linnakangas
 
 Canonical: Hellmuth Vargas <hivs77(at)gmail(dot)com>
 
@@ -3291,6 +3393,7 @@ Canonical: <henry(at)visionlink(dot)org>
 Canonical: <henry_boehlert(at)agilent(dot)com>
 
 Canonical: Henson Choi <assam258(at)gmail(dot)com>
+URL-Name: henson-choi
 
 Canonical: Herbert J. Skuhra <herbert(at)gojira(dot)at>
 
@@ -3301,6 +3404,7 @@ Canonical: <higuchi(dot)daisuke(at)fujitsu(dot)com>
 Canonical: Hillai Ben Sasson <hillai(dot)bensasson(at)wiz(dot)io>
 
 Canonical: Himanshu Upadhyaya <upadhyaya(dot)himanshu(at)gmail(dot)com>
+URL-Name: himanshu-upadhyaya
 
 Canonical: Hironobu SUZUKI <hironobu(at)interdb(dot)jp>
 
@@ -3388,6 +3492,7 @@ Alternate: Ian Barwick <ian(at)2ndquadrant(dot)com>
 Alternate: Ian Barwick <ian(dot)barwick(at)2ndquadrant(dot)com>
 Alternate: Ian Barwick <ian(dot)barwick(at)enterprisedb(dot)com>
 Alternate: Ian Barwick <barwick(at)gmail(dot)com>
+URL-Name: ian-lawrence-barwick
 
 Canonical: Ian Lewis <ilewis(at)mstarlabs(dot)com>
 
@@ -3398,6 +3503,7 @@ Canonical: <ian(at)thepathcentral(dot)com>
 
 Canonical: Ibrar Ahmed <ibrar(dot)ahmad(at)gmail(dot)com>
 Alternate: Ibrar Ahmed <ibrar(dot)ahmed(at)percona(dot)com>
+URL-Name: ibrar-ahmed
 
 Canonical: ifquant <ifquant(at)163(dot)com>
 
@@ -3436,11 +3542,13 @@ Canonical: Ildus Kurbangaliev <i(dot)kurbangaliev(at)postgrespro(dot)ru>
 Alternate: Ildus K <i(dot)kurbangaliev(at)postgrespro(dot)ru>
 Alternate: Ildus Kurbangaliev <i(dot)kurbangaliev(at)gmail(dot)com>
 Alternate: Ildus K <i(dot)kurbangaliev(at)gmail(dot)com>
+URL-Name: ildus-kurbangaliev
 
 Canonical: Ilia Evdokimov <ilya(dot)evdokimov(at)tantorlabs(dot)com>
 Alternate: Илья Евдокимов <ilya(dot)evdokimov(at)tantorlabs(dot)com>
 Alternate: Ilia Evdokimov <ilya(dot)evdokimov(at)tantorlabs(dot)ru>
 Alternate: Ilia Evdokimov <ilidock95(at)gmail(dot)com>
+URL-Name: ilia-evdokimov
 
 Canonical: Ilia Kashintsev <ilia(dot)kashintsev(at)gmail(dot)com>
 
@@ -3456,6 +3564,7 @@ Canonical: Ilya Gladyshev <ilya(dot)v(dot)gladyshev(at)gmail(dot)com>
 Alternate: Илья Гладышев <i(dot)gladyshev(at)postgrespro(dot)ru>
 Alternate: Ilya Gladyshev <i(dot)gladyshev(at)postgrespro(dot)ru>
 Alternate: Gladyshev Ilya <ilya(dot)gladyshev(at)linux(dot)dev>
+URL-Name: ilya-gladyshev
 
 Canonical: Ilya Kosmodemiansky <ik(at)dataegret(dot)com>
 Alternate: Ilya Kosmodemiansky <ilya(dot)kosmodemiansky(at)postgresql-consulting(dot)com>
@@ -3468,6 +3577,7 @@ Canonical: Ilya Shkuratov <motr(dot)ilya(at)ya(dot)ru>
 
 Canonical: Ilya Staroverov <i(dot)staroverov(at)ftdata(dot)ru>
 Alternate: Staroverov Ilja <i(dot)staroverov(at)ftdata(dot)ru>
+URL-Name: ilya-staroverov
 
 Canonical: Ilyasov Ian <ianilyasov(at)outlook(dot)com>
 Alternate: Ильясов Ян <ianilyasov(at)outlook(dot)com>
@@ -3508,6 +3618,7 @@ Canonical: Ireneusz Pluta
 Canonical: Irodotos Terpizis <irodotosterpizis(at)gmail(dot)com>
 
 Canonical: Isaac Morland <isaac(dot)morland(at)gmail(dot)com>
+URL-Name: isaac-morland
 
 Canonical: isabelle Ross <mktg(dot)ide(at)gmail(dot)com>
 
@@ -3557,6 +3668,7 @@ Canonical: Ivan Panchenko <wao(at)mail(dot)ru>
 Alternate: Ivan E. Panchenko <i(dot)panchenko(at)postgrespro(dot)ru>
 Alternate: Wao <wao(at)mail(dot)ru>
 Alternate: Иван Панченко <wao(at)mail(dot)ru>
+URL-Name: ivan-panchenko
 
 Canonical: Ivan Trofimov <i(dot)trofimow(at)yandex(dot)ru>
 Alternate: Трофимов Иван <i(dot)trofimow(at)yandex(dot)ru>
@@ -3600,6 +3712,7 @@ Alternate: Jacob Champion <pchampion(at)vmware(dot)com>
 Alternate: Jacob Champion <jchampion(at)timescale(dot)com>
 Alternate: Jacob Champion <jchampion(at)postgresql(dot)org>
 Alternate: Jacob Champion <champion(dot)p(at)gmail(dot)com>
+URL-Name: jacob-champion
 
 Canonical: Jacob Jackson <jej(dot)jackson(dot)08(at)gmail(dot)com>
 
@@ -3613,6 +3726,7 @@ Canonical: <jadel(at)mercury(dot)com>
 
 Canonical: Jaime Casanova <jcasanov(at)systemguards(dot)com(dot)ec>
 Alternate: Jaime Casanova <jaime(dot)casanova(at)2ndquadrant(dot)com>
+URL-Name: jaime-casanova
 
 Canonical: Jaime Soler <jaime(dot)soler(at)gmail(dot)com>
 
@@ -3628,6 +3742,7 @@ Canonical: Jakub Janeček
 
 Canonical: Jakub Wartak <jakub(dot)wartak(at)enterprisedb(dot)com>
 Alternate: Jakub Wartak <jakub(dot)wartak(at)tomtom(dot)com>
+URL-Name: jakub-wartak
 
 Canonical: james <james(at)mansionfamily(dot)plus(dot)com>
 
@@ -3636,6 +3751,7 @@ Canonical: James Addison <jay(at)jp-hosting(dot)net>
 Canonical: James Cloos <cloos(at)jhcloos(dot)com>
 
 Canonical: James Coleman <jtc331(at)gmail(dot)com>
+URL-Name: james-coleman
 
 Canonical: James Hilliard <james(dot)hilliard1(at)gmail(dot)com>
 
@@ -3709,6 +3825,7 @@ Canonical: <jani(dot)rahkola(at)iki(dot)fi>
 
 Canonical: Japin Li <japinli(at)hotmail(dot)com>
 Alternate: japin <japinli(at)hotmail(dot)com>
+URL-Name: japin-li
 
 Canonical: Jared Rulison <jared(at)affinity(dot)co>
 
@@ -3770,16 +3887,20 @@ Alternate: jean.pierre.pelletier0 <jean(dot)pierre(dot)pelletier0(at)gmail(dot)c
 Alternate: Jean-Pierre Pelletier <jean(dot)pierre(dot)pelletier0(at)gmail(dot)com>
 
 Canonical: Jeevan Chalke <jeevan(dot)chalke(at)enterprisedb(dot)com>
+URL-Name: jeevan-chalke
 
 Canonical: Jeevan Ladhe <jeevanladhe(dot)os(at)gmail(dot)com>
 Alternate: Jeevan Ladhe <jeevan(dot)ladhe(at)enterprisedb(dot)com>
+URL-Name: jeevan-ladhe
 
 Canonical: Jeff Anton <antonpgsql(at)hesiod(dot)org>
 
 Canonical: Jeff Davis <pgsql(at)j-davis(dot)com>
 Alternate: Jeff Davis <jdavis(at)postgresql(dot)org>
+URL-Name: jeff-davis
 
 Canonical: Jeff Janes <jeff(dot)janes(at)gmail(dot)com>
+URL-Name: jeff-janes
 
 Canonical: <jeffrey(dot)marshall(at)usitc(dot)gov>
 
@@ -3787,6 +3908,7 @@ Canonical: Jehan-Guillaume (ioguix) de Rorthais <ioguix(at)free(dot)fr>
 
 Canonical: Jehan-Guillaume de Rorthais <jgdr(at)dalibo(dot)com>
 Alternate: iMSA <jgdr(at)dalibo(dot)com>
+URL-Name: jehan-guillaume-de-rorthais
 
 # Misspellings and variant spellings in commit messages.
 Canonical: Jelte Fennema-Nio <postgres(at)jeltef(dot)nl>
@@ -3798,6 +3920,7 @@ Alternate: Jelte Fennema-Nio <jelte(dot)fennema(at)microsoft(dot)com>
 Alternate: Jelte Fennemia-Nio
 Alternate: Jelte Fenema-Nio
 Alternate: Jelte Fennema-Nio <github-tech(at)jeltef(dot)nl>
+URL-Name: jelte-fennema-nio
 
 Canonical: Jennifer Miller <jennifer(dot)miller(at)percona(dot)com>
 
@@ -3845,6 +3968,7 @@ Canonical: Jesper Pedersen <jesper(dot)pedersen(at)comcast(dot)net>
 Alternate: Jesper Pedersen <jpederse(at)redhat(dot)com>
 Alternate: Jesper Pedersen <jesper(dot)pedersen(at)redhat(dot)com>
 Alternate: Jesper Pedersen <jesperpedersen(dot)db(at)gmail(dot)com>
+URL-Name: jesper-pedersen
 
 Canonical: Jesse Zhang <sbjesse(at)gmail(dot)com>
 
@@ -3860,6 +3984,7 @@ Canonical: Jian Guo <gjian(at)vmware(dot)com>
 Canonical: Jian He <jian(dot)universality(at)gmail(dot)com>
 Alternate: Jian He <hejian(dot)mark(at)gmail(dot)com>
 Alternate: 何建 jian he <jian(dot)universality(at)gmail(dot)com>
+URL-Name: jian-he
 
 # Different people with similar names.
 Canonical: Jian Zhang
@@ -3906,6 +4031,7 @@ Canonical: Jim Finnerty <jfinnert(at)amazon(dot)com>
 Alternate: James Finnerty <jfinnert(at)amazon(dot)com>
 
 Canonical: Jim Jones <jim(dot)jones(at)uni-muenster(dot)de>
+URL-Name: jim-jones
 
 Canonical: Jim Lugosi <jimlug(at)clackamas(dot)us>
 
@@ -3918,6 +4044,7 @@ Alternate: Jim Nasby <jim(dot)nasby(at)openscg(dot)com>
 Alternate: Jim Nasby <jim(dot)nasby(at)bluetreble(dot)com>
 Alternate: Jim Nasby <nasbyj(at)amazon(dot)com>
 Alternate: Jim Nasby <jim(dot)nasby(at)gmail(dot)com>
+URL-Name: jim-nasby
 
 Canonical: Jim Popovitch <jim(dot)popovitch(at)replatformtech(dot)com>
 
@@ -4008,10 +4135,12 @@ Canonical: Jochen Bandhauer <jochen(dot)bandhauer(at)gmx(dot)net>
 Alternate: Jochen Bandhauer <jb(at)jbitc(dot)de>
 
 Canonical: Joe Conway <mail(at)joeconway(dot)com>
+URL-Name: joe-conway
 
 Canonical: Joe Hatcher <joe(dot)hatcher(at)sas(dot)com>
 
 Canonical: Joe Koshakow
+URL-Name: joe-koshakow
 
 Canonical: Joe Nelson <joe(at)begriffs(dot)com>
 
@@ -4022,6 +4151,7 @@ Alternate: Joe Wildish <joe-postgresql(dot)org(at)elusive(dot)cx>
 
 Canonical: Joel Jacobson <joel(at)compiler(dot)org>
 Alternate: Joel Jacobson <joel(at)trustly(dot)com>
+URL-Name: joel-jacobson
 
 Canonical: Joel Mariadasan <jomariad(at)cisco(dot)com>
 
@@ -4072,6 +4202,7 @@ Alternate: John Naylor <jcnaylor(at)gmail(dot)com>
 Alternate: John Naylor <john(dot)naylor(at)2ndquadrant(dot)com>
 Alternate: John Naylor <john(dot)naylor(at)enterprisedb(dot)com>
 Alternate: John Naylor <john(dot)naylor(at)postgresql(dot)org>
+URL-Name: john-naylor
 
 Canonical: John R Pierce <pierce(at)hogranch(dot)com>
 
@@ -4116,6 +4247,7 @@ Canonical: Jonathan Rudenberg <jonathan(at)titanous(dot)com>
 Canonical: Jonathan S. Katz <jkatz(at)postgresql(dot)org>
 Alternate: Jonathan S. Katz <jonathan(dot)katz(at)excoventures(dot)com>
 Alternate: Johnathan Katz
+URL-Name: jonathan-s-katz
 
 Canonical: Jonathon Nelson <jdnelson(at)dyn(dot)com>
 
@@ -4153,6 +4285,7 @@ Canonical: Joseph D Wagner <joe(at)josephdwagner(dot)info>
 Canonical: Joseph Ho <josephho678(at)gmail(dot)com>
 
 Canonical: Joseph Koshakow <koshy44(at)gmail(dot)com>
+URL-Name: joseph-koshakow
 
 Canonical: Joseph Nahmias <joe(at)nahmias(dot)net>
 
@@ -4183,6 +4316,7 @@ Canonical: Joshua Chamberlain <josh(at)zephyri(dot)co>
 
 Canonical: Joshua D. Drake <jd(at)commandprompt(dot)com>
 Alternate: Joshua D. Drake <linuxhiker(at)gmail(dot)com>
+URL-Name: joshua-d-drake
 
 Canonical: Joshua Harris <joshuaharris(at)salesforce(dot)com>
 
@@ -4206,6 +4340,7 @@ Canonical: Juan José Santamaría
 
 Canonical: Juan José Santamaría Flecha <juanjo(dot)santamaria(at)gmail(dot)com>
 Alternate: Juanjo Santamaria Flecha <juanjo(dot)santamaria(at)gmail(dot)com>
+URL-Name: juan-jose-santamaria-flecha
 
 Canonical: Juan Rodrigo Alejandro Burgos Mella <rodrigoburgosmella(at)gmail(dot)com>
 
@@ -4244,6 +4379,7 @@ Alternate: Julien Rouhaud <julien(dot)rouhaud(at)dalibo(dot)com>
 Alternate: Julien Rouhaund
 Alternate: Julien Rohaud
 Alternate: Julien Rouhaud <julien(dot)rouhaud(at)free(dot)fr>
+URL-Name: julien-rouhaud
 
 Canonical: Julien Tachoires <julien(at)tachoires(dot)me>
 Alternate: Julien Tachoires <julmon(at)gmail(dot)com>
@@ -4259,10 +4395,12 @@ Canonical: Jungle Boogie <jungleboogie0(at)gmail(dot)com>
 Canonical: Junseok Yang <jsyang(at)bitnine(dot)net>
 
 Canonical: Junwang Zhao <zhjwpku(at)gmail(dot)com>
+URL-Name: junwang-zhao
 
 Canonical: Junwen An <feasiblechart(at)gmail(dot)com>
 
 Canonical: Jürgen Purtz <juergen(at)purtz(dot)de>
+URL-Name: jurgen-purtz
 
 Canonical: Jürgen Strobel <juergen+postgresql(at)strobel(dot)info>
 
@@ -4286,6 +4424,7 @@ Alternate: Justin T Pryzby <notifications(at)telsasoft(dot)com>
 Alternate: Justin Pryzby <pryzbyj(at)telsasoft(dot)com>
 Alternate: Justin Pryzby <justin(at)telsasoft(dot)com>
 Alternate: Justin Prysby
+URL-Name: justin-pryzby
 
 Canonical: Justin Workman <justin(at)photolynx(dot)com>
 
@@ -4343,6 +4482,7 @@ Canonical: <karimelghazouly(at)gmail(dot)com>
 Canonical: Karina Litskevich <litskevichkarina(at)gmail(dot)com>
 
 Canonical: Karl Lehenbauer
+URL-Name: karl-lehenbauer
 
 Canonical: Karl O. Pinc <kop(at)karlpinc(dot)com>
 Alternate: Karl O. Pinc <kop(at)meme(dot)com>
@@ -4362,6 +4502,7 @@ Canonical: Kartik Ohri <kartikohri13(at)gmail(dot)com>
 
 Canonical: Kartyshov Ivan <i(dot)kartyshov(at)postgrespro(dot)ru>
 Alternate: Картышов Иван <i(dot)kartyshov(at)postgrespro(dot)ru>
+URL-Name: kartyshov-ivan
 
 Canonical: Kasahara Tatsuhito <kasaharatt(at)oss(dot)nttdata(dot)com>
 Alternate: Kasahara Tatsuhito <kasahara(dot)tatsuhito(at)gmail(dot)com>
@@ -4388,6 +4529,7 @@ Alternate: Ayoub Kazar <ayoub(dot)kazar(at)data-bene(dot)io>
 Alternate: Ayoub Kazar <kazarayoub2004(at)gmail(dot)com>
 
 Canonical: Kazutaka Onishi <onishi(at)heterodb(dot)com>
+URL-Name: kazutaka-onishi
 
 Canonical: Ke <kehan5800(at)gmail(dot)com>
 
@@ -4447,6 +4589,7 @@ Canonical: Kevin Burke <kevin(at)burke(dot)dev>
 
 Canonical: Kevin Grittner <kgrittn(at)gmail(dot)com>
 Alternate: Kevin Grittner <kgrittn(at)postgresql(dot)org>
+URL-Name: kevin-grittner
 
 Canonical: Kevin Hale Boyes <kcboyes(at)gmail(dot)com>
 
@@ -4507,6 +4650,7 @@ Canonical: Kirill Panin <kipanin(at)edu(dot)hse(dot)ru>
 Canonical: Kirill Reshke <reshkekirill(at)gmail(dot)com>
 Alternate: Кирилл Решке <reshkekirill(at)gmail(dot)com>
 Alternate: Kirill Reshke <reshke(at)double(dot)cloud>
+URL-Name: kirill-reshke
 
 Canonical: Kirill Zdornyy <kirill(at)dineserve(dot)com>
 
@@ -4538,6 +4682,7 @@ Canonical: Kohei Harikae <harikae(dot)kohei(at)fujitsu(dot)com>
 Canonical: Kohei KaiGai <kaigai(at)heterodb(dot)com>
 Alternate: Kouhei Kaigai <kaigai(at)ak(dot)jp(dot)nec(dot)com>
 Alternate: Kohei KaiGai <kaigai(at)kaigai(dot)gr(dot)jp>
+URL-Name: kohei-kaigai
 
 Canonical: Koichi Suzuki <koichi(at)2ndquadrant(dot)com>
 Alternate: Koichi Suzuki <koichi(dot)szk(at)gmail(dot)com>
@@ -4563,6 +4708,7 @@ Canonical: Konstantin Knizhnik <knizhnik(at)garret(dot)ru>
 Alternate: Konstantin Knizhnik <knizhnik(at)development(dot)mcobject(dot)com>
 Alternate: Konstantin Knizhnik <k(dot)knizhnik(at)postgrespro(dot)ru>
 Alternate: Константин Книжник <knizhnik(at)garret(dot)ru>
+URL-Name: konstantin-knizhnik
 
 Canonical: Konstantin Osipov <kostja(dot)osipov(at)gmail(dot)com>
 
@@ -4640,6 +4786,7 @@ Canonical: Kunal Kashyap <kk4564(at)nyu(dot)edu>
 # Misspellings and variant spellings in commit messages.
 Canonical: Kuntal Ghosh <kuntalghosh(dot)2007(at)gmail(dot)com>
 Alternate: Khuntal Ghosh
+URL-Name: kuntal-ghosh
 
 Canonical: Kurlaev Jaroslav <j(dot)kurlaev(at)cft(dot)ru>
 
@@ -4672,6 +4819,7 @@ Alternate: Kyptaro Horiguchi
 Alternate: Kyotaro Horiguchi <horikyoga(dot)ntt(at)gmail(dot)com>
 Alternate: Kyatoro Horiguchi
 Alternate: Kyotaro Horiguchi <horikyotajntt(at)gmail(dot)com>
+URL-Name: kyotaro-horiguchi
 
 Canonical: Kyzer Davis <kydavis(at)cisco(dot)com>
 
@@ -4712,6 +4860,7 @@ Canonical: <laurent(dot)feron(at)free(dot)fr>
 
 Canonical: Laurenz Albe <laurenz(dot)albe(at)cybertec(dot)at>
 Alternate: Albe Laurenz <laurenz(dot)albe(at)wien(dot)gv(dot)at>
+URL-Name: laurenz-albe
 
 Canonical: Lauri Laanmets <pcspets(at)gmail(dot)com>
 
@@ -4748,6 +4897,7 @@ Canonical: leoaaryan <leoaaryan(at)gmail(dot)com>
 Canonical: Leon Winter <winter-pg(at)bfw-online(dot)de>
 
 Canonical: Léonard Benedetti <benedetti(at)mlpo(dot)fr>
+URL-Name: leonard-benedetti
 
 Canonical: Leslie Lemaire <leslie(dot)lemaire(at)developpement-durable(dot)gouv(dot)fr>
 
@@ -4789,6 +4939,7 @@ Canonical: liu zhilong <liuzhilong62(at)outlook(dot)com>
 
 Canonical: Liudmila Mantrova <l(dot)mantrova(at)postgrespro(dot)ru>
 Alternate: Liudmila Mantrova <l(dot)mantrova(at)gmail(dot)com>
+URL-Name: liudmila-mantrova
 
 Canonical: <liuhuailing(at)fujitsu(dot)com>
 
@@ -4848,6 +4999,7 @@ Canonical: Lucas Fairchild
 
 Canonical: Lucas Jeffrey <lucas(dot)jeffrey(at)anachronics(dot)com>
 Alternate: Lucas Jeffrey <luquijeffrey(at)gmail(dot)com>
+URL-Name: lucas-jeffrey
 
 Canonical: Lucas Velgus <velgusgus599(at)gmail(dot)com>
 
@@ -4880,6 +5032,7 @@ Canonical: Lukas Eder <lukas(dot)eder(at)gmail(dot)com>
 # Misspellings and variant spellings in commit messages.
 Canonical: Lukas Fittl <lukas(at)fittl(dot)com>
 Alternate: Lukas Fitti
+URL-Name: lukas-fittl
 
 Canonical: Lukas Meisegeier <meisegeierlukas(at)gmx(dot)de>
 
@@ -4929,6 +5082,7 @@ Canonical: Maaz Syed Adeeb <maaz(dot)adeeb(at)gmail(dot)com>
 
 Canonical: Maciek Sakrejda <maciek(at)pganalyze(dot)com>
 Alternate: Maciek Sakrejda <m(dot)sakrejda(at)gmail(dot)com>
+URL-Name: maciek-sakrejda
 
 Canonical: Madan Kumar <madankumar1993(at)gmail(dot)com>
 
@@ -4953,6 +5107,7 @@ Canonical: Magnus <magnus(at)voicecom(dot)ee>
 
 Canonical: Magnus Hagander <magnus(at)hagander(dot)net>
 Alternate: Magnus Hagander <mha(at)postgresql(dot)org>
+URL-Name: magnus-hagander
 
 Canonical: Magnus Holmgren <magnus(dot)holmgren(at)millnet(dot)se>
 Alternate: Magnus Holmgren <magnus(dot)holmgren(at)milientsoftware(dot)com>
@@ -4965,6 +5120,7 @@ Canonical: Mahadevan Ramachandran
 
 Canonical: Mahendra Singh Thalor <mahi6run(at)gmail(dot)com>
 Alternate: Mahendra Singh <mahi6run(at)gmail(dot)com>
+URL-Name: mahendra-singh-thalor
 
 Canonical: mahendrakar s <mahendrakarforpg(at)gmail(dot)com>
 Alternate: Mahendrakar Srinivasarao <mahendrakarforpg(at)gmail(dot)com>
@@ -5018,6 +5174,7 @@ Alternate: Man <man(dot)trieu(at)gmail(dot)com>
 Canonical: Man Zeng <zengman(at)halodbtech(dot)com>
 Alternate: 曾满 <zengman(at)halodbtech(dot)com>
 Alternate: zengman <zengman(at)halodbtech(dot)com>
+URL-Name: man-zeng
 
 Canonical: Manika Singhal <manika(dot)singhal(at)enterprisedb(dot)com>
 
@@ -5036,6 +5193,7 @@ Alternate: Manuel Kniep <rapimo(at)adeven(dot)com>
 
 Canonical: Manuel Reyes Bravo <manuelreyesbravo(at)gmail(dot)com>
 Alternate: Manu <manuelreyesbravo(at)gmail(dot)com>
+URL-Name: manuel-reyes-bravo
 
 Canonical: Manuel Rigger <rigger(dot)manuel(at)gmail(dot)com>
 
@@ -5104,6 +5262,7 @@ Canonical: Marcos Magueta <maguetamarcos(at)gmail(dot)com>
 
 Canonical: Marcos Pegoraro <marcos(at)f10(dot)com(dot)br>
 Alternate: PegoraroF10 <marcos(at)f10(dot)com(dot)br>
+URL-Name: marcos-pegoraro
 
 Canonical: Marcus Gartner <m(dot)a(dot)gartner(at)gmail(dot)com>
 
@@ -5133,6 +5292,7 @@ Canonical: Marian MULLER REBEYROL <marian(dot)muller(at)serli(dot)com>
 Canonical: Mariel Cherkassky <mariel(dot)cherkassky(at)gmail(dot)com>
 
 Canonical: Marina Polyakova <m(dot)polyakova(at)postgrespro(dot)ru>
+URL-Name: marina-polyakova
 
 Canonical: Mario De Frutos Dieguez <mariodefrutos(at)gmail(dot)com>
 
@@ -5143,6 +5303,7 @@ Alternate: guedim <guedim(at)gmail(dot)com>
 
 Canonical: Mario González Troncoso <gonzalemario(at)gmail(dot)com>
 Alternate: Mario González <gonzalemario(at)gmail(dot)com>
+URL-Name: mario-gonzalez-troncoso
 
 Canonical: Mario Karuza <mkaruza(dot)pg(at)icloud(dot)com>
 
@@ -5172,6 +5333,7 @@ Canonical: Mark Charsley <mcharsley(at)google(dot)com>
 Canonical: Mark Dilger <mark(dot)dilger(at)enterprisedb(dot)com>
 Alternate: Mark Dilger <hornschnorter(at)gmail(dot)com>
 Alternate: Marc Dilger
+URL-Name: mark-dilger
 
 Canonical: Mark Drake <mark(dot)drake(at)golden-hind(dot)com>
 Alternate: Mark Dake <mark(dot)drake(at)golden-hind(dot)com>
@@ -5193,6 +5355,7 @@ Canonical: Mark Hills <mark(at)xwax(dot)org>
 Distinct: Mark Hill <mark(dot)hill(at)sas(dot)com>
 
 Canonical: Mark Kirkwood <mark(dot)kirkwood(at)catalyst(dot)net(dot)nz>
+URL-Name: mark-kirkwood
 
 Canonical: Mark Lorenz <postgres(at)four-two(dot)de>
 Alternate: postgres <postgres(at)four-two(dot)de>
@@ -5226,6 +5389,7 @@ Alternate: Marko Grujic <marko(dot)grujic(at)enterprisedb(dot)com>
 Canonical: Marko Kreen <markokr(at)gmail(dot)com>
 
 Canonical: Marko Tiikkaja <marko(at)joh(dot)to>
+URL-Name: marko-tiikkaja
 
 Canonical: Markos Fountoulakis <markos(at)planetscale(dot)com>
 
@@ -5299,10 +5463,12 @@ Alternate: Masahiho Sawada
 Alternate: Masahiko Sawada <masahiko(dot)sawada(at)2ndquadrant(dot)com>
 Alternate: Masahiko Sawada <masahiko(dot)sawada(at)enterprisedb(dot)com>
 Alternate: Masahiko Sawada <msawada(at)postgresql(dot)org>
+URL-Name: masahiko-sawada
 
 Canonical: Masahiro Ikeda <ikedamsh(at)oss(dot)nttdata(dot)com>
 Alternate: ikedamsh <ikedamsh(at)oss(dot)nttdata(dot)com>
 Alternate: Masahiro Ikeda <masahiro(dot)ikeda(at)nttdata(dot)com>
+URL-Name: masahiro-ikeda
 
 Canonical: Masanori Oyama
 
@@ -5333,10 +5499,12 @@ Canonical: Mateusz Stefek <mateusz(dot)stefek(at)gmail(dot)com>
 Canonical: Matheus Alcantara <matheusssilv97(at)gmail(dot)com>
 Alternate: Matheus Alcantara <msalcantara(dot)dev(at)pm(dot)me>
 Alternate: Matheus Alcantara <mths(dot)dev(at)pm(dot)me>
+URL-Name: matheus-alcantara
 
 Canonical: Matheus de Oliveira <matioli(dot)matheus(at)gmail(dot)com>
 
 Canonical: Matheus Oliveira
+URL-Name: matheus-oliveira
 
 Canonical: Mathias Brossard <postgresql(at)zoinx(dot)org>
 Alternate: Mathias Brossard <mathias(at)brossard(dot)org>
@@ -5414,10 +5582,12 @@ Canonical: Matthias van de
 Canonical: Matthias van de Meent <boekewurm+postgres(at)gmail(dot)com>
 Alternate: 0010203112132233 <boekewurm(at)gmail(dot)com>
 Alternate: Matthias van de Meent <boekewurm(at)gmail(dot)com>
+URL-Name: matthias-van-de-meent
 
 Canonical: Matthieu Denais <litezeraw(at)gmail(dot)com>
 
 Canonical: Matthieu Garrigues <matthieu(dot)garrigues(at)gmail(dot)com>
+URL-Name: matthieu-garrigues
 
 Canonical: Matthijs van der Vleuten <postgresql(at)zr40(dot)nl>
 
@@ -5451,6 +5621,7 @@ Alternate: Maxim Ivanov <hi+postgresql(at)yamlcoder(dot)me>
 Canonical: Maxim Orlov <orlovmg(at)gmail(dot)com>
 Alternate: Maxim Orlov <m(dot)orlov(at)postgrespro(dot)ru>
 Alternate: Максим Орлов <orlovmg(at)gmail(dot)com>
+URL-Name: maxim-orlov
 
 Canonical: Maxim Yablokov
 
@@ -5484,8 +5655,10 @@ Canonical: Mehmet Emin KARAKAŞ <emin100(at)gmail(dot)com>
 Canonical: meission <meission(at)aliyun(dot)com>
 
 Canonical: Melanie Plageman <melanieplageman(at)gmail(dot)com>
+URL-Name: melanie-plageman
 
 Canonical: Melih Mutlu <m(dot)melihmutlu(at)gmail(dot)com>
+URL-Name: melih-mutlu
 
 Canonical: Melvin Davidson <melvin6925(at)gmail(dot)com>
 
@@ -5500,6 +5673,7 @@ Alternate: suyu.cmj <mengjuan(dot)cmj(at)alibaba-inc(dot)com>
 Canonical: Mengxing Liu <liu-mx15(at)mails(dot)tsinghua(dot)edu(dot)cn>
 
 Canonical: Merlin Moncure <mmoncure(at)gmail(dot)com>
+URL-Name: merlin-moncure
 
 Canonical: merryok <merryok(at)163(dot)com>
 
@@ -5520,6 +5694,7 @@ Canonical: Michael Banck <mbanck(at)gmx(dot)net>
 Alternate: Michael Banck <michael(dot)mbanck(at)credativ(dot)de>
 Alternate: Michael Banck <michael(dot)banck(at)credativ(dot)de>
 Alternate: Michael Banck <mbanck(at)debian(dot)org>
+URL-Name: michael-banck
 
 Canonical: Michael Bondarenko <work(dot)michael(dot)2956(at)gmail(dot)com>
 
@@ -5561,6 +5736,7 @@ Alternate: Michael Malis <malis(at)pgrust(dot)com>
 Canonical: Michael McConville <mmcco(at)mykolab(dot)com>
 
 Canonical: Michael Meskes <meskes(at)postgresql(dot)org>
+URL-Name: michael-meskes
 
 Canonical: Michael Mühlbeyer
 
@@ -5568,6 +5744,7 @@ Canonical: Michael Paquier <michael(at)paquier(dot)xyz>
 Alternate: Michael Paquier <michael(at)otacoo(dot)com>
 Alternate: Michael Paquier <michael(dot)paquier(at)gmail(dot)com>
 Alternate: Michael P <michael(at)paquier(dot)xyz>
+URL-Name: michael-paquier
 
 Canonical: Michael Powers
 
@@ -5623,6 +5800,7 @@ Alternate: Michail Nikolaev <michail(dot)nikolaev(at)gmail(dot)com>
 Alternate: Міхаіл Нікалаеў <mihailnikalayeu(at)gmail(dot)com>
 Alternate: Mihail Nikalayeu <michail(dot)nikolaev(at)gmail(dot)com>
 Alternate: Mikhail Nikalayeu <mihailnikalayeu(at)gmail(dot)com>
+URL-Name: mihail-nikalayeu
 
 Canonical: Mikael Gustavsson <mikael(dot)gustavsson(at)smhi(dot)se>
 
@@ -5651,6 +5829,7 @@ Canonical: Mike Lissner <mlissner(at)michaeljaylissner(dot)com>
 Canonical: Mike Oh <minsoo(at)amazon(dot)com>
 
 Canonical: Mike Palmiotto <mike(dot)palmiotto(at)crunchydata(dot)com>
+URL-Name: mike-palmiotto
 
 Canonical: Mike Rylander <mrylander(at)gmail(dot)com>
 
@@ -5713,6 +5892,7 @@ Canonical: Mithun Chicklore Yogendra
 Canonical: Mithun Cy <mithun(dot)cy(at)gmail(dot)com>
 Alternate: Mithun Cy <mithun(dot)cy(at)enterprisedb(dot)com>
 Alternate: Mithun C Y
+URL-Name: mithun-cy
 
 Canonical: mitro palmnik <mitro(dot)palomnik(at)gmail(dot)com>
 
@@ -5776,6 +5956,7 @@ Canonical: Mostafa <mostafa(dot)nabil(dot)nafie(at)gmail(dot)com>
 Canonical: Movead Li <movead(dot)li(at)highgo(dot)ca>
 Alternate: movead li <lchch1990(at)sina(dot)cn>
 Alternate: Movead <lchch1990(at)sina(dot)cn>
+URL-Name: movead-li
 
 Canonical: Mr.Bim <bmopat(at)yahoo(dot)com>
 
@@ -5834,6 +6015,7 @@ Canonical: Naeem Akhter <naeem(dot)akhter(at)percona(dot)com>
 Alternate: Naeem Akhter <akhternaeem(at)gmail(dot)com>
 
 Canonical: Naga Appani <nagnrik(at)gmail(dot)com>
+URL-Name: naga-appani
 
 Canonical: Nagaraj Raj <nagaraj(dot)sf(at)yahoo(dot)com>
 
@@ -5883,6 +6065,7 @@ Canonical: Nate Clark <natec425(at)gmail(dot)com>
 Canonical: Nathan Bossart <nathandbossart(at)gmail(dot)com>
 Alternate: Nathan Bossart <bossartn(at)amazon(dot)com>
 Alternate: Nathan Bossart <nathan(at)postgresql(dot)org>
+URL-Name: nathan-bossart
 
 Canonical: Nathan Long <him(at)nathanmlong(dot)com>
 
@@ -5906,6 +6089,7 @@ Canonical: Naytro Naytro <naytro(at)googlemail(dot)com>
 Canonical: Nazir Bilal Yavuz <byavuz81(at)gmail(dot)com>
 Alternate: Nazir Bilal Yavuzk
 Alternate: Bilal Yavuz <byavuz81(at)gmail(dot)com>
+URL-Name: nazir-bilal-yavuz
 
 Canonical: Nazli Ugur Koyluoglu
 
@@ -5984,6 +6168,7 @@ Canonical: Nicky Larson <said(dot)assemlal(at)gmail(dot)com>
 Canonical: Nico Rikken <nico(dot)rikken(at)alliander(dot)com>
 
 Canonical: Nico Williams <nico(at)cryptonector(dot)com>
+URL-Name: nico-williams
 
 Canonical: Nicola Contu <nicola(dot)contu(at)gmail(dot)com>
 
@@ -6022,6 +6207,7 @@ Canonical: Nikhil Sontakke <nikhil(at)planetscale(dot)com>
 Alternate: Nikhil Sontakke <nikhil(dot)sontakke(at)2ndquadrant(dot)com>
 Alternate: Nikhil Sontakke <nikhils(at)2ndquadrant(dot)com>
 Alternate: Nikhil Sontakke <nikkhils(at)gmail(dot)com>
+URL-Name: nikhil-sontakke
 
 Canonical: Nikita <pm91(dot)arapov(at)gmail(dot)com>
 
@@ -6029,6 +6215,7 @@ Canonical: Nikita <pm91(dot)arapov(at)gmail(dot)com>
 Canonical: Nikita Glukhov <n(dot)gluhov(at)postgrespro(dot)ru>
 Alternate: Nikita Gluknov
 Alternate: Nikita Glukhov <glukhov(dot)n(dot)a(at)gmail(dot)com>
+URL-Name: nikita-glukhov
 
 Canonical: Nikita Kalinin <n(dot)kalinin(at)postgrespro(dot)ru>
 
@@ -6036,6 +6223,7 @@ Canonical: Nikita Konev
 
 Canonical: Nikita Malakhov <hukutoc(at)gmail(dot)com>
 Alternate: Nikita Malakhov <n(dot)malakhov(at)postgrespro(dot)ru>
+URL-Name: nikita-malakhov
 
 Canonical: Nikitin Nikolay <nikolay(dot)nikitin(at)infowatch(dot)com>
 
@@ -6052,11 +6240,13 @@ Canonical: Nikolay Samokhvalov <nik(at)postgres(dot)ai>
 Alternate: Nikolay Samokhvalov <nikolay(at)samokhvalov(dot)com>
 Alternate: Nikolay Samokhvalov <samokhvalov(at)gmail(dot)com>
 Alternate: Nik Samokhvalov <nik(at)postgres(dot)ai>
+URL-Name: nikolay-samokhvalov
 
 # Misspellings and variant spellings in commit messages.
 Canonical: Nikolay Shaplov <dhyan(at)nataraj(dot)su>
 Alternate: Nikolay Shaplov <n(dot)shaplov(at)postgrespro(dot)ru>
 Alternate: Nikolay Sharplov
+URL-Name: nikolay-shaplov
 
 Canonical: nil socket <nilsocket(at)gmail(dot)com>
 Alternate: nilsocket <nilsocket(at)gmail(dot)com>
@@ -6077,6 +6267,7 @@ Canonical: NINGWEI CHEN <chen(at)sraoss(dot)co(dot)jp>
 Canonical: Nino Floris <mail(at)ninofloris(dot)com>
 
 Canonical: Nisha Moond <nisha(dot)moond412(at)gmail(dot)com>
+URL-Name: nisha-moond
 
 Canonical: Nishant Sharma <nishant(dot)sharma(at)enterprisedb(dot)com>
 
@@ -6085,6 +6276,7 @@ Canonical: Nitin Ahuja <nitahuja(at)amazon(dot)com>
 Canonical: Nitin Jadhav <nitinjadhavpostgres(at)gmail(dot)com>
 
 Canonical: Nitin Motiani <nitinmotiani(at)google(dot)com>
+URL-Name: nitin-motiani
 
 Canonical: Nitin Tekchandani <nitin(dot)tekchandani(at)intel(dot)com>
 
@@ -6097,6 +6289,7 @@ Canonical: Noah <imchifan8(at)gmail(dot)com>
 Canonical: Noah Bergbauer <noah(at)statshelix(dot)com>
 
 Canonical: Noah Misch <noah(at)leadboat(dot)com>
+URL-Name: noah-misch
 
 Canonical: Noboru Saito <noborusai(at)gmail(dot)com>
 Alternate: 斉藤登 <noborusai(at)gmail(dot)com>
@@ -6134,6 +6327,7 @@ Canonical: Ole Peder Brandtzæg <olebra(at)samfundet(dot)no>
 
 Canonical: Oleg Bartunov <obartunov(at)gmail(dot)com>
 Alternate: Oleg Bartunov <obartunov(at)postgrespro(dot)ru>
+URL-Name: oleg-bartunov
 
 Canonical: Oleg Golovanov <rentech(at)mail(dot)ru>
 
@@ -6162,6 +6356,7 @@ Canonical: Olga Antonova <o(dot)antonova(at)postgrespro(dot)ru>
 Canonical: Oli Sennhauser <oli(dot)sennhauser(at)fromdual(dot)com>
 
 Canonical: Oliver Ford <ojford(at)gmail(dot)com>
+URL-Name: oliver-ford
 
 Canonical: Oliver Rice <oliver(at)oliverrice(dot)com>
 
@@ -6184,6 +6379,7 @@ Canonical: Omar Kilani <omar(dot)kilani(at)gmail(dot)com>
 Canonical: Önder Kalacı <onderkalaci(at)gmail(dot)com>
 Alternate: Onder Kalaci <onder(at)citusdata(dot)com>
 Alternate: Onder Kalaci <onderk(at)microsoft(dot)com>
+URL-Name: onder-kalaci
 
 Canonical: Ondřej Bouda <obouda(at)email(dot)cz>
 Alternate: Ondřej Bouda <bouda(at)edookit(dot)com>
@@ -6303,6 +6499,7 @@ Canonical: parveen mehta <sim_mehta(at)yahoo(dot)com>
 Canonical: PASCAL CROZET <pascal(dot)crozet(at)qualis-consulting(dot)com>
 
 Canonical: Pascal Legrand
+URL-Name: pascal-legrand
 
 Canonical: Patric Bechtel <patric(dot)bechtel(at)gmail(dot)com>
 
@@ -6332,6 +6529,7 @@ Canonical: Patrick Stählin <me(at)packi(dot)ch>
 Canonical: Patrik Novotny <panovotn(at)redhat(dot)com>
 
 Canonical: Paul A Jungwirth <pj(at)illuminatedcomputing(dot)com>
+URL-Name: paul-a-jungwirth
 
 Canonical: Paul Bonaud <paul(dot)bonaud(at)trainline(dot)com>
 
@@ -6340,6 +6538,7 @@ Canonical: Paul Bunn <paul(dot)bunn(at)icloud(dot)com>
 Canonical: Paul Carlucci <paul(dot)carlucci(at)gmail(dot)com>
 
 Canonical: Paul D Amonson <paul(dot)d(dot)amonson(at)intel(dot)com>
+URL-Name: paul-d-amonson
 
 Canonical: Paul Draper <paulddraper(at)gmail(dot)com>
 
@@ -6360,6 +6559,7 @@ Alternate: 김선동 <mok03127(at)gmail(dot)com>
 
 Canonical: Paul Martinez <paulmtz(at)google(dot)com>
 Alternate: Paul Martinez <hellopfm(at)gmail(dot)com>
+URL-Name: paul-martinez
 
 Canonical: Paul Muntyanu <pmuntyanu(at)gmail(dot)com>
 
@@ -6377,6 +6577,7 @@ Canonical: Paul van der Linden
 
 Canonical: Pavan Deolasee <pavan(dot)deolasee(at)gmail(dot)com>
 Alternate: Pavan Deolasee <pavan(dot)deolasee(at)2ndquadrant(dot)com>
+URL-Name: pavan-deolasee
 
 Canonical: pavan gudivada <pavangudivada163202(at)gmail(dot)com>
 
@@ -6389,6 +6590,7 @@ Canonical: Pavel Biryukov <79166341370(at)yandex(dot)ru>
 Canonical: Pavel Boev
 
 Canonical: Pavel Borisov <pashkin(dot)elfe(at)gmail(dot)com>
+URL-Name: pavel-borisov
 
 Canonical: Pavel Demidov <zeller56(at)gmail(dot)com>
 
@@ -6411,6 +6613,7 @@ Canonical: Pavel Raiskup <praiskup(at)redhat(dot)com>
 Canonical: Pavel Seleznev <pavel(dot)seleznev(at)gmail(dot)com>
 
 Canonical: Pavel Stehule <pavel(dot)stehule(at)gmail(dot)com>
+URL-Name: pavel-stehule
 
 Canonical: Pavel Suderevsky <psuderevsky(at)gmail(dot)com>
 
@@ -6473,9 +6676,11 @@ Alternate: Peter Eisentraut <peter_e(at)gmx(dot)net>
 Alternate: Peter Eisentraut <peter(dot)eisentraut(at)2ndquadrant(dot)com>
 Alternate: Peter Eisentraunt
 Alternate: Peter Eisentraut <peter(dot)eisentraut(at)enterprisedb(dot)com>
+URL-Name: peter-eisentraut
 
 Canonical: Peter Geoghegan <pg(at)bowt(dot)ie>
 Alternate: Peter Geoghegan <pg(at)heroku(dot)com>
+URL-Name: peter-geoghegan
 
 Canonical: Peter Griggs <petergriggs33(at)gmail(dot)com>
 
@@ -6500,6 +6705,7 @@ Alternate: Петър Славов <pet(dot)slavov(at)gmail(dot)com>
 Canonical: Peter Smith <smithpb2250(at)gmail(dot)com>
 Alternate: Peter Smith <peters(at)fast(dot)au(dot)fujitsu(dot)com>
 Alternate: Peter Smith <peter(dot)b(dot)smith(at)fujitsu(dot)com>
+URL-Name: peter-smith
 
 Canonical: Peter Travers <traverspw(at)gmail(dot)com>
 
@@ -6518,6 +6724,7 @@ Alternate: Petr Jelinek <petr(dot)jelinek(at)2ndquadrant(dot)com>
 Alternate: Petr Jelinek <pjmodos(at)pjmodos(dot)net>
 Alternate: Petr Jelinek et al <petr(dot)jelinek(at)2ndquadrant(dot)com>
 Alternate: Petr Jelinek <petr(at)2ndquadrant(dot)com>
+URL-Name: petr-jelinek
 
 Canonical: Petr Korobeinikov <pkorobeinikov(at)gmail(dot)com>
 
@@ -6608,6 +6815,7 @@ Alternate: Pierre <p(dot)psql(at)pinaraf(dot)info>
 
 Canonical: Pierre Forstmann <pierre(dot)forstmann(at)gmail(dot)com>
 Alternate: Pierre <pierre(dot)forstmann(at)gmail(dot)com>
+URL-Name: pierre-forstmann
 
 Canonical: Pierre Giraud <pierre(dot)giraud(at)dalibo(dot)com>
 
@@ -6780,6 +6988,7 @@ Canonical: Rafi Shamim <rafiss(at)gmail(dot)com>
 Canonical: Rafia Sabih <rafia(dot)pghackers(at)gmail(dot)com>
 Alternate: rafia.sabih <rafia(dot)sabih(at)enterprisedb(dot)com>
 Alternate: Rafia Sabih <rafia(dot)sabih(at)enterprisedb(dot)com>
+URL-Name: rafia-sabih
 
 Canonical: Rafsun Masud <rafsun(dot)masud(dot)99(at)gmail(dot)com>
 
@@ -6797,6 +7006,7 @@ Canonical: Rahila Syed <rahilasyed90(at)gmail(dot)com>
 Alternate: Rahila Syed <rahila(dot)syed(at)2ndquadrant(dot)com>
 Alternate: Rahila <rahila(dot)syed(at)2ndquadrant(dot)com>
 Alternate: Rahila Syed <rahilasyed(dot)90(at)gmail(dot)com>
+URL-Name: rahila-syed
 
 Canonical: Rahul Pandey <rahul(dot)it(dot)cloud(dot)architect(at)gmail(dot)com>
 
@@ -6842,6 +7052,7 @@ Canonical: Rajith Rao .B <ranjithraob(at)medha(dot)com>
 # Misspellings and variant spellings in commit messages.
 Canonical: Rajkumar Raghuwanshi <rajkumar(dot)raghuwanshi(at)enterprisedb(dot)com>
 Alternate: Rajkumar Raghuanshi
+URL-Name: rajkumar-raghuwanshi
 
 Canonical: Rajni Baliyan <saan654(at)gmail(dot)com>
 
@@ -6870,6 +7081,7 @@ Canonical: Ranier Vilela <ranier(dot)vf(at)gmail(dot)com>
 Alternate: Ranier VF <ranier_gyn(at)hotmail(dot)com>
 Alternate: Ranier Vilela <ranier_gyn(at)hotmail(dot)com>
 Alternate: Ranier Vf <ranier(dot)vf(at)gmail(dot)com>
+URL-Name: ranier-vilela
 
 Canonical: Raphael Medaer <rme(at)escaux(dot)com>
 
@@ -6966,6 +7178,7 @@ Canonical: Richard Evans <richard(dot)evans(at)blueallegro(dot)net>
 Canonical: Richard Guo <guofenglinux(at)gmail(dot)com>
 Alternate: Richard Guo <riguo(at)pivotal(dot)io>
 Alternate: Richard Guo <rguo(at)postgresql(dot)org>
+URL-Name: richard-guo
 
 Canonical: Richard Neill <richard(dot)neill(at)telos(dot)digital>
 
@@ -7037,6 +7250,7 @@ Canonical: Rob Sargent <robjsargent(at)gmail(dot)com>
 Canonical: rob stone <floriparob(at)gmail(dot)com>
 
 Canonical: Robbie Harwood <rharwood(at)redhat(dot)com>
+URL-Name: robbie-harwood
 
 Canonical: robert <lists(at)humanleg(dot)org(dot)uk>
 
@@ -7048,6 +7262,7 @@ Canonical: Robert Grange
 Canonical: Robert Haas <robertmhaas(at)gmail(dot)com>
 Alternate: Robert Hass <robertmhaas(at)gmail(dot)com>
 Alternate: Robert Haas <rhaas(at)postgresql(dot)org>
+URL-Name: robert-haas
 
 Canonical: Robert I Nilsson <robert(dot)i(dot)nilsson(at)callclue(dot)com>
 
@@ -7060,6 +7275,7 @@ Canonical: Robert Pang <robertpang(at)google(dot)com>
 Canonical: Robert Sjöblom <robert(dot)sjoblom(at)fortnox(dot)se>
 
 Canonical: Robert Treat <rob(at)xzilla(dot)net>
+URL-Name: robert-treat
 
 Canonical: Robert Welin <robert(at)vaion(dot)com>
 
@@ -7147,6 +7363,7 @@ Alternate: Ronan Dunklau <ronan(dot)dunklau(at)dalibo(dot)com>
 Alternate: Ronan Dunklau <ronan(dot)dunklau(at)people-doc(dot)com>
 Alternate: Ronan Dunklau <ronan_dunklau(at)ultimatesoftware(dot)com>
 Alternate: Ronan Dunklau <ronan(at)dunklau(dot)fr>
+URL-Name: ronan-dunklau
 
 Canonical: Rong Yang <yangr(dot)fnst(at)cn(dot)fujitsu(dot)com>
 
@@ -7200,6 +7417,7 @@ Alternate: Mark Zhao <875941708(at)qq(dot)com>
 Alternate: Zhao Rui <875941708(at)qq(dot)com>
 Alternate: 赵锐 <xiyuan(dot)zr(at)alibaba-inc(dot)com>
 Alternate: Rui Zhao <xiyuan(dot)zr(at)alibaba-inc(dot)com>
+URL-Name: rui-zhao
 
 Canonical: Ruikai Peng <ruikai(at)pwno(dot)io>
 
@@ -7210,6 +7428,7 @@ Canonical: Runqi Tian <runqidev(at)gmail(dot)com>
 Canonical: Runyuan He <runyuan(at)berkeley(dot)edu>
 
 Canonical: Rushabh Lathia <rushabh(dot)lathia(at)gmail(dot)com>
+URL-Name: rushabh-lathia
 
 Canonical: Rushabh Shah <rushabh1007(at)gmail(dot)com>
 
@@ -7248,6 +7467,7 @@ Canonical: Ryo Matsumura <matsumura(dot)ryo(at)fujitsu(dot)com>
 Alternate: Ryo Matsumura <matsumura(dot)ryo(at)jp(dot)fujitsu(dot)com>
 Alternate: Matsumura-san <matsumura(dot)ryo(at)jp(dot)fujitsu(dot)com>
 Alternate: Ryo/松村 量 Matsumura <matsumura(dot)ryo(at)fujitsu(dot)com>
+URL-Name: ryo-matsumura
 
 Canonical: Ryo Yamaji <yamaji(dot)ryo(at)fujitsu(dot)com>
 Alternate: Ryo Yamaji <yamaji(dot)ryo(at)jp(dot)fujitsu(dot)com>
@@ -7341,6 +7561,7 @@ Canonical: Sam James <sam(at)gentoo(dot)org>
 Canonical: Sam Saffron <sam(dot)saffron(at)gmail(dot)com>
 
 Canonical: Samay Sharma <smilingsamay(at)gmail(dot)com>
+URL-Name: samay-sharma
 
 Canonical: Sameer Kumar <sameer(dot)kasi200x(at)gmail(dot)com>
 
@@ -7357,6 +7578,7 @@ Alternate: Sami Imseih <simseih(at)amazon(dot)com>
 Alternate: Sami Imseih (AWS) <samimseih(at)gmail(dot)com>
 Alternate: Sami Imseih <sanmimseih(at)gmail(dot)com>
 Alternate: Sami Imseih <samimseih(dot)pg(at)gmail(dot)com>
+URL-Name: sami-imseih
 
 Canonical: Samil C <samillcinar(at)gmail(dot)com>
 
@@ -7433,6 +7655,7 @@ Canonical: Satyanarayana Narlapuram <satyanarlapuram(at)gmail(dot)com>
 Alternate: Satyanarayana Narlapuram <satyanarayana(dot)narlapuram(at)microsoft(dot)com>
 Alternate: Satya Narlapuram <satya(dot)narlapuram(at)gmail(dot)com>
 Alternate: Satya Narlapuram <satyanarlapuram(at)gmail(dot)com>
+URL-Name: satyanarayana-narlapuram
 
 Canonical: saurabh singh <saurabh(dot)singh214(at)gmail(dot)com>
 
@@ -7493,6 +7716,7 @@ Canonical: Sebastien Flaesch <sebastien(dot)flaesch(at)4js(dot)com>
 Canonical: Sébastien Lardière <sebastien(at)lardiere(dot)net>
 
 Canonical: Sehrope Sarkuni <sehrope(at)jackdb(dot)com>
+URL-Name: sehrope-sarkuni
 
 Canonical: Seino Yuki <seinoyu(at)oss(dot)nttdata(dot)com>
 Alternate: seinoyu <seinoyu(at)oss(dot)nttdata(dot)com>
@@ -7520,6 +7744,7 @@ Canonical: Sergei Glukhov <s(dot)glukhov(at)postgrespro(dot)ru>
 # Misspellings and variant spellings in commit messages.
 Canonical: Sergei Kornilov <sk(at)zsrv(dot)org>
 Alternate: Seigei Kornilov
+URL-Name: sergei-kornilov
 
 Canonical: Sergei Patiakin <sergei(dot)patiakin(at)enterprisedb(dot)com>
 
@@ -7532,6 +7757,7 @@ Canonical: Sergey Belyashov <sergey(dot)belyashov(at)gmail(dot)com>
 Canonical: Sergey Burladyan <eshkinkot(at)gmail(dot)com>
 
 Canonical: Sergey Cherkashin <s(dot)cherkashin(at)postgrespro(dot)ru>
+URL-Name: sergey-cherkashin
 
 Canonical: Sergey Dudoladov <sergey(dot)dudoladov(at)gmail(dot)com>
 
@@ -7607,6 +7833,7 @@ Canonical: shaurya jain <12345shaurya(at)gmail(dot)com>
 Canonical: Shawn Debnath <sdn(at)amazon(dot)com>
 Alternate: Shawn Debnath <clocksweep(at)gmail(dot)com>
 Alternate: Shawn Debnath <sdn(at)ebay(dot)com>
+URL-Name: shawn-debnath
 
 Canonical: Shawn McCoy <shamccoy(at)amazon(dot)com>
 Alternate: Shawn <shamccoy(at)amazon(dot)com>
@@ -7632,8 +7859,10 @@ Canonical: Shiby Thomas <sthomas(at)cise(dot)ufl(dot)edu>
 Canonical: Shichao Jin <jsc0218(at)gmail(dot)com>
 
 Canonical: Shigeru Hanada
+URL-Name: shigeru-hanada
 
 Canonical: Shihao Zhong <zhong950419(at)gmail(dot)com>
+URL-Name: shihao-zhong
 
 Canonical: Shiju Sivadazz <shijusivadazz86(at)gmail(dot)com>
 
@@ -7643,6 +7872,7 @@ Canonical: Shinya Kato <shinya11(dot)kato(at)gmail(dot)com>
 Alternate: <shinya11(dot)kato(at)nttdata(dot)com>
 Alternate: Shinya Kato <katousnk(at)oss(dot)nttdata(dot)com>
 Alternate: Shinya Kato <shinya11(dot)kato(at)oss(dot)nttdata(dot)com>
+URL-Name: shinya-kato
 
 Canonical: Shinya Okano <btokanosn(at)oss(dot)nttdata(dot)com>
 
@@ -7663,6 +7893,7 @@ Canonical: <shixiong327926(at)gmail(dot)com>
 Canonical: shiyu qin <qinshy510(at)gmail(dot)com>
 
 Canonical: Shlok Kyal <shlok(dot)kyal(dot)oss(at)gmail(dot)com>
+URL-Name: shlok-kyal
 
 Canonical: Shmuel Kamensky <shmuelkamensky(at)gmail(dot)com>
 
@@ -7686,9 +7917,11 @@ Canonical: Shruthi KC
 Canonical: Shruti Rawal <shruti(dot)rawal(at)lntinfotech(dot)com>
 
 Canonical: Shubham Barai <shubhambaraiss(at)gmail(dot)com>
+URL-Name: shubham-barai
 
 Canonical: Shubham Khanna <khannashubham1197(at)gmail(dot)com>
 Alternate: Shubham Khanna <shubham(dot)khanna(at)fujitsu(dot)com>
+URL-Name: shubham-khanna
 
 Canonical: Shubham Shingne <shubham(dot)s(dot)shingne(at)gmail(dot)com>
 
@@ -7699,6 +7932,7 @@ Canonical: Shubhra Jain <shubhra(dot)jain(at)ksolves(dot)com>
 # Misspellings and variant spellings in commit messages.
 Canonical: Shveta Malik <shveta(dot)malik(at)gmail(dot)com>
 Alternate: Shveta Mallik
+URL-Name: shveta-malik
 
 Canonical: Shyam Saladi <saladi(at)caltech(dot)edu>
 
@@ -7723,6 +7957,7 @@ Canonical: Simon Riggs <simon(dot)riggs(at)enterprisedb(dot)com>
 Alternate: Simon Riggs <simon(dot)riggs(at)2ndquadrant(dot)com>
 Alternate: Simon Riggs <simon(at)2ndquadrant(dot)com>
 Alternate: Simon Riggs <simon(at)2ndqudrant(dot)com>
+URL-Name: simon-riggs
 
 Canonical: <simon(dot)schneider(at)stadt-koeln(dot)de>
 
@@ -7758,6 +7993,7 @@ Canonical: <sobomax(at)freebsd(dot)org>
 Canonical: Sofia Kopikova <s(dot)kopikova(at)postgrespro(dot)ru>
 
 Canonical: Solai V <solai(dot)cdac(at)gmail(dot)com>
+URL-Name: solai-v
 
 Canonical: Solaimurugan Vellaipandiyan <drsolaimurugan(dot)v(at)gmail(dot)com>
 
@@ -7826,6 +8062,7 @@ Canonical: Sridhar N Bamandlapally <sridhar(dot)bn1(at)gmail(dot)com>
 Canonical: Srinath Reddy Sadipiralla <srinath2133(at)gmail(dot)com>
 Alternate: Srinath Reddy Sadipiralla <srinath(dot)reddy(at)zohocorp(dot)com>
 Alternate: Srinath Reddy <srinath2133(at)gmail(dot)com>
+URL-Name: srinath-reddy-sadipiralla
 
 Canonical: Srinivas Karthik V <skarthikv(dot)iitb(at)gmail(dot)com>
 
@@ -7849,6 +8086,7 @@ Canonical: Stanislav Grozev
 Canonical: Stas Kelvich <s(dot)kelvich(at)postgrespro(dot)ru>
 Alternate: Stas Kelvich <stas(dot)kelvich(at)gmail(dot)com>
 Alternate: Stas Kelvish
+URL-Name: stas-kelvich
 
 Canonical: Stavros Koureas <koureasstavros(at)gmail(dot)com>
 
@@ -7892,6 +8130,7 @@ Alternate: Stepan Neretin <sncfmgg(at)gmail(dot)com>
 Alternate: Степан <slpmcf(at)gmail(dot)com>
 
 Canonical: Stepan Rutz <stepan(dot)rutz(at)gmx(dot)de>
+URL-Name: stepan-rutz
 
 Canonical: Stepan Tyagushev <stepa20060226(at)gmail(dot)com>
 
@@ -7922,6 +8161,7 @@ Canonical: Stephen Froehlich <s(dot)froehlich(at)cablelabs(dot)com>
 Canonical: Stephen Frost <sfrost(at)snowman(dot)net>
 Alternate: Stephen Frost <sfrost(at)postgresql(dot)org>
 Alternate: Stephen Frost <stephen(at)crunchydata(dot)com>
+URL-Name: stephen-frost
 
 Canonical: Steve <steve(dot)b(at)osfda(dot)org>
 
@@ -8018,6 +8258,7 @@ Canonical: Supun Nakandala <supun(dot)nakandala(at)gmail(dot)com>
 
 Canonical: Surafel Temesgen <surafel3000(at)gmail(dot)com>
 Alternate: Surafel Temsgen <surafel3000(at)gmail(dot)com>
+URL-Name: surafel-temesgen
 
 Canonical: Suraj Khamkar <khamkarsuraj(dot)b(at)gmail(dot)com>
 
@@ -8029,6 +8270,7 @@ Canonical: Suresh Kumar <suresh01(dot)s(at)gmail(dot)com>
 
 Canonical: Surya Poondla <suryapoondla4(at)gmail(dot)com>
 Alternate: Surya Poondla <s_poondla(at)apple(dot)com>
+URL-Name: surya-poondla
 
 Canonical: Sushant Postgres <sushant(dot)postgres(at)gmail(dot)com>
 
@@ -8037,6 +8279,7 @@ Canonical: Sushrut Shivaswamy <sushrut(dot)shivaswamy(at)gmail(dot)com>
 Canonical: Susmitha Devanga <devanga(dot)susmitha(at)fujitsu(dot)com>
 
 Canonical: Sutou Kouhei <kou(at)clear-code(dot)com>
+URL-Name: sutou-kouhei
 
 Canonical: Suyang Zhong <syzhong16(at)gmail(dot)com>
 
@@ -8086,6 +8329,7 @@ Canonical: Taiki Kondo <tai-kondo(at)yk(dot)jp(dot)nec(dot)com>
 Canonical: Takamichi Osumi <osumi(dot)takamichi(at)fujitsu(dot)com>
 Alternate: Takamichi Osumi <osumi(dot)takamichi(at)jp(dot)fujitsu(dot)com>
 Alternate: Takamichi/大墨 昂道 Osumi <osumi(dot)takamichi(at)fujitsu(dot)com>
+URL-Name: takamichi-osumi
 
 Canonical: Takao Fujii <btfujiitkp(at)oss(dot)nttdata(dot)com>
 Alternate: btfujiitkp <btfujiitkp(at)oss(dot)nttdata(dot)com>
@@ -8106,6 +8350,7 @@ Alternate: MauMau
 Alternate: MauMau <maumau307(at)gmail(dot)com>
 Alternate: Takayuki Tsunakawa <tsunakawa(dot)takay(at)jp(dot)fujitsu(dot)com>
 Alternate: 綱川 貴之 Takayuki Tsunakawa <tsunakawa(dot)takay(at)fujitsu(dot)com>
+URL-Name: takayuki-tsunakawa
 
 # Mail sent with an address in place of a name; the legacy %email_map
 # knew who these are.
@@ -8157,12 +8402,14 @@ Canonical: Tatsuki Kadomoto <tatsuki(dot)kadomoto(at)proceranetworks(dot)com>
 Canonical: Tatsuo Ishii <ishii(at)postgresql(dot)org>
 Alternate: Tatsuo Ishii <ishii(at)sraoss(dot)co(dot)jp>
 Alternate: Tatsuro Ishii
+URL-Name: tatsuo-ishii
 
 Canonical: Tatsuro Yamada <yamatattsu(at)gmail(dot)com>
 Alternate: Tatsuro Yamada <yamada(dot)tatsuro(at)lab(dot)ntt(dot)co(dot)jp>
 Alternate: Tattsu Yama <yamatattsu(at)gmail(dot)com>
 Alternate: Tatsuro Yamada <tatsuro(dot)yamada(dot)tf(at)nttcom(dot)co(dot)jp>
 Alternate: Tatsuro Yamada <tatsuro(dot)yamada(at)ntt(dot)com>
+URL-Name: tatsuro-yamada
 
 Canonical: Tatsuya Kawata <kawatatatsuya0913(at)gmail(dot)com>
 Alternate: 河田達也 <kawatatatsuya0913(at)gmail(dot)com>
@@ -8191,10 +8438,12 @@ Alternate: Te <nospam-abuse(at)bloodgate(dot)com>
 Canonical: Tender Wang <tndrwang(at)gmail(dot)com>
 Alternate: 王刚 <computer_wg(at)163(dot)com>
 Alternate: 王刚 Tender Wang <tndrwang(at)gmail(dot)com>
+URL-Name: tender-wang
 
 Canonical: Tenglong Gu <brucegu(at)amazon(dot)com>
 
 Canonical: Teodor Sigaev <teodor(at)sigaev(dot)ru>
+URL-Name: teodor-sigaev
 
 Canonical: Teppei Sakai <sakai(dot)teppei(at)jp(dot)fujitsu(dot)com>
 
@@ -8239,6 +8488,7 @@ Canonical: Thierry Husson <thusson(at)informiciel(dot)com>
 
 Canonical: Thom Brown <thom(at)linux(dot)com>
 Alternate: Thom Brown <thombrown(at)gmail(dot)com>
+URL-Name: thom-brown
 
 Canonical: Thomas <thomasmannhart97(at)gmail(dot)com>
 
@@ -8265,6 +8515,7 @@ Canonical: Thomas Munro <thomas(dot)munro(at)gmail(dot)com>
 Alternate: Thomas Munro <thomas(dot)munro(at)enterprisedb(dot)com>
 Alternate: Thomas Munro <tmunro(at)postgresql(dot)org>
 Alternate: Thomas Munro <tmunro(at)gmail(dot)com>
+URL-Name: thomas-munro
 
 Canonical: Thomas Munro as per buildfarm
 
@@ -8409,6 +8660,7 @@ Canonical: Tom Kazimiers <tom(at)voodoo-arts(dot)net>
 Canonical: Tom Kincaid <tomjohnkincaid(at)gmail(dot)com>
 
 Canonical: Tom Lane <tgl(at)sss(dot)pgh(dot)pa(dot)us>
+URL-Name: tom-lane
 
 Canonical: Tom Lane (line() test)
 
@@ -8441,6 +8693,7 @@ Alternate: Tomas Vondram
 Alternate: Tomas Vondra <tomas(dot)vondra(at)2ndquadrant(dot)com>
 Alternate: Tomas Vondra <tomas(dot)vondra(at)enterprisedb(dot)com>
 Alternate: Tomas Vondra <tomas(dot)vondra(at)postgresql(dot)org>
+URL-Name: tomas-vondra
 
 Canonical: Tomáš Záluský <zalusky(at)centrum(dot)cz>
 
@@ -8458,6 +8711,7 @@ Canonical: Tomer Fichman <tomer(at)irregular(dot)com>
 Canonical: Tommy Li <tommy(at)coffeemeetsbagel(dot)com>
 
 Canonical: Tommy Pavlicek <tommypav122(at)gmail(dot)com>
+URL-Name: tommy-pavlicek
 
 Canonical: Tomohiro Hiramitsu
 
@@ -8513,6 +8767,7 @@ Canonical: Trey Boudreau <trey(at)treysoft(dot)com>
 
 Canonical: Tristan Partin <tristan(at)partin(dot)io>
 Alternate: Tristan Partin <tristan(at)neon(dot)tech>
+URL-Name: tristan-partin
 
 Canonical: Tristen Raab <tristen(dot)raab(at)highgo(dot)ca>
 
@@ -8536,6 +8791,7 @@ Canonical: Tuomas Leikola
 
 Canonical: Tushar Ahuja <tushar(dot)ahuja(at)enterprisedb(dot)com>
 Alternate: tushar <tushar(dot)ahuja(at)enterprisedb(dot)com>
+URL-Name: tushar-ahuja
 
 Canonical: Tyler Brock <tyler(dot)brock(at)gmail(dot)com>
 
@@ -8643,6 +8899,7 @@ Canonical: Vibhor Kumar <vibhor(dot)kumar(at)enterprisedb(dot)com>
 Canonical: Vicky Vergara <vicky_vergara(at)hotmail(dot)com>
 
 Canonical: Victor Drobny <v(dot)drobny(at)postgrespro(dot)ru>
+URL-Name: victor-drobny
 
 Canonical: Victor Giannakouris - Salalidis <victorasgs(at)gmail(dot)com>
 
@@ -8662,6 +8919,7 @@ Canonical: Victor Yegorov <vyegorov(at)gmail(dot)com>
 Canonical: Victoria Shepard
 
 Canonical: vignesh C <vignesh21(at)gmail(dot)com>
+URL-Name: vignesh-c
 
 Canonical: Vignesh K <vignesh(dot)kr(at)zohocorp(dot)com>
 
@@ -8676,6 +8934,7 @@ Canonical: Vik Fearing <vik(at)postgresfriends(dot)org>
 Alternate: Vik Fearing <vik(at)2ndquadrant(dot)fr>
 Alternate: Vik Fearing <vik(dot)fearing(at)2ndquadrant(dot)com>
 Alternate: Vik Fearing <vik(dot)fearing(at)protonmail(dot)com>
+URL-Name: vik-fearing
 
 Canonical: Vikramsingh Kushwaha <vskushwaha(at)mitaoe(dot)ac(dot)in>
 
@@ -8729,6 +8988,7 @@ Canonical: Vitalijus Jefišovas <jefisovas(at)gmail(dot)com>
 Canonical: Vitaliy Garnashevich <vgarnashevich(at)gmail(dot)com>
 
 Canonical: Vitaly Burovoy <vitaly(dot)burovoy(at)gmail(dot)com>
+URL-Name: vitaly-burovoy
 
 Canonical: Vitaly Davydov <v(dot)davydov(at)postgrespro(dot)ru>
 Alternate: Давыдов Виталий <v(dot)davydov(at)postgrespro(dot)ru>
@@ -8846,6 +9106,7 @@ Alternate: sunw.fnst <936739278(at)qq(dot)com>
 
 Canonical: Wei Wang <wangw(dot)fnst(at)fujitsu(dot)com>
 Alternate: Wei Wang (Fujitsu) <wangw(dot)fnst(at)fujitsu(dot)com>
+URL-Name: wei-wang
 
 Canonical: Weiping Qu
 
@@ -8858,6 +9119,7 @@ Canonical: Wenbo Lin <linwenbo1994(at)gmail(dot)com>
 Canonical: Wenchao Zhang <zwcpostgres(at)gmail(dot)com>
 
 Canonical: wenhui qiu <qiuwenhuifx(at)gmail(dot)com>
+URL-Name: wenhui-qiu
 
 Canonical: Wenjing Zeng <wjzeng2012(at)gmail(dot)com>
 Alternate: 曾文旌 <wenjing(dot)zwj(at)alibaba-inc(dot)com>
@@ -8866,6 +9128,7 @@ Alternate: wjzeng <wenjing(dot)zwj(at)alibaba-inc(dot)com>
 Alternate: 曾文旌 <wjzeng2012(at)gmail(dot)com>
 Alternate: wenjing <wjzeng2012(at)gmail(dot)com>
 Alternate: Wenjing <wenjing(dot)zwj(at)alibaba-inc(dot)com>
+URL-Name: wenjing-zeng
 
 Canonical: Wensheng Zhang
 
@@ -8960,6 +9223,7 @@ Canonical: Xingbin She <xingbin(dot)she(at)qq(dot)com>
 Canonical: Xingwang Xiang <v3rdant(dot)xiang(at)gmail(dot)com>
 
 Canonical: Xint Code
+URL-Name: xint-code
 
 Canonical: XlabAI Team of Tencent Xuanwu Lab
 
@@ -8983,6 +9247,7 @@ Canonical: Xun Gong <gongxun0928(at)gmail(dot)com>
 
 Canonical: Xuneng Zhou <xunengzhou(at)gmail(dot)com>
 Alternate: ego alter <xunengzhou(at)gmail(dot)com>
+URL-Name: xuneng-zhou
 
 Canonical: xx Z <xxz030811(at)gmail(dot)com>
 
@@ -8996,6 +9261,7 @@ Canonical: Yamaguchi Atsuo <acrobatcoder(at)gmail(dot)com>
 
 Canonical: Yan Haibo <tristan(dot)yim(at)gmail(dot)com>
 Alternate: Yan Haibo <haibo(dot)yan(at)hotmail(dot)com>
+URL-Name: yan-haibo
 
 Canonical: Yan-Jack Chen <yan-jack(dot)chen(at)nokia-sbell(dot)com>
 
@@ -9136,6 +9402,7 @@ Canonical: Yu Kunpeng <yu443940816(at)live(dot)com>
 Canonical: Yu Liang <luy70(at)psu(dot)edu>
 
 Canonical: Yu Shi <shiy(dot)fnst(at)fujitsu(dot)com>
+URL-Name: yu-shi
 
 Canonical: Yu Wang <wangyu_runtime(at)163(dot)com>
 Alternate: WangYu <wangyu_runtime(at)163(dot)com>
@@ -9157,8 +9424,10 @@ Canonical: Yuelin Wang <violin0613(at)tju(dot)edu(dot)cn>
 Alternate: 王跃林 <violin0613(at)tju(dot)edu(dot)cn>
 Alternate: Yuelin Wang <3020001251(at)tju(dot)edu(dot)cn>
 Alternate: Yuelin Wang <1217816127(at)qq(dot)com>
+URL-Name: yuelin-wang
 
 Canonical: Yugo Nagata <nagata(at)sraoss(dot)co(dot)jp>
+URL-Name: yugo-nagata
 
 Canonical: Yuhang Qiu <iamqyh(at)gmail(dot)com>
 Alternate: 邱宇航 <iamqyh(at)gmail(dot)com>
@@ -9185,6 +9454,7 @@ Alternate: Sokolov Yura <funny(dot)falcon(at)postgrespro(dot)ru>
 Alternate: Юрий Соколов <funny(dot)falcon(at)gmail(dot)com>
 Alternate: Yura Sokolov <funny(dot)falcon(at)gmail(dot)com>
 Alternate: Юрий Соколов <y(dot)sokolov(at)postgrespro(dot)ru>
+URL-Name: yura-sokolov
 
 Canonical: Yuri Astrakhan <yuriastrakhan(at)gmail(dot)com>
 
@@ -9287,6 +9557,7 @@ Canonical: zhang listar <zhanglinuxstar(at)gmail(dot)com>
 
 Canonical: Zhang Mingli <zmlpostgres(at)gmail(dot)com>
 Alternate: Zhang Mingli <avamingli(at)gmail(dot)com>
+URL-Name: zhang-mingli
 
 Canonical: Zhang Wenjie
 
@@ -9342,6 +9613,7 @@ Canonical: Zhichao Liu <zcliu(at)cs(dot)umd(dot)edu>
 Canonical: Zhiguo Zhou <zhiguo(dot)zhou(at)intel(dot)com>
 
 Canonical: Zhihong Yu <zyu(at)yugabyte(dot)com>
+URL-Name: zhihong-yu
 
 Canonical: Zhijie Hou <houzj(dot)fnst(at)fujitsu(dot)com>
 Alternate: Zhijie Hou <houzj(dot)fnst(at)cn(dot)fujitsu(dot)com>
@@ -9349,6 +9621,7 @@ Alternate: Zhijie/侯 志杰 Hou <houzj(dot)fnst(at)fujitsu(dot)com>
 Alternate: Hou zj <houzj(dot)fnst(at)fujitsu(dot)com>
 Alternate: Zhijie Hou (Fujitsu) < <houzj(dot)fnst(at)fujitsu(dot)com>
 Alternate: Zhijie Hou <houzhijie22(at)gmail(dot)com>
+URL-Name: zhijie-hou
 
 Canonical: Zhiyuan Su <suzhiyuan_pg(at)126(dot)com>
 
@@ -9375,6 +9648,7 @@ Alternate: X-MAN
 Alternate: ZizhuanLiu X-MAN <44973863(at)qq(dot)com>
 Alternate: ZizhuanLiu <44973863(at)qq(dot)com>
 Alternate: X-MAN <44973863(at)qq(dot)com>
+URL-Name: zizhuan-liu
 
 Canonical: zk.wang <zackery(dot)wang(at)qq(dot)com>
 
@@ -9391,6 +9665,7 @@ Canonical: zourenli <398740848(at)qq(dot)com>
 
 Canonical: Zsolt Parragi <zsolt(dot)parragi(at)percona(dot)com>
 Alternate: Zsolt Parragi <zsolt(dot)parragi(at)cybertec(dot)at>
+URL-Name: zsolt-parragi
 
 Canonical: Zubeyr Eryilmaz
 

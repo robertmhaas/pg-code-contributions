@@ -8,11 +8,16 @@ The same figures as export-db.py's top_authors, top_opp_committers and
 top_senders views, with every row, plus two that have no view: authors'
 lines shared among all of a commit's authors, and credits other than
 authorship.  Also what the data covers: the latest commit, and which
-months of each list's archive were read.  Leaving rows
-out, and saying so, is up to whatever shows them.
+months of each list's archive were read; and about each person with a
+URL-Name, what doesn't fit in the yearly rows.  Leaving rows out, and
+saying so, is up to whatever shows them.
 
     {"generated": ..., "latest_commit": {"hash": ..., "committed_at": ...},
      "mail": {"pgsql-hackers": {"months": ["2016-01", ...]}},
+     "people": {"robert-haas": {"person", "name", "former_url_names", "addresses",
+                                "committer": {"first": {"hash", "committed_at"},
+                                              "last": {"hash", "committed_at"}},
+                                "recognized": {"section", "username"}}},
      "years": {"2025": {
        "commits": {"count", "first", "last", "complete",
                    "authors": [{"person", "name", "lines", "commits", "committer"}],
@@ -42,6 +47,14 @@ out, and saying so, is up to whatever shows them.
   commits from a later year; for mail, whether all twelve months were
   read.  A mail count leaves out messages from what isn't a person, as
   senders does.
+- people is keyed by current URL-Name; person is the id the yearly rows
+  use.  addresses are those people.txt lists for them, in its order,
+  written as in data/mail.  committer gives the first and last commits
+  they made, or is null if they've made none.  recognized gives the
+  section of the Recognized Contributors page they're listed in, as in
+  data/recognized-contributors.tsv, and their postgresql.org username or
+  null; it's null if they aren't listed, or their listing can't be
+  matched to them by address or name.
 """
 
 import argparse
@@ -53,38 +66,11 @@ import os
 import sys
 
 import commitdata
+import figures
 import people
 
 MONTH_COLUMNS = ['month']
-MENTION_TAGS = [t for t in people.PERSON_TAGS
-                if commitdata.tag_key(t) not in commitdata.AUTHOR_TAGS]
-
-
-def shares(lines, weights):
-    """
-    lines split in proportion to weights, rounded down, with what's left
-    over going one each to the first.
-    """
-    total = sum(weights)
-    split = [lines * w // total for w in weights]
-    for i in range(lines - sum(split)):
-        split[i] += 1
-    return split
-
-
-def weighted_authors(p, commit):
-    """
-    [(person id or None, weight)] for a commit's authors, as described for
-    shared_authors.
-    """
-    tagged = [(commitdata.tag_key(t) == 'author', v) for t, v in commit.tags
-              if commitdata.tag_key(t) in commitdata.AUTHOR_TAGS]
-    found = [(is_author, *p.resolve_value(v))
-             for is_author, v in tagged or [(False, commit.git_author)]]
-    found = [(is_author, pid) for is_author, pid, status in found if status != 'nobody']
-    n = len(found)
-    return [(pid, (n - i) * (2 if is_author else 1))
-            for i, (is_author, pid) in enumerate(found)]
+CONTRIBUTOR_COLUMNS = ['section', 'username', 'name', 'address']
 
 
 def ranked(counts, key, names):
@@ -114,61 +100,17 @@ def main():
         return p.persons[pid].name if pid else nobody
 
     years = collections.defaultdict(dict)
-    authors = collections.defaultdict(lambda: collections.defaultdict(
-        lambda: {'lines': 0, 'commits': 0}))
-    for_others = collections.defaultdict(lambda: collections.defaultdict(
-        lambda: {'lines': 0, 'commits': 0}))
-    shared = collections.defaultdict(lambda: collections.defaultdict(
-        lambda: {'lines': 0, 'commits': 0}))
-    mentions = collections.defaultdict(lambda: collections.defaultdict(
-        lambda: {'mentions': 0, 'tags': {}}))
-    mention_keys = {commitdata.tag_key(t): t for t in MENTION_TAGS}
-    span = {}
-    committer_since = {}
-    for c in data.commits.values():
-        committer, _ = p.resolve(people.clean_name(c.git_author))
-        primary = p.primary_author(c)
-        author = primary[1] if primary else None
-        lines = data.credited_lines(c, reverts_until=datetime.date(c.year, 12, 31))
-        a = authors[c.year][author]
-        a['lines'] += lines
-        a['commits'] += 1
-        # As in top_opp_committers, a commit whose committer or primary
-        # author can't be identified isn't counted as for someone else.
-        if committer and author and committer != author:
-            o = for_others[c.year][committer]
-            o['lines'] += lines
-            o['commits'] += 1
-        weighted = weighted_authors(p, c)
-        if weighted:
-            for (pid, _), n in zip(weighted, shares(lines, [w for _, w in weighted])):
-                shared[c.year][pid]['lines'] += n
-            for pid in {pid for pid, _ in weighted}:
-                shared[c.year][pid]['commits'] += 1
-        else:
-            shared[c.year][None]['lines'] += lines
-            shared[c.year][None]['commits'] += 1
-        for t, v in c.tags:
-            tag = mention_keys.get(commitdata.tag_key(t))
-            pid = tag and p.resolve_value(v)[0]
-            if pid:
-                m = mentions[c.year][pid]
-                m['mentions'] += 1
-                m['tags'][tag] = m['tags'].get(tag, 0) + 1
-        if committer:
-            committer_since.setdefault(committer, c.year)
-        first, last, n = span.get(c.year, (c, c, 0))
-        span[c.year] = (first, c, n + 1)
+    f = figures.commits(data, p)
     latest = next(reversed(data.commits.values()))
 
-    for year, (first, last, n) in span.items():
-        rows = ranked(authors[year], ['lines', 'commits'],
+    for year, (first, last, n) in f.spans.items():
+        rows = ranked(f.authors[year], ['lines', 'commits'],
                       lambda pid: name(pid, '(no one)'))
-        shared_rows = ranked(shared[year], ['lines', 'commits'],
+        shared_rows = ranked(f.shared[year], ['lines', 'commits'],
                              lambda pid: name(pid, '(no one)'))
         for r in rows + shared_rows:
-            since = committer_since.get(r['person'])
-            r['committer'] = since is not None and since <= year
+            since = f.committed.get(r['person'])
+            r['committer'] = since is not None and since[0].year <= year
         years[year]['commits'] = {
             'count': n,
             'first': first.committed_at.isoformat(sep=' '),
@@ -176,9 +118,9 @@ def main():
             'complete': year < latest.year,
             'authors': rows,
             'shared_authors': shared_rows,
-            'for_others': ranked(for_others[year], ['lines', 'commits'],
+            'for_others': ranked(f.for_others[year], ['lines', 'commits'],
                                  lambda pid: name(pid, None)),
-            'mentions': ranked(mentions[year], ['mentions'],
+            'mentions': ranked(f.mentions[year], ['mentions'],
                                lambda pid: name(pid, None)),
         }
 
@@ -192,16 +134,7 @@ def main():
         mail[mailing_list] = {'months': months}
         for path in sorted(glob.glob(os.path.join(directory, '[0-9]' * 4 + '.tsv'))):
             year = int(os.path.basename(path)[:4])
-            senders = collections.defaultdict(lambda: {'messages': 0})
-            n = 0
-            for _, (_, _, from_name, address) in commitdata.read_tsv(
-                    path, people.MAIL_COLUMNS, root):
-                pid, status = p.resolve(people.clean_name(from_name), address)
-                # As in top_senders, messages from what isn't a person, such
-                # as the web forms, aren't counted.
-                if status != 'nobody':
-                    senders[pid]['messages'] += 1
-                    n += 1
+            n, senders = figures.senders(path, p, root)
             loaded = [m for m in months if m.startswith(f'{year}-')]
             years[year].setdefault('mail', {})[mailing_list] = {
                 'count': n,
@@ -211,12 +144,39 @@ def main():
                                   lambda pid: name(pid, '(unidentified)')),
             }
 
+    recognized = {}
+    path = os.path.join(root, 'data', 'recognized-contributors.tsv')
+    for _, (section, username, cname, address) in commitdata.read_tsv(path, CONTRIBUTOR_COLUMNS, root):
+        # The page writes addresses as "jd at example.com".
+        pid, _ = p.resolve(cname, address.replace(' at ', '@') if address else None)
+        if pid:
+            recognized.setdefault(pid, {'section': section, 'username': username or None})
+
+    def commit_ref(c):
+        return {'hash': c.hash, 'committed_at': c.committed_at.isoformat(sep=' ')}
+
+    persons = {}
+    for pid, person in sorted(p.persons.items(), key=lambda kv: kv[1].url_names[:1]):
+        if person.url_names and person.kind != 'none':
+            committed = f.committed.get(pid)
+            persons[person.url_names[0]] = {
+                'person': pid,
+                'name': person.name,
+                'former_url_names': person.url_names[1:],
+                'addresses': list(dict.fromkeys(people.obfuscate(a)
+                                                for _, a in person.identities if a)),
+                'committer': committed and {'first': commit_ref(committed[0]),
+                                            'last': commit_ref(committed[1])},
+                'recognized': recognized.get(pid),
+            }
+
     result = {
         'generated': datetime.datetime.now(datetime.timezone.utc)
                      .isoformat(sep=' ', timespec='seconds'),
         'latest_commit': {'hash': latest.hash,
                           'committed_at': latest.committed_at.isoformat(sep=' ')},
         'mail': mail,
+        'people': persons,
         'years': {str(y): years[y] for y in sorted(years)},
     }
     out = open(args.output, 'w', encoding='utf-8') if args.output else sys.stdout

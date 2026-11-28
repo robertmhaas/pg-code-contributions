@@ -6,7 +6,8 @@ The people named in commits and mail, as listed in people.txt.
     p.resolve_value('Jane Doe <jd@example.com> (test case)')
                             # (person id or None, status)
     p.resolve('Jane Doe', 'jd(at)example(dot)com')   # the same, from a name and address
-    p.persons[pid]          # Person: id, name, address, kind, identities
+    p.persons[pid]          # Person: id, name, address, kind, identities, url_names
+    p.by_url_name['jane-doe']   # the person id with that URL-Name, current or former
     p.authors(commit)       # [(value, person id, status)] for commit.authors,
                             # without those that identify no one, such as AI tools
     p.primary_author(commit)   # the first of those, credited with the lines
@@ -15,6 +16,12 @@ A person id is the stanza's Canonical: value, so it changes if that's
 edited.  update-people.py adds what new commits and mail bring, and people
 edit the file by hand to merge, split or rename; see README.md.  This
 module only reads it.
+
+A person's URL-Name is a stable name for them in URLs, such as
+"robert-haas".  update-people.py gives one to people who contribute
+enough, made by url_name() from the Canonical name; after that it doesn't
+change unless it's edited by hand.  The first URL-Name line is the current
+one; any others are former ones, which still identify the person.
 
 An address belongs to one person.  A name usually does; when several
 people have it, it identifies none of them on its own.  Names are compared
@@ -55,7 +62,8 @@ import commitdata
 
 MAIL_COLUMNS = ['message_id', 'sent_at', 'from_name', 'from_address']
 REGISTRY = 'people.txt'
-REGISTRY_KEYS = ('Canonical', 'Alternate', 'Kind', 'Distinct')
+REGISTRY_KEYS = ('Canonical', 'Alternate', 'Kind', 'Distinct', 'URL-Name')
+URL_NAME = re.compile(r'[a-z0-9]+(?:-[a-z0-9]+)*')
 KINDS = ('none',)
 
 # Letters NFKD doesn't take apart.
@@ -78,6 +86,19 @@ tag_key = commitdata.tag_key
 def is_person_tag(tag):
     """Whether a tag is one of PERSON_TAGS, ignoring case and spacing."""
     return tag_key(tag) in {t.lower() for t in PERSON_TAGS}
+
+
+def url_name(name):
+    """
+    A URL-Name made from a name: accents folded, lowercased, and each run
+    of other characters a hyphen, so "Álvaro Herrera" is "alvaro-herrera"
+    and "D'Arcy Cain" is "darcy-cain".
+    None if the name has letters that don't fold to ASCII.
+    """
+    words = re.findall(r'\w+', re.sub(r"['’]", '', fold(name)).replace('_', ' '))
+    if not words or any(not w.isascii() for w in words):
+        return None
+    return '-'.join(words)
 
 
 def address_key(address):
@@ -227,6 +248,7 @@ class Person:
     identities: list    # [(name, address)], the Canonical first
     where: str          # file:line of the stanza
     distinct: list = dataclasses.field(default_factory=list)   # [(name, address)] of others it isn't
+    url_names: list = dataclasses.field(default_factory=list)  # current URL-Name first, then former ones
 
     def is_not(self, other):
         """Whether this stanza says it isn't the other person."""
@@ -243,6 +265,7 @@ class People:
         self.by_name = collections.defaultdict(set)  # name node: ids
         self.by_bare_name = collections.defaultdict(set)   # ... in identities without an address
         self.pairs = collections.defaultdict(set)    # id: {(name node, address)}
+        self.by_url_name = {}                        # URL-Name, current or former: id
         self.problems = []
 
     def add_person(self, person):
@@ -250,6 +273,12 @@ class People:
             self.problems.append(f'{person.where}: another person is {person.id!r}')
             return
         self.persons[person.id] = person
+        for u in person.url_names:
+            if not URL_NAME.fullmatch(u):
+                self.problems.append(f'{person.where}: bad URL-Name {u!r}')
+            other = self.by_url_name.setdefault(u, person.id)
+            if other != person.id:
+                self.problems.append(f'{person.where}: URL-Name {u!r} belongs to {other!r} too')
         for name, address in person.identities:
             self.index(person.id, name, address, person.where)
 
@@ -369,7 +398,8 @@ def load(root=commitdata.ROOT, path=None):
         identities = [(name, address)] + [parse_identity(v) for k, v in stanza if k == 'Alternate']
         people.add_person(Person(canonical[0], name, address, 'none' if 'none' in kinds else 'person',
                                  identities, where,
-                                 [parse_identity(v) for k, v in stanza if k == 'Distinct']))
+                                 [parse_identity(v) for k, v in stanza if k == 'Distinct'],
+                                 [v for k, v in stanza if k == 'URL-Name']))
     return people
 
 
