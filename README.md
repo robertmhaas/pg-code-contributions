@@ -245,11 +245,11 @@ one after it.
 | `fetch-contributors.py` | writes `data/recognized-contributors.tsv` from the website's Recognized Contributors page |
 | `commitdata.py`       | loads the commit data with the overrides applied          |
 | `people.py`           | loads `people.txt` and maps names and addresses to people |
-| `figures.py`          | counts each person's lines, commits, credits and messages by year |
+| `figures.py`          | counts each person's lines, commits, credits and messages by year, and what each commit counted for |
 | `check-commits.py`    | reports problems with the commit data and overrides       |
 | `check-people.py`     | reports problems with `people.txt`; `--review` lists likely merges |
 | `export-db.py`        | writes everything as a PostgreSQL dump, with report views |
-| `export-json.py`      | writes the yearly figures as JSON                         |
+| `export-json.py`      | writes the yearly figures, and what each commit counted for, as JSON |
 
 Each script's docstring gives its rules, its output format and how to run
 it.

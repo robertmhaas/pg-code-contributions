@@ -9,8 +9,9 @@ top_senders views, with every row, plus two that have no view: authors'
 lines shared among all of a commit's authors, and credits other than
 authorship.  Also what the data covers: the latest commit, and which
 months of each list's archive were read; and about each person with a
-URL-Name, what doesn't fit in the yearly rows.  Leaving rows out, and
-saying so, is up to whatever shows them.
+URL-Name, what doesn't fit in the yearly rows; and what each commit
+counted for.  Leaving rows out, and saying so, is up to whatever shows
+them.
 
     {"generated": ..., "latest_commit": {"hash": ..., "committed_at": ...},
      "mail": {"pgsql-hackers": {"months": ["2016-01", ...]}},
@@ -18,6 +19,11 @@ saying so, is up to whatever shows them.
                                 "committer": {"first": {"hash", "committed_at"},
                                               "last": {"hash", "committed_at"}},
                                 "recognized": {"section", "username"}}},
+     "commits": {"d31084e9d11": {"year", "committed_at", "subject", "insertions",
+                                 "lines", "adjustment": {"kind", ...}, "reverts",
+                                 "committer", "for_others",
+                                 "authors": [{"person", "name", "lines"}],
+                                 "mentions": [{"tag", "person"}]}},
      "years": {"2025": {
        "commits": {"count", "first", "last", "complete",
                    "authors": [{"person", "name", "lines", "commits", "committer"}],
@@ -55,6 +61,17 @@ saying so, is up to whatever shows them.
   data/recognized-contributors.tsv, and their postgresql.org username or
   null; it's null if they aren't listed, or their listing can't be
   matched to them by address or name.
+- commits has every commit, oldest first, each on a line of its own.
+  lines is its credited lines as counted in its year, so a revert in a
+  later year doesn't take them away; insertions is the lines git counts.
+  adjustment is the line adjustment in effect, its kind and details as in
+  data/line-adjustments, or null.  reverts says whether it reverts other
+  commits.  committer is the person id of who made it, or null.  authors
+  are its authors as weighted for shared_authors, the primary author
+  first, each with their share of the lines; for an author who can't be
+  identified, person is null and name is the name in the tag.
+  for_others says whether it's counted in for_others, for committer.
+  mentions are the credits it's counted for in mentions.
 """
 
 import argparse
@@ -152,6 +169,27 @@ def main():
         if pid:
             recognized.setdefault(pid, {'section': section, 'username': username or None})
 
+    def author_name(value, pid):
+        return name(pid, None) or people.clean_name(value)
+
+    commits = {}
+    for h, cr in f.credits.items():
+        c = cr.commit
+        commits[h] = {
+            'year': c.year,
+            'committed_at': c.committed_at.isoformat(sep=' '),
+            'subject': c.subject,
+            'insertions': c.insertions,
+            'lines': cr.lines,
+            'adjustment': c.adjustment and {'kind': c.adjustment.kind, **c.adjustment.details},
+            'reverts': c.is_revert,
+            'committer': cr.committer,
+            'for_others': cr.for_others,
+            'authors': [{'person': pid, 'name': author_name(v, pid), 'lines': n}
+                        for v, pid, n in cr.authors],
+            'mentions': [{'tag': tag, 'person': pid} for tag, pid in cr.mentions],
+        }
+
     def commit_ref(c):
         return {'hash': c.hash, 'committed_at': c.committed_at.isoformat(sep=' ')}
 
@@ -177,11 +215,16 @@ def main():
                           'committed_at': latest.committed_at.isoformat(sep=' ')},
         'mail': mail,
         'people': persons,
+        'commits': commits,
         'years': {str(y): years[y] for y in sorted(years)},
     }
+    # A commit to a line, or there'd be a million of them.
+    text = json.dumps({**result, 'commits': None}, ensure_ascii=False, indent=1)
+    lines = ',\n'.join(f'  {json.dumps(h)}: {json.dumps(c, ensure_ascii=False, separators=(",", ":"))}'
+                       for h, c in commits.items())
+    text = text.replace('\n "commits": null', f'\n "commits": {{\n{lines}\n }}', 1)
     out = open(args.output, 'w', encoding='utf-8') if args.output else sys.stdout
-    json.dump(result, out, ensure_ascii=False, indent=1)
-    out.write('\n')
+    out.write(text + '\n')
     if args.output:
         out.close()
 
