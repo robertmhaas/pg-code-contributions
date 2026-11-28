@@ -1,113 +1,143 @@
 # PostgreSQL code contribution data
 
-Data about who contributes to PostgreSQL: every commit on `master`, with
-the credits in its message, and every message posted to pgsql-hackers.
-It's what the yearly contribution posts are computed from.
+Data about who contributes to the PostgreSQL development process. We
+extract data from the commit log, and count messages posted to
+pgsql-hackers. This data is visualized here:
 
-The data is extracted by scripts and then corrected by hand. If you find
-something wrong about yourself or anyone else, see
-[Corrections](#corrections) for what to put in a pull request.
+https://rhaas.dev/projects/contributions/
 
-## How contributions are counted
+I do not intend to present the way that this repository categorizes
+things as normative or official. I've attempted to build something
+that seems reasonable and fair to me, but you're welcome to build
+your own thing that works differently, or suggest improvements to this
+one. Since all of the data gathered here is public, you can also use
+the data to build your own reports that differ from mine in whatever
+ways seem useful to you.
 
-### Commits and lines
+I don't currently have plans to try to collect data here on non-code
+contributions, or contributions to repositories other than PostgreSQL
+itself. It's possible that I may make such plans in the future, or
+that someone may submit a pull request to add functionality. Right
+now, that's out of scope.
 
-- Every commit reachable from `master` counts. History there is linear,
-  so a back-patch counts once, on `master`.
-- A commit belongs to the UTC year of its committer date. A commit is
-  never dated earlier than the commit before it on `master`, because
-  `master` only moves forward.
-- A commit's size is the lines it inserts, as counted by
-  `git log --shortstat -w -M`. `-w` ignores whitespace-only changes, so
-  reindenting code doesn't count and a pgindent run counts only the lines
-  it actually changed. `-M` detects renames, so a moved file doesn't count
-  as new code. Deleted lines count for nothing.
+Data before 2016 is currently inaccurate and shouldn't be used. What's
+missing is tag extraction for earlier years, which will have to be
+done by turning prose credits (like "reviewed by Robert") into real
+commit tags (like "Reviewed-by: Robert Haas <robertmhaas@gmail.com>")
+via tag overrides.
 
-Some commits insert many more lines than the work behind them, so their
-lines are adjusted:
+## Counting Lines
 
-- A **reverted** commit is credited with no lines, and neither is the
-  revert. If the revert is itself reverted, the original is credited
-  again. The yearly posts count a revert only if it happened in the same
-  year as the commit.
-- A **mechanical** commit is credited only with the lines that aren't
-  mechanical. Mechanical lines are pgindent runs and similar reformatting,
-  copyright updates, imported or generated files, and code moved from
-  one file to another. This applies only to commits of 300 lines or more
-  whose lines are at least half mechanical. Translation updates are
-  mechanical at any size.
+Lines of code are not a great way to judge depth of contribution,
+because it's easy to write a lot of code without accomplishing
+anything very useful, and it's possible to write very little code and
+do something amazing. Nonetheless, I find it better to have some
+information about the number of lines that each person changed, so
+this repository works that out.
 
-The rules that find these commits are in `classify-commits.py`. They're
-meant to be mostly right, and the ones they get wrong are corrected by
-hand.
+I only count lines inserted. Deleting lines of code is valuable and
+sometimes a lot of work, but on the whole I think adding code is a
+more interesting metric, so I only count insertions. I do not
+distinguish between different types of insertions, so adding actual
+C code counts the same as adding documentation or comments or test
+case files. This might be something to refine in the future.
 
-### Authors and other credits
+Lines are counted using `git log --shortstat -w -M`. `-w` ignores
+whitespace-only changes. `-M` detects and discounts renames.
 
-A commit's authors are the people in its `Author` and `Co-authored-by`
-tags, in the order listed. If it has either tag, those people are its
-only authors, and the git author doesn't count, so a committer who wrote
-part of a patch has to list themselves. Only a commit with neither tag is
-credited to its git author.
+Some commits are marked so that their lines are not counted in the
+statistics, or only some of their lines are counted. When a commit is
+reverted, neither the lines added by the original commit nor the lines
+added by the revert commit are counted. Some commits, like translation
+updates, copyright updates, moving code between files, and committing
+generated files, are judged to be mechanical commits; their lines are
+also not counted. Translation updates are always marked as mechanical,
+and other commits are marked as mechanical if they insert at least 300
+lines and at least half of the inserted lines appear to be mechanical.
+If a commit looks to be partially mechanical, we try to count the lines
+for the non-mechanical portions only.
 
-The **first author listed is the primary author**, and is credited with
-all of the commit's lines.
+For my blog posts, I only count reverts that happen during the same
+year as the original commit. This tends to be a reasonably good rule,
+because I don't want to go and update blog posts after the fact, and
+also because a lot of what gets reverted tends to be stuff committed
+in March or April, and it's usually gone by December of that year.
+Reports that are continuously updated can count reverts no matter when
+they happen.
 
-Other people are credited by role, with no lines: `Reviewed-by`,
-`Reported-by`, `Tested-by`, `Suggested-by` and `Diagnosed-by`.
+## Authorship
 
-Many older commit messages give credit only in prose, as in "Patch by
-Jane Doe, reviewed by John Roe", and some tags are malformed. Tag fixes
-(see below) turn these into the tags above. That has been done for
-commits since 2011.
+The authors of a commit are understood to be the people who are credited
+by an `Author` or `Co-authored-by` trailer, either one written in the
+actual commit message or one reconstructed from the prose description
+therein. If nobody has an `Author` or `Co-authored-by` trailer, then
+the committer, meaning whoever is listed as the git `Author`, is taken
+to be sole author of the commit. A committer who wishes to receive
+partial authorship credit for someone else's patch in these statistics
+must list themselves as an author or co-author.
 
-Committers are also counted for the lines of other people's patches they
-committed. A commit's committer is its git author, which PostgreSQL's
-committers set to themselves.
+It's impossible to know from looking at a commit message how much work
+each person did. Historically, I did the simplest thing possible:
+authorship was attributed entirely to the first author or co-author, and
+the rest were ignored. That method is still used, but now there's also a
+second method, where we attribute each commit to all of the authors (so
+the number of author credits is much larger than the number of commits)
+and divide the lines among the authors (so that the total number of
+lines attributed to all people is the same as in the first-author
+method).
 
-### Mail
+When this second method is used, the lines are not divided equally.
+Earlier authors get more, and if there are both authors and co-authors,
+the authors are weighted more heavily than the co-authors. In a simple
+case where two people are credited, and both are authors or both are
+co-authors, 2/3 of the lines are attributed to the first author, and
+1/3 to the second author; with four authors, the lines would be divided
+4/10 to the first author, 3/10 to the second, 2/10 to the third, and
+1/10 to the fourth. When there is a mix of authors and co-authors, the
+weights assigned to the authors are doubled, so a patch with two
+authors followed by a co-author would give 6/11 of the lines to the
+first author, 4/11 to the second author, and 1/11 to the third author.
+Naturally, this is completely arbitrary, and might be wildly wrong in
+any particular case, but we don't have a way to know what is right.
 
-Each message posted to pgsql-hackers counts once, for its sender, in the
-year of the archive file it's in. The rules for reading the archive are in
-`extract-mail.py`.
+The weighted method doesn't usually produce dramatically different
+results than the first-author method. Sometimes it does: there are
+some big commits that have multiple authors, and sometimes a certain
+person's work in a particular year consists mostly of being involved
+in one of those big commits. On the whole, the weighted method tends
+to increase the apparent contribution of committers relative to
+non-committers, since committers fix up a lot of patches before
+pushing them. Whether that's fair or not is in the eye of the beholder.
 
-### People
+## People
 
-Names and addresses in commits and mail are mapped to people through
-`people.txt`. An address belongs to one person. A name usually does, and
-names are compared ignoring case, accents, punctuation and word order. A
-name that several people share identifies none of them on its own. So
-does a bare first name. The lookup rules are in `people.py`.
+Identifying people is hard. Generally, they are identified by a name
+or an email address or both, but sometimes the same person uses more
+than one email address. People are also sometimes known by more than
+one name, either because they have an alias, or because they change
+their name, or due to typos. `people.txt` records what we think people's
+canonical names are, and all of the other names and email addresses
+that we have for them.
+
+Some people (but not all of them) are given a `URL-Name` in `people.txt`.
+That's a stable name, suitable for inclusion in a URL, that this
+repository generates for that person. I don't do this for everyone
+because it doesn't seem useful to build a contributor profile for
+every person who has ever sent a single email to the list; people
+get a `URL-Name` when they meet an activity threshold.
 
 Tools such as Coverity are marked as not being people, and aren't
 credited as authors.
 
 ## Corrections
 
-Nothing under `data/` is edited by hand. Scripts regenerate it, and the
-corrections are kept separately:
+Everything in `data` is autogenerated and shouldn't be changed except
+by the automated scripts. Where the autogenerated results are inaccurate,
+the usual fix is to add something to `overrides`.
 
-| what's wrong                                               | where to fix it                     |
-|------------------------------------------------------------|-------------------------------------|
-| a commit's credits: someone missing, in the wrong role, the authors in the wrong order, a misspelled name | `overrides/tag-fixes/YYYY.tsv`      |
-| a commit's lines: a revert or mechanical change missed, or one found wrongly | `overrides/line-adjustments/YYYY.tsv` |
-| a person split in two, two people merged, the wrong name shown | `people.txt`                        |
-
-In a pull request:
-
-- Put a `#` comment above your rows saying why, quoting the commit message
-  or linking the discussion. That's the evidence a reviewer will check.
-- Run `python3 check-commits.py` and `python3 check-people.py`, and fix
-  anything they report.
-
-The override files use PostgreSQL's COPY text format: tab-separated, with
-a header row and `#` comments. `YYYY` is the commit's year, which is the
-`data/commits/` file it's in, and rows go in commit order, oldest first.
-Hashes are written as in `data/commits/`.
-
-### Tag fixes
-
-`overrides/tag-fixes/YYYY.tsv` changes the tags parsed from commit
-messages (`data/tags/`). Its columns are `hash`, `verb`, `tag` and
+When the role someone played in a commit isn't properly recorded, the
+solution is to add something to `overrides/tag-fixes/YYYY.tsv`. Each
+non-comment line has four tab-separated fields: `hash`, `verb`, `tag` and
 `value`. For example:
 
 ```
@@ -117,153 +147,48 @@ messages (`data/tags/`). Its columns are `hash`, `verb`, `tag` and
 0d9937d1185	append	Co-authored-by	Robert Haas (subtractions)
 ```
 
-Each tag of a commit is fixed separately. Tags are matched ignoring case
-and spacing, so a fix to `Reviewed-by` also applies to `Reviewed-By` and
-`Reviewed by`.
+`insert` says the value should be logically inserted before all existing
+entries for the same tag; here, Dagfinn is inserted ahead of any other
+authors. `append` adds a value after existing entries for the same tag.
+`delete` removes matching entries. `replace` throws away all existing
+entries for that tag and inserts the given entries in their place. Don't
+combine it with any other verb.
 
-- `insert` adds a value before the tag's existing values, and `append`
-  adds one after them, in file order. If the commit has no values for that
-  tag, they go before or after all of its tags.
-- `delete` removes every value that matches exactly.
-- `replace` discards all of the tag's values and puts the `replace` rows
-  where the first value was. Don't use it with other verbs on the same tag.
+Apart from `Author` and `Co-authored-by`, the tags we use to credit
+people are `Reviewed-by`, `Reported-by`, `Tested-by`, `Suggested-by`
+and `Diagnosed-by`.
 
-So for a tag with values `a b c`, the fixes `insert d`, `insert e`,
-`append f` and `delete b` give `d e a c f`. To make someone the primary
-author, put them first.
+Many older commit messages give credit only in prose, as in "Patch by
+Jane Doe, reviewed by John Roe", and some tags are malformed. Tag fixes
+turn these into the tags above.
 
-Fixes put credits in a standard form:
+If the automatic logic has made a wrong judgment about whether a certain
+commit is a revert, or of which commits it reverted, or of whether it was
+mechanical, that can be fixed in `overrides/line-adjustments/YYYY.tsv`.
 
-- **One person per tag**, with a gloss in parentheses where the message
-  says what they did: `Co-authored-by: Fred Smith (test case)`.
-- **Standard keys**: `Author`, `Co-authored-by`, `Reviewed-by`,
-  `Reported-by`, `Tested-by`, `Suggested-by` and `Diagnosed-by`. A synonym
-  or misspelling is replaced, so `Spotted-by` becomes `Reported-by` and
-  `Reivewed-by` becomes `Reviewed-by`.
-- **Full names**: "me", or the committer's first name, becomes the
-  committer's name. A first name spelled out elsewhere in the message
-  becomes the full name.
+If the automatic logic has merged two people into a single individual in
+`people.txt` or has failed to merge two entries that actually are a single
+human being, the fix is to update `people.txt`.
 
-Fixes follow what the message says:
+Pull requests are welcome. Run `check-commits.py` and `check-people.py`
+first.
 
-- Writing or editing part of the patch, including "kibitzing" and
-  rewriting comments, makes someone a co-author. So does "based on an
-  earlier patch by X".
-- Reviewing or testing a patch never makes someone an author, and
-  neither do suggestions about its wording or comments, which are review.
-- Proposing a fix that the patch implements is `Suggested-by`, not
-  authorship.
-- "Reported", "noted", "pointed out" and "per X" are `Reported-by`.
-- A credit to an AI tool goes to the person or organization that used
-  it, with the tool in a gloss: `Jane Doe (using Claude)`.
-- If the message credits no one as author, no `Author` tag is added, and
-  the git author gets the credit.
+## Mail
 
-### Line adjustments
+`extract-mail.py` processes `mbox` files downloaded from `postgresql.org`
+and writes the results into `data/mail`. There is nothing to override
+here.
 
-`overrides/line-adjustments/YYYY.tsv` corrects the adjustments that
-`classify-commits.py` writes to `data/line-adjustments/`. Its columns are
-`hash`, `kind` and `details`. For example:
+## Contributors
 
-```
-# Markup conversion: no more SGML empty tags.
-c29c578908d	mechanical
+`fetch-contributors.py` reads the lists of core team members, past and
+current major contributors, and past and current significant contributors,
+and writes the results to `data/recognized-contributors.tsv`. There is
+nothing to override here, either.
 
-# Reverted in "Revert 56-bit relfilenode change and follow-up commits."
-05d4cbf9b6b	revert	reverted-by=a448e49bcbe,revert-date=2022-09-28
-```
+## Reporting
 
-A row replaces every generated row for its commit. `kind` is one of:
-
-- `mechanical`: the commit's lines aren't credited, except
-  `residual=N` lines if `details` gives that.
-- `revert`: the commit was reverted. `details` has
-  `reverted-by=HASH`, the reverting commit, and may have `residual=N` and
-  `revert-date=YYYY-MM-DD`, which must be the reverting commit's UTC date.
-- `normal`: the commit is credited in full. Use this for a commit the
-  rules wrongly found to be mechanical or reverted, or for a revert that
-  should be credited for lines of its own.
-
-### people.txt
-
-`people.txt` has one stanza per person, separated by blank lines:
-
-```
-Canonical: Robert Haas <robertmhaas(at)gmail(dot)com>
-Alternate: Robert Hass <robertmhaas(at)gmail(dot)com>
-Alternate: Robert Haas <rhaas(at)postgresql(dot)org>
-URL-Name: robert-haas
-```
-
-- `Canonical:` is the name and address to show the person by. It also
-  identifies them in reports, so it must be unique.
-- `Alternate:` is another name and address the person has used, or a
-  name or address on its own.
-- `Distinct:` names someone with a similar name who is a different
-  person, so `check-people.py --review` stops suggesting them as a merge.
-- `Kind: none` marks something that isn't a person, such as a tool or a
-  stray word.
-- `URL-Name:` is a stable name for the person in URLs. The first is the
-  current one; any after it are former ones, kept so that links to them
-  still work. No two people can share one, current or former. They go
-  at the end of the stanza.
-
-Addresses are written as in `data/mail/` (`(at)` and `(dot)`), or
-plainly.
-
-`update-people.py` adds new names and addresses from new commits and
-mail, but it never merges, moves or removes anything. To merge two
-stanzas, move one's lines into the other. To split one, move lines out.
-To change how someone is shown, edit `Canonical:`.
-
-`update-people.py` also gives a URL-Name to everyone who, since 2016, has
-written at least 500 lines (counted either way) in a year or 1,000 in
-all, been credited for something other than authorship at least 10
-times in a year or 20 in all, or sent at least 100 messages to
-pgsql-hackers in a year or 200 in all. It makes the URL-Name from the
-Canonical name, accents folded, lowercased and hyphenated, and after
-that never changes it. If that name is taken, or the Canonical name has
-no ASCII form, it says so and leaves the choice to someone editing the
-file. When a Canonical name changes, `check-people.py --review` lists
-the person, so that a new URL-Name can be put first, keeping the old
-one after it.
-
-## Files and scripts
-
-- `data/` is written by scripts. Its files are in PostgreSQL's COPY text
-  format, one per year, with a header row. Row order is meaningful, so the
-  files aren't meant to be loaded into a database as they are.
-- `overrides/` and `people.txt` are edited by hand, as above.
-  `update-people.py` also adds to `people.txt`.
-
-| script                | what it does                                              |
-|-----------------------|-----------------------------------------------------------|
-| `extract-commits.py`  | writes `data/commits/` and `data/tags/` from a PostgreSQL clone |
-| `classify-commits.py` | writes `data/line-adjustments/`: reverted and mechanical commits |
-| `extract-mail.py`     | writes `data/mail/` from the archive's mbox files         |
-| `update-people.py`    | adds new names, addresses and URL-Names to `people.txt`   |
-| `fetch-contributors.py` | writes `data/recognized-contributors.tsv` from the website's Recognized Contributors page |
-| `commitdata.py`       | loads the commit data with the overrides applied          |
-| `people.py`           | loads `people.txt` and maps names and addresses to people |
-| `figures.py`          | counts each person's lines, commits, credits and messages by year, and what each commit counted for |
-| `check-commits.py`    | reports problems with the commit data and overrides       |
-| `check-people.py`     | reports problems with `people.txt`; `--review` lists likely merges |
-| `export-db.py`        | writes everything as a PostgreSQL dump, with report views |
-| `export-json.py`      | writes the yearly figures, and what each commit counted for, as JSON |
-
-Each script's docstring gives its rules, its output format and how to run
-it.
-
-A GitHub Action (`.github/workflows/extract-commits.yml`) keeps the commit
-data current. It runs `extract-commits.py`, `classify-commits.py` and
-`update-people.py`, and commits the result. Mail isn't automated, because
-downloading the archive needs a postgresql.org community account. After
-`extract-mail.py`, run `update-people.py` by hand. A second Action
-(`.github/workflows/fetch-contributors.yml`) runs `fetch-contributors.py`
-weekly and commits with a message from `contributors-message.py`, which
-names who was added or moved.
-
-To run reports:
+To load all the data into a database, do something like this:
 
 ```sh
 python3 export-db.py -o contributions.sql
@@ -271,7 +196,4 @@ createdb contributions
 psql -q -f contributions.sql contributions
 ```
 
-```sql
-SELECT "#", author, lines, pct_lines, cum_pct_lines, commits
-  FROM top_authors WHERE year = 2025 ORDER BY "#" LIMIT 30;
-```
+If JSON is more convenient, run `export-json.py`.

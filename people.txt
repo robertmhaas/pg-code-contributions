@@ -1,4 +1,4 @@
-# The people named in PostgreSQL commits and mail.  See README.md.
+# The people named in PostgreSQL commits and mail.
 #
 # A stanza per person, separated by blank lines:
 #
@@ -7,6 +7,8 @@
 #                               or a name or address on its own
 #   Kind: none                  not a person: a tool, a form, a stray word
 #   Distinct: Name <address>    someone else, who isn't this person
+#   URL-Name: name              a stable name for them in URLs; any after
+#                               the first are former ones, still honored
 #
 # Addresses are written as in data/mail, or plainly.  update-people.py only
 # adds to this file; merge, split and rename by editing it.

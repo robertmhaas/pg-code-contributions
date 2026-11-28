@@ -14,8 +14,8 @@ The people named in commits and mail, as listed in people.txt.
 
 A person id is the stanza's Canonical: value, so it changes if that's
 edited.  update-people.py adds what new commits and mail bring, and people
-edit the file by hand to merge, split or rename; see README.md.  This
-module only reads it.
+edit the file by hand to merge, split or rename, as its header says.
+This module only reads it.
 
 A person's URL-Name is a stable name for them in URLs, such as
 "robert-haas".  update-people.py gives one to people who contribute
