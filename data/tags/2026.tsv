@@ -11986,3 +11986,20 @@ b59ec01d944	Discussion	https://www.postgresql.org/message-id/CAN4CZFOHfK1dpJijJw
 e87b024bfb8	Author	Raja Sai Pranav <rajasaipranav0@gmail.com>
 e87b024bfb8	Discussion	https://postgr.es/m/19890-293babc93c520dc8@postgresql.org
 e87b024bfb8	Backpatch-through	15
+9b0d1a35397	Reported-by	Peter Geoghegan <pg@bowt.ie>
+9b0d1a35397	Discussion	https://postgr.es/m/CAH2-Wzm1GpQ9qixP=Xs2TYdfnLM88OZ=yUFHNuajS_W7U90-tQ@mail.gmail.com
+9b0d1a35397	Author	Andrey Borodin <x4mmm@yandex-team.ru>
+f836f25b6f0	Author	Shihao Zhong <zhong950419@gmail.com>
+f836f25b6f0	Discussion	https://postgr.es/m/CAGRkXqQ7d+B+XDCNR0oUmG55EJ421HPj3saWONU2Uc0VKqARWg@mail.gmail.com
+f836f25b6f0	Backpatch-through	15
+04475b6cf82	Author	Andrew Dunstan <andrew@dunslane.net>
+04475b6cf82	Author	Nazir Bilal Yavuz <byavuz81@gmail.com>
+04475b6cf82	Author	Rui Zhao <zhaorui126@gmail.com>
+04475b6cf82	Reviewed-by	Tristan Partin <tristan@partin.io>
+04475b6cf82	Reviewed-by	Chao Li <li.evan.chao@gmail.com>
+04475b6cf82	Discussion	https://postgr.es/m/8cb366d6-a30f-49a4-b5d3-a5dfc0f2fea2@dunslane.net
+c1dd701fb5f	Author	Raja Sai pranav <rajasaipranav0@gmail.com>
+c1dd701fb5f	Reviewed-by	Tom Lane <tgl@sss.pgh.pa.us>
+c1dd701fb5f	Discussion	https://postgr.es/m/CAPHduZBBQngHopmSnOJ589EKOQPehFaoJD+7eG=tJ5_jN-aOqQ@mail.gmail.com
+c1dd701fb5f	Discussion	https://postgr.es/m/CAPHduZB9te2EFA1-qG3CL9W1rUhHr3=QkuJCCufPG4d8i8YGRg@mail.gmail.com
+c1dd701fb5f	Backpatch-through	17

@@ -3181,3 +3181,7 @@ b59ec01d944	Heikki Linnakangas	2026-11-27 22:30:10 +0200	2	Reset SIGCHLD in stan
 cf9d92d1f75	Tom Lane	2026-11-27 20:14:27 -0500	24	Introduce get_numeric_infinity() and get_numeric_nan().
 7622c7db525	Michael Paquier	2026-11-28 15:54:42 +0900	9	libpq: Do not leave residue in result of passwordFromFile()
 e87b024bfb8	Michael Paquier	2026-11-28 16:48:44 +0900	11	pg_receivewal: Skip LZ4-compressed segments with incomplete frames
+9b0d1a35397	Alexander Korotkov	2026-11-28 22:43:47 +0200	66	Fix GiST contained-by scans of multiranges
+f836f25b6f0	Michael Paquier	2026-11-29 12:34:45 +0900	16	Detach parallel DSM segment after workers have exited
+04475b6cf82	Andrew Dunstan	2026-11-29 09:38:05 -0500	257	Add ASCII fast path to Unicode normalization functions
+c1dd701fb5f	Tom Lane	2026-11-29 11:42:51 -0500	78	Fix overflow problems in btree_gist's interval distance function.
