@@ -12003,3 +12003,38 @@ c1dd701fb5f	Reviewed-by	Tom Lane <tgl@sss.pgh.pa.us>
 c1dd701fb5f	Discussion	https://postgr.es/m/CAPHduZBBQngHopmSnOJ589EKOQPehFaoJD+7eG=tJ5_jN-aOqQ@mail.gmail.com
 c1dd701fb5f	Discussion	https://postgr.es/m/CAPHduZB9te2EFA1-qG3CL9W1rUhHr3=QkuJCCufPG4d8i8YGRg@mail.gmail.com
 c1dd701fb5f	Backpatch-through	17
+a68bb26f294	Author	Tom Lane <tgl@sss.pgh.pa.us>
+a68bb26f294	Discussion	https://postgr.es/m/734729.1795992285@sss.pgh.pa.us
+a68bb26f294	Backpatch-through	15
+88771ce3c6a	Reported-by	Alperen Keles <alpkeles99@gmail.com>
+88771ce3c6a	Author	Matheus Alcantara <matheusssilv97@gmail.com>
+88771ce3c6a	Reviewed-by	ZizhuanLiu X-MAN <44973863@qq.com>
+88771ce3c6a	Reviewed-by	Michael Paquier <michael@paquier.xyz>
+88771ce3c6a	Discussion	https://postgr.es/m/19789-b6592eeba8c6f6e1@postgresql.org
+88771ce3c6a	Backpatch-through	15
+03dd453a67c	Reported-by	Yanliang Lei <msdnchina@163.com>
+03dd453a67c	Discussion	https://postgr.es/m/57f57d1a.84e0.1a21c6d1b6c.Coremail.msdnchina@163.com
+03dd453a67c	Backpatch-through	19
+9526a195492	Reported-by	Zheng Hacker <hackerzheng666@gmail.com>
+9526a195492	Author	Shihao Zhong <zhong950419@gmail.com>
+9526a195492	Discussion	https://postgr.es/m/19909-6bd7fafaead0184c@postgresql.org
+9526a195492	Backpatch-through	15
+ea39d58e4b8	Author	Vignesh C <vignesh21@gmail.com>
+ea39d58e4b8	Reviewed-by	Zhijie Hou <houzhijie22@gmail.com>
+ea39d58e4b8	Reviewed-by	Hayato Kuroda <kuroda.hayato@fujitsu.com>
+ea39d58e4b8	Reviewed-by	Amit Kapila <amit.kapila16@gmail.com>
+ea39d58e4b8	Discussion	https://postgr.es/m/CALDaNm3e8xL9biWPRb7rVGW8m9pnQofjGXx6WV1CKS934VwFqw@mail.gmail.com
+e6671a7489e	Reviewed-by	Ayush Tiwari <ayushtiwari.slg01@gmail.com>
+e6671a7489e	Reviewed-by	Chao Li <li.evan.chao@gmail.com>
+e6671a7489e	Reviewed-by	Xuneng Zhou <xunengzhou@gmail.com>
+e6671a7489e	Discussion	https://www.postgresql.org/message-id/flat/e0d69580-4001-4c43-9c71-284d5354e9f1%40eisentraut.org
+ce10389d637	Author	Zhijie Hou <houzhijie22@gmail.com>
+ce10389d637	Reviewed-by	Masahiko Sawada <sawada.mshk@gmail.com>
+ce10389d637	Reviewed-by	Hayato Kuroda <kuroda.hayato@fujitsu.com>
+ce10389d637	Reviewed-by	Álvaro Herrera <alvherre@kurilemu.de>
+ce10389d637	Discussion	https://postgr.es/m/bd622b46-c734-4557-8ae1-6c113cd434a2@gmail.com
+ce10389d637	Backpatch-through	19
+ca492a9197a	Reported-by	Amit Kapila <amit.kapila16@gmail.com>
+ca492a9197a	Reviewed-by	Amit Kapila <amit.kapila16@gmail.com>
+ca492a9197a	Discussion	https://postgr.es/m/CAA4eK1JfAu8p2TFZ56vXTeNX9OGBXRgTB_2uf7Ci4jKvmTqJjw%40mail.gmail.com
+ca492a9197a	Backpatch-through	17

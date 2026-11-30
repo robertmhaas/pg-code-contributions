@@ -3185,3 +3185,11 @@ e87b024bfb8	Michael Paquier	2026-11-28 16:48:44 +0900	11	pg_receivewal: Skip LZ4
 f836f25b6f0	Michael Paquier	2026-11-29 12:34:45 +0900	16	Detach parallel DSM segment after workers have exited
 04475b6cf82	Andrew Dunstan	2026-11-29 09:38:05 -0500	257	Add ASCII fast path to Unicode normalization functions
 c1dd701fb5f	Tom Lane	2026-11-29 11:42:51 -0500	78	Fix overflow problems in btree_gist's interval distance function.
+a68bb26f294	Tom Lane	2026-11-29 18:14:26 -0500	0	Remove long-useless redefinitions of YY_READ_BUF_SIZE.
+88771ce3c6a	Michael Paquier	2026-11-30 11:21:05 +0900	65	Fix MCV extended statistics with boolean clauses on domains over bool
+03dd453a67c	Michael Paquier	2026-11-30 11:57:52 +0900	7	doc: Add oid8 to table of object IDs
+9526a195492	Michael Paquier	2026-11-30 17:03:04 +0900	1	Fix BRIN redo when inserting into a missing page
+ea39d58e4b8	Amit Kapila	2026-11-30 14:42:59 +0530	63	Preserve subscription OIDs across pg_upgrade.
+e6671a7489e	Peter Eisentraut	2026-11-30 14:14:17 +0100	2	pg_rewind: Fix buffer size passed when building WAL file name
+ce10389d637	Masahiko Sawada	2026-11-30 09:37:43 -0800	97	Fix LogStandbySnapshot() race when enabling logical decoding.
+ca492a9197a	Melanie Plageman	2026-11-30 13:41:17 -0500	52	Update visibilitymap.c comments
