@@ -12038,3 +12038,68 @@ ca492a9197a	Reported-by	Amit Kapila <amit.kapila16@gmail.com>
 ca492a9197a	Reviewed-by	Amit Kapila <amit.kapila16@gmail.com>
 ca492a9197a	Discussion	https://postgr.es/m/CAA4eK1JfAu8p2TFZ56vXTeNX9OGBXRgTB_2uf7Ci4jKvmTqJjw%40mail.gmail.com
 ca492a9197a	Backpatch-through	17
+00f27019882	Suggested-by	Heikki Linnakangas <hlinnaka@iki.fi>
+00f27019882	Author	David Rowley <dgrowleyml@gmail.com>
+00f27019882	Reviewed-by	Heikki Linnakangas <hlinnaka@iki.fi>
+00f27019882	Discussion	https://postgr.es/m/CAApHDvqwNJMaQoWH31D8qow9PozivzOwD17VSgfpEZDmChTsqQ@mail.gmail.com
+b7822f99922	Bug	#19911
+b7822f99922	Reported-by	Robins Tharakan <tharakan@gmail.com>
+b7822f99922	Author	Henson Choi <assam258@gmail.com>
+b7822f99922	Reviewed-by	Tom Lane <tgl@sss.pgh.pa.us>
+b7822f99922	Discussion	https://postgr.es/m/19911-991c431cc0ba50d1@postgresql.org
+b7822f99922	Backpatch-through	15
+cb94cb4124c	Reported-by	James Moore <james.moore@g5labs.ai>
+cb94cb4124c	Author	Laurenz Albe <laurenz.albe@cybertec.at>
+cb94cb4124c	Discussion	https://postgr.es/m/CAOYRsOQoaYp5eo=758sB8ttOh4Es_3_gVz7qai9e_x=Lij-Log@mail.gmail.com
+cb94cb4124c	Backpatch-through	15
+c5a0f8332ec	Author	Rafia Sabih <rafia.pghackers@gmail.com>
+c5a0f8332ec	Author	Ayush Tiwari <ayushtiwari.slg01@gmail.com>
+c5a0f8332ec	Reported-by	Alexander Lakhin <exclusion@gmail.com>
+c5a0f8332ec	Bug	#19723
+c5a0f8332ec	Backpatch-through	15
+c5a0f8332ec	Discussion	https://postgr.es/m/19723-8a47b625c2c64f75@postgresql.org
+026b3b282a4	Author	Chao Li <lic@highgo.com>
+026b3b282a4	Discussion	https://www.postgresql.org/message-id/53B9188E-3328-47D4-8B96-D1EC35E99DA0@gmail.com
+026b3b282a4	Backpatch-through	15
+93f5e9d405f	Reported-by	Xuneng Zhou <xunengzhou@gmail.com>
+93f5e9d405f	Author	Rajesh Kumar Thandapani <rajeshkumarth@google.com>
+93f5e9d405f	Reviewed-by	Xuneng Zhou <xunengzhou@gmail.com>
+93f5e9d405f	Reviewed-by	Fujii Masao <masao.fujii@gmail.com>
+93f5e9d405f	Discussion	https://postgr.es/m/CABPTF7XVXanq96QYp0TA0FAcX8agiP1P8YHQPuPzwcWvU8hU=A@mail.gmail.com
+93f5e9d405f	Backpatch-through	17
+7451263c13c	Discussion	https://postgr.es/m/1520130.1796102272@sss.pgh.pa.us
+458c77d74d2	Bug	#19688
+458c77d74d2	Reported-by	César García Naranjo <cesarg9@gmail.com>
+458c77d74d2	Author	Andrew Krylosov <krylosov.andrew@gmail.com>
+458c77d74d2	Co-authored-by	César García Naranjo <cesarg9@gmail.com>
+458c77d74d2	Reviewed-by	Surya Poondla <suryapoondla4@gmail.com>
+458c77d74d2	Reviewed-by	Christopher Bell <bellchristopherryan@gmail.com>
+458c77d74d2	Reviewed-by	Diego <mrstephenamell@gmail.com>
+458c77d74d2	Discussion	https://postgr.es/m/19688-e90025dc375a22a3%40postgresql.org
+458c77d74d2	Backpatch-through	18
+32afcc29df9	Bug	#19891
+32afcc29df9	Reported-by	Faye <imchifan@mail.com>
+32afcc29df9	Author	Mahendra Singh Thalor <mahi6run@gmail.com>
+32afcc29df9	Co-authored-by	Raja Sai Pranav <rajasaipranav0@gmail.com>
+32afcc29df9	Reviewed-by	Srinath Reddy Sadipiralla <srinath2133@gmail.com>
+32afcc29df9	Reviewed-by	Pierre Forstmann <pierre.forstmann@gmail.com>
+32afcc29df9	Discussion	https://postgr.es/m/CAKYtNApkh%3DVy2DpNRCnEJmPpxNuksbAh_QBav%3D2fLmVjBhGwFw%40mail.gmail.com
+32afcc29df9	Discussion	https://postgr.es/m/19891-0b151c9cd5969ede%40postgresql.org
+dc168a83874	Reported-by	Fujii Masao <masao.fujii@gmail.com>
+dc168a83874	Author	Mahendra Singh Thalor <mahi6run@gmail.com>
+dc168a83874	Discussion	https://postgr.es/m/CAKYtNAo-xsBzDQm6bUO_RPPmRkBKFUgnkU0HPhGaeGJHMBx1dA%40mail.gmail.com
+dc168a83874	Backpatch-through	19
+6c35328c976	Author	Zsolt Parragi <zsolt.parragi@percona.com>
+6c35328c976	Reviewed-by	Chao Li <li.evan.chao@gmail.com>
+6c35328c976	Reviewed-by	Roberto Mello <roberto.mello@gmail.com>
+6c35328c976	Reviewed-by	Bertrand Drouvot <bertranddrouvot.pg@gmail.com>
+6c35328c976	Reviewed-by	Fujii Masao <masao.fujii@gmail.com>
+6c35328c976	Discussion	https://postgr.es/m/CAN4CZFNz40w6BDC7nXzmoXVokwCJ+36spPOSZjEkq8=3OGWqsw@mail.gmail.com
+6c35328c976	Backpatch-through	15
+ba75130315d	Author	Takeshi Ideriha <iderihatakeshi@gmail.com>
+ba75130315d	Reviewed-by	Fujii Masao <masao.fujii@gmail.com>
+ba75130315d	Discussion	https://postgr.es/m/5e0281fe-ff48-459f-8ade-ce33809a6380@gmail.com
+ba75130315d	Backpatch-through	15
+303c2a07d6e	Author	Takeshi Ideriha <iderihatakeshi@gmail.com>
+303c2a07d6e	Reviewed-by	Fujii Masao <masao.fujii@gmail.com>
+303c2a07d6e	Discussion	https://postgr.es/m/5e0281fe-ff48-459f-8ade-ce33809a6380@gmail.com

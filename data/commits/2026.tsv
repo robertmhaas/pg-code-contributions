@@ -3193,3 +3193,16 @@ ea39d58e4b8	Amit Kapila	2026-11-30 14:42:59 +0530	63	Preserve subscription OIDs 
 e6671a7489e	Peter Eisentraut	2026-11-30 14:14:17 +0100	2	pg_rewind: Fix buffer size passed when building WAL file name
 ce10389d637	Masahiko Sawada	2026-11-30 09:37:43 -0800	97	Fix LogStandbySnapshot() race when enabling logical decoding.
 ca492a9197a	Melanie Plageman	2026-11-30 13:41:17 -0500	52	Update visibilitymap.c comments
+00f27019882	David Rowley	2026-12-01 11:28:37 +1300	29	Add precheck for referencing rows when adding a FOREIGN KEY
+b7822f99922	Tom Lane	2026-11-30 19:46:05 -0500	544	Make tuplestores support absolute row numbers, fixing a WindowAgg bug.
+cb94cb4124c	Michael Paquier	2026-12-01 14:49:35 +0900	33	Fix SIMILAR TO conversion of multi-byte characters in character classes
+c5a0f8332ec	Álvaro Herrera	2026-12-01 12:29:26 +0100	111	Recheck partition index attachment after locking it
+026b3b282a4	Heikki Linnakangas	2026-12-01 13:36:31 +0200	1	pg_upgrade: Fix use-after-close in cleanup_output_dirs()
+93f5e9d405f	Fujii Masao	2026-12-01 23:14:23 +0900	21	Fix lost wakeups for standby confirmation in logical WAL senders
+7451263c13c	Tom Lane	2026-12-01 12:16:18 -0500	0	Update contrib/sepgsql test's expected output for 00f270198.
+458c77d74d2	Nathan Bossart	2026-12-01 11:33:50 -0600	46	pg_dump: Only gather data for sequences to be dumped.
+32afcc29df9	Nathan Bossart	2026-12-01 14:36:24 -0600	6	pg_restore: Remove unnecessary strlen() calls in options parsing.
+dc168a83874	Nathan Bossart	2026-12-01 16:16:17 -0600	1	pg_dump: Fix type of argument passed to check_mut_excl_opts().
+6c35328c976	Fujii Masao	2026-12-02 14:17:55 +0900	44	Reject non-SELECT statements in EXPLAIN CREATE TABLE AS EXECUTE
+ba75130315d	Fujii Masao	2026-12-02 14:24:54 +0900	4	doc: Correct BRIN support function documentation
+303c2a07d6e	Fujii Masao	2026-12-02 14:26:56 +0900	1	doc: Remove the BrinOpcInfo definition from the documentation

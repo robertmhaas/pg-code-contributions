@@ -1581,6 +1581,8 @@ Alternate: Cédric Villemain <cedric(dot)villemain+pgsql(at)abcsql(dot)com>
 
 Canonical: Cees van Zeeland <cees(dot)van(dot)zeeland(at)freedom(dot)nl>
 
+Canonical: César García Naranjo <cesarg9(at)gmail(dot)com>
+
 Canonical: Chad Trabant <chad(at)iris(dot)washington(dot)edu>
 
 Canonical: Chaitanya bodlapati <chaitanya(dot)bodlapati4330(at)gmail(dot)com>
@@ -1755,6 +1757,8 @@ Alternate: Christophe Pettus <christophe(dot)pettus(at)pgexperts(dot)com>
 Canonical: Christopher Allan Webber <cwebber(at)dustycloud(dot)org>
 
 Canonical: Christopher Baines <mail(at)cbaines(dot)net>
+
+Canonical: Christopher Bell <bellchristopherryan(at)gmail(dot)com>
 
 Canonical: Christopher Browne <cbbrowne(at)gmail(dot)com>
 
@@ -2785,6 +2789,8 @@ Alternate: farjad.farid <farjad(dot)farid(at)checknetworks(dot)com>
 
 Canonical: FATIHI Ayoub <ayoubfatihi1999(at)gmail(dot)com>
 
+Canonical: Faye <imchifan(at)mail(dot)com>
+
 Canonical: Federico <cfederico87(at)gmail(dot)com>
 
 Canonical: Federico Razzoli <federico(dot)razzoli(dot)dba(at)gmail(dot)com>
@@ -3768,6 +3774,8 @@ Canonical: James Keener <jim(at)jimkeener(dot)com>
 Canonical: James Locke <james(dot)locke(dot)uk(at)gmail(dot)com>
 
 Canonical: James McManus <jmpmcmanus(at)gmail(dot)com>
+
+Canonical: James Moore <james(dot)moore(at)g5labs(dot)ai>
 
 # Different people with similar names.
 Canonical: James Pang <jamespang886(at)gmail(dot)com>
@@ -7301,6 +7309,7 @@ Canonical: Robin Newhouse <robinnew(at)amazon(dot)com>
 
 Canonical: Robins Tharakan <tharakan(at)gmail(dot)com>
 Alternate: Robins Tharakan <tharar(at)amazon(dot)com>
+URL-Name: robins-tharakan
 
 # Known only by a handle, or an organization with a one-word name.
 Canonical: Roby <pacman(at)finefun(dot)com(dot)au>
