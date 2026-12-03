@@ -12103,3 +12103,104 @@ ba75130315d	Backpatch-through	15
 303c2a07d6e	Author	Takeshi Ideriha <iderihatakeshi@gmail.com>
 303c2a07d6e	Reviewed-by	Fujii Masao <masao.fujii@gmail.com>
 303c2a07d6e	Discussion	https://postgr.es/m/5e0281fe-ff48-459f-8ade-ce33809a6380@gmail.com
+5799e77a008	Author	Vignesh C <vignesh21@gmail.com>
+5799e77a008	Reviewed-by	shveta malik <shveta.malik@gmail.com>
+5799e77a008	Reviewed-by	Zhijie Hou <houzhijie22@gmail.com>
+5799e77a008	Reviewed-by	Hayato Kuroda <kuroda.hayato@fujitsu.com>
+5799e77a008	Reviewed-by	Amit Kapila <amit.kapila16@gmail.com>
+5799e77a008	Reviewed-by	Shlok Kyal <shlok.kyal.oss@gmail.com>
+5799e77a008	Reviewed-by	Dilip Kumar <dilipkumarb@google.com>
+5799e77a008	Reviewed-by	Ajin Cherian <itsajin@gmail.com>
+5799e77a008	Discussion	https://postgr.es/m/CALDaNm3e8xL9biWPRb7rVGW8m9pnQofjGXx6WV1CKS934VwFqw@mail.gmail.com
+d01fd9efcf6	Reviewed-by	Chao Li <li.evan.chao@gmail.com>
+d01fd9efcf6	Discussion	https://postgr.es/m/CA+HiwqGKOK2=+skryowUwjXZ_mZ1oeq9oBjVtdg+sUvuLc7BXw@mail.gmail.com
+d01fd9efcf6	Backpatch-through	18
+dcf5347acf1	Author	Zhijie Hou <houzhijie22@gmail.com>
+dcf5347acf1	Reviewed-by	Chao Li <li.evan.chao@gmail.com>
+dcf5347acf1	Backpatch-through	19
+dcf5347acf1	Discussion	https://postgr.es/m/f5b43b60-1f33-420c-821d-9b3ab83ce28a@gmail.com
+ede11da551b	Author	Chao Li <li.evan.chao@gmail.com>
+ede11da551b	Discussion	https://postgr.es/m/898A4341-1EDA-4A4C-A3AF-532156B78CCF@gmail.com
+ede11da551b	Backpatch-through	15
+cc6fb7a1172	Reported-by	ji xiaohang <1165125080@qq.com>
+cc6fb7a1172	Author	Raja Sai Pranav <rajasaipranav0@gmail.com>
+cc6fb7a1172	Reviewed-by	Fujii Masao <fujii@postgresql.org>
+cc6fb7a1172	Discussion	https://postgr.es/m/19895-7cc84a032390a6d9@postgresql.org
+cc6fb7a1172	Discussion	https://postgr.es/m/nh-1348d84f-b302-4883-a21c-70b0e090d3aa@google.com
+cc6fb7a1172	Backpatch-through	15
+d8a60c8f5df	Author	Fujii Masao <masao.fujii@gmail.com>
+d8a60c8f5df	Reviewed-by	Raja Sai Pranav <rajasaipranav0@gmail.com>
+d8a60c8f5df	Discussion	https://postgr.es/m/19895-7cc84a032390a6d9@postgresql.org
+d8a60c8f5df	Discussion	https://postgr.es/m/nh-1348d84f-b302-4883-a21c-70b0e090d3aa@google.com
+d8a60c8f5df	Backpatch-through	15
+d0da329e952	Reported-by	Heikki Linnakangas <hlinnaka@iki.fi>
+d0da329e952	Author	Fujii Masao <masao.fujii@gmail.com>
+d0da329e952	Reviewed-by	Heikki Linnakangas <hlinnaka@iki.fi>
+d0da329e952	Discussion	https://postgr.es/m/CAHGQGwFJixYTymPZ6dwOO-G0VdjO1AgZTma6CtJgc0Ptxfz3BA@mail.gmail.com
+d0da329e952	Backpatch-through	15
+514935de8c8	Author	Fujii Masao <masao.fujii@gmail.com>
+514935de8c8	Reviewed-by	Kyotaro Horiguchi <horikyota.ntt@gmail.com>
+514935de8c8	Reviewed-by	Nitin Jadhav <nitinjadhavpostgres@gmail.com>
+514935de8c8	Reviewed-by	Aidar Imamov <imamovaj22@gmail.com>
+514935de8c8	Reviewed-by	Heikki Linnakangas <hlinnaka@iki.fi>
+514935de8c8	Discussion	https://postgr.es/m/CAHGQGwFJixYTymPZ6dwOO-G0VdjO1AgZTma6CtJgc0Ptxfz3BA@mail.gmail.com
+c32af0353b6	Author	Jian He <jian.universality@gmail.com>
+c32af0353b6	Co-authored-by	Nathan Bossart <nathandbossart@gmail.com>
+c32af0353b6	Co-authored-by	Mahendra Singh Thalor <mahi6run@gmail.com>
+c32af0353b6	Reviewed-by	Wang Peng <215722532@qq.com>
+c32af0353b6	Reviewed-by	Zsolt Parragi <zsolt.parragi@percona.com>
+c32af0353b6	Reviewed-by	Chao Li <li.evan.chao@gmail.com>
+c32af0353b6	Reviewed-by	Fujii Masao <masao.fujii@gmail.com>
+c32af0353b6	Discussion	https://postgr.es/m/CACJufxFf5%3DwSv2MsuO8iZOvpLZQ1-meAMwhw7JX5gNvWo5PDug%40mail.gmail.com
+c32af0353b6	Discussion	https://postgr.es/m/CAKYtNAo-xsBzDQm6bUO_RPPmRkBKFUgnkU0HPhGaeGJHMBx1dA%40mail.gmail.com
+74f5aba3777	Author	Jian He <jian.universality@gmail.com>
+74f5aba3777	Co-authored-by	Mahendra Singh Thalor <mahi6run@gmail.com>
+74f5aba3777	Reviewed-by	Steven Niu <niushiji@gmail.com>
+74f5aba3777	Reviewed-by	Zsolt Parragi <zsolt.parragi@percona.com>
+74f5aba3777	Reviewed-by	Fujii Masao <masao.fujii@gmail.com>
+74f5aba3777	Reviewed-by	Chao Li <li.evan.chao@gmail.com>
+74f5aba3777	Discussion	https://postgr.es/m/CACJufxHDYn%2B3-2jR_kwYB0U7UrNP%2B0EPvAWzBBD5EfUzzr1uiw%40mail.gmail.com
+74f5aba3777	Discussion	https://postgr.es/m/CAKYtNAo-xsBzDQm6bUO_RPPmRkBKFUgnkU0HPhGaeGJHMBx1dA%40mail.gmail.com
+fc2e4dcafc4	Author	Zhijie Hou <houzhijie22@gmail.com>
+fc2e4dcafc4	Reviewed-by	shveta malik <shveta.malik@gmail.com>
+fc2e4dcafc4	Reviewed-by	Masahiko Sawada <sawada.mshk@gmail.com>
+fc2e4dcafc4	Discussion	https://postgr.es/m/3abb64fe-d494-4960-83dc-30e48ac82729@gmail.com
+fc2e4dcafc4	Backpatch-through	15
+a1b679076f8	Author	Narayanan Venkateswaran <narayananvpostgres@gmail.com>
+a1b679076f8	Discussion	https://postgr.es/m/CAFjuD9fAsPQsp8c7v055Qu8gj+CQCkw4JpopY_P1KT7w1OkT+Q@mail.gmail.com
+a1b679076f8	Backpatch-through	19
+c9f03305f3b	Reported-by	Adesh Thakare <adeshthakare10@gmail.com>
+c9f03305f3b	Author	Adesh Thakare <adeshthakare10@gmail.com>
+c9f03305f3b	Reviewed-by	Masahiko Sawada <sawada.mshk@gmail.com>
+c9f03305f3b	Reviewed-by	Bharath Rupireddy <bharath.rupireddyforpostgres@gmail.com>
+c9f03305f3b	Discussion	https://postgr.es/m/SACPR18MB289161635AF5E3E805B1E19EE8DE782@SACPR18MB289161.namprd18.prod.outlook.com
+c9f03305f3b	Backpatch-through	19
+a1fddfa783c	Bug	#19964
+a1fddfa783c	Reported-by	Aman Ganapathy <aman@stack-auth.com>
+a1fddfa783c	Author	Aman Ganapathy <aman@stack-auth.com>
+a1fddfa783c	Reviewed-by	Tom Lane <tgl@sss.pgh.pa.us>
+a1fddfa783c	Discussion	https://postgr.es/m/19964-441f645c891a7dec@postgresql.org
+a1fddfa783c	Backpatch-through	15
+a8224dd1b20	Author	Tristan Su <sooqing@gmail.com>
+a8224dd1b20	Reviewed-by	Chao Li <li.evan.chao@gmail.com>
+a8224dd1b20	Reviewed-by	Hayato Kuroda <kuroda.hayato@fujitsu.com>
+a8224dd1b20	Discussion	https://postgr.es/m/CA+sbV4ggbjOQDjREuy1kH4nzGR+qBcNoSe+iS4cyFz5Ny1bu2Q@mail.gmail.com
+cf01652d4c0	Reported-by	tomaszfd@icloud.com
+cf01652d4c0	Discussion	https://postgr.es/m/179574447128.685516.15408416499902557588@wrigleys.postgresql.org
+cf01652d4c0	Backpatch-through	master
+76a61ad4205	Reported-by	Ayoub Kazar <ayoub.kazar@data-bene.io>
+76a61ad4205	Suggested-by	wenhui qiu <qiuwenhuifx@gmail.com>
+76a61ad4205	Author	Richard Guo <guofenglinux@gmail.com>
+76a61ad4205	Discussion	https://postgr.es/m/01260603-d992-40c3-92a8-9c11bf326c8e@data-bene.io
+9774003d953	Author	Richard Guo <guofenglinux@gmail.com>
+9774003d953	Reviewed-by	wenhui qiu <qiuwenhuifx@gmail.com>
+9774003d953	Reviewed-by	Chengpeng Yan <chengpeng_yan@outlook.com>
+9774003d953	Discussion	https://postgr.es/m/CAMbWs4_nGbOX63mP351Zfu3fue86fqfp5yxvVeTeULTDsY35Uw@mail.gmail.com
+f68727292ae	Author	Richard Guo <guofenglinux@gmail.com>
+f68727292ae	Reviewed-by	Tom Lane <tgl@sss.pgh.pa.us>
+f68727292ae	Reviewed-by	Tender Wang <tndrwang@gmail.com>
+f68727292ae	Discussion	https://postgr.es/m/CAMbWs48Rsz-vtROV5=Hzsm7=Y1VoPsrRRzBtdhF+_V_UX161eA@mail.gmail.com
+f68727292ae	Backpatch-through	16
+70fc594194b	Author	Xnerv Wang <xnervwang@gmail.com>
+70fc594194b	Discussion	https://postgr.es/m/CAFEh72CNz0qxQfCatatbuAUJBuoYFk0kxfL_5nccShcdgkWsyQ@mail.gmail.com
+70fc594194b	Backpatch-through	15

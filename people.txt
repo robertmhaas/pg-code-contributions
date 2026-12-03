@@ -168,6 +168,8 @@ Canonical: Adelino Silva <adelino(dot)j(dot)silva(at)googlemail(dot)com>
 
 Canonical: Adesh T <adeshdb(at)amazon(dot)com>
 
+Canonical: Adesh Thakare <adeshthakare10(at)gmail(dot)com>
+
 Canonical: adherent postgres <adherent_postgres(at)hotmail(dot)com>
 
 Canonical: Aditya Dave <daveaditya2004(at)gmail(dot)com>
@@ -573,6 +575,8 @@ Alternate: Álvaro Rodríguez <alvarorodriguez(dot)garcia(at)datadoghq(dot)com>
 Canonical: Amaan Haque <amaanhaque(at)microsoft(dot)com>
 
 Canonical: Amadeo Gallardo
+
+Canonical: Aman Ganapathy <aman(at)stack-auth(dot)com>
 
 Canonical: <amatveev(at)bitec(dot)ru>
 
@@ -3983,6 +3987,8 @@ URL-Name: jesper-pedersen
 Canonical: Jesse Zhang <sbjesse(at)gmail(dot)com>
 
 Canonical: Jeyaprakash Rajamani <jeyaprakash(dot)rajamani(at)chainsys(dot)com>
+
+Canonical: ji xiaohang <1165125080(at)qq(dot)com>
 
 Canonical: ji xu <thanksgreed(at)gmail(dot)com>
 
@@ -8717,6 +8723,8 @@ Alternate: Tomasz Ostrowski <tometzky(at)ato(dot)waw(dot)pl>
 
 Canonical: Tomasz Rybak <tomasz(dot)rybak(at)post(dot)pl>
 
+Canonical: <tomaszfd(at)icloud(dot)com>
+
 Canonical: Tomer Fichman <tomer(at)irregular(dot)com>
 
 Canonical: Tommy Li <tommy(at)coffeemeetsbagel(dot)com>
@@ -8779,6 +8787,8 @@ Canonical: Trey Boudreau <trey(at)treysoft(dot)com>
 Canonical: Tristan Partin <tristan(at)partin(dot)io>
 Alternate: Tristan Partin <tristan(at)neon(dot)tech>
 URL-Name: tristan-partin
+
+Canonical: Tristan Su <sooqing(at)gmail(dot)com>
 
 Canonical: Tristen Raab <tristen(dot)raab(at)highgo(dot)ca>
 

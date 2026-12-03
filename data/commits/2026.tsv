@@ -3206,3 +3206,24 @@ dc168a83874	Nathan Bossart	2026-12-01 16:16:17 -0600	1	pg_dump: Fix type of argu
 6c35328c976	Fujii Masao	2026-12-02 14:17:55 +0900	44	Reject non-SELECT statements in EXPLAIN CREATE TABLE AS EXECUTE
 ba75130315d	Fujii Masao	2026-12-02 14:24:54 +0900	4	doc: Correct BRIN support function documentation
 303c2a07d6e	Fujii Masao	2026-12-02 14:26:56 +0900	1	doc: Remove the BrinOpcInfo definition from the documentation
+5799e77a008	Amit Kapila	2026-12-02 11:18:18 +0530	243	Preserve conflict log tables across pg_upgrade.
+d01fd9efcf6	Amit Langote	2026-12-02 15:18:48 +0900	1	Remove stale comment about locking in ExecInitModifyTable()
+dcf5347acf1	Álvaro Herrera	2026-12-02 10:38:03 +0100	61	Fix parallel build of exclusion constraint indexes in REPACK (CONCURRENTLY)
+ede11da551b	Michael Paquier	2026-12-02 20:33:03 +0900	4	Fix error message in copy_replication_slot()
+cc6fb7a1172	Fujii Masao	2026-12-03 00:27:53 +0900	43	dblink: Fix infinite loops when a remote command starts COPY
+d8a60c8f5df	Fujii Masao	2026-12-03 00:30:52 +0900	33	dblink: Discard accumulated rows after a remote error
+d0da329e952	Fujii Masao	2026-12-03 01:03:15 +0900	0	Fix startup progress timeout cancellation after configuration reload
+514935de8c8	Fujii Masao	2026-12-03 01:05:27 +0900	15	Disable startup progress timeout during standby WAL replay
+c32af0353b6	Nathan Bossart	2026-12-02 10:46:17 -0600	73	pg_dumpall: Fix handling of conflicting options.
+74f5aba3777	Nathan Bossart	2026-12-02 10:46:17 -0600	39	pg_restore: Refactor handling of conflicting options.
+fc2e4dcafc4	Masahiko Sawada	2026-12-02 10:31:59 -0800	116	Fix race between copying and dropping a replication slot.
+a1b679076f8	Masahiko Sawada	2026-12-02 10:49:10 -0800	8	Fix possible deadlock in an assertion in LogStandbySnapshot().
+c9f03305f3b	Masahiko Sawada	2026-12-02 13:45:10 -0800	28	Fix postmaster PANIC when checking whether logical decoding is enabled.
+a1fddfa783c	Tom Lane	2026-12-02 17:37:03 -0500	34	ltree: Fix GiST searches for lquery levels that can match zero times.
+06a76c6aaad	Nathan Bossart	2026-12-02 16:43:09 -0600	6	Add a couple of commits to .git-blame-ignore-revs.
+a8224dd1b20	Michael Paquier	2026-12-03 08:09:00 +0900	12	Refactor some code in pg_get_replication_slots() and in slot copy
+cf01652d4c0	Bruce Momjian	2026-12-02 18:43:19 -0500	1	doc:  adjust wording of "sequence" sentence.
+76a61ad4205	Richard Guo	2026-12-03 01:08:42 +0000	10	Put the scanned relation's CTID first in parameterized TID quals
+9774003d953	Richard Guo	2026-12-03 01:09:35 +0000	98	Simplify the uniqueness proof for self-join elimination
+f68727292ae	Richard Guo	2026-12-03 11:11:22 +0900	35	Fix nullingrels of whole-row references to JOIN USING aliases
+70fc594194b	Michael Paquier	2026-12-03 16:01:56 +0900	90	Check LP_DEAD index entries before reusing an OID
