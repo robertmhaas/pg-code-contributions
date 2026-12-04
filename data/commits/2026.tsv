@@ -3227,3 +3227,22 @@ cf01652d4c0	Bruce Momjian	2026-12-02 18:43:19 -0500	1	doc:  adjust wording of "s
 9774003d953	Richard Guo	2026-12-03 01:09:35 +0000	98	Simplify the uniqueness proof for self-join elimination
 f68727292ae	Richard Guo	2026-12-03 11:11:22 +0900	35	Fix nullingrels of whole-row references to JOIN USING aliases
 70fc594194b	Michael Paquier	2026-12-03 16:01:56 +0900	90	Check LP_DEAD index entries before reusing an OID
+f7f7101e7a0	Álvaro Herrera	2026-12-03 11:35:03 +0100	188	Introduce an output plugin callback to filter changes by filenode
+2096f10e73b	Fujii Masao	2026-12-03 19:50:39 +0900	0	Remove redundant assignment in brin_minmax_multi_consistent()
+defee54a4ff	Fujii Masao	2026-12-03 19:51:29 +0900	14	ecpg: Fix crashes on FETCH and MOVE of undeclared cursors
+7f81519ec3f	Daniel Gustafsson	2026-12-03 12:04:58 +0100	92	Reject invalid base64 encoded values with data after padding
+d637007e62a	Daniel Gustafsson	2026-12-03 13:53:00 +0100	2	Fix expected alternative output for password test
+4c6dcb9dcc8	Peter Eisentraut	2026-12-03 16:08:07 +0100	20	Add unconstify_pointee()
+1e5ccbddf0d	Peter Eisentraut	2026-12-03 16:18:24 +0100	15	Fix -Wcast-qual warnings in read/write accessor macros
+cf4b7b3bf9c	Nathan Bossart	2026-12-03 11:29:38 -0600	14	Fix JSON_SERIALIZE() for jsonb input.
+c061fd5547e	Tom Lane	2026-12-03 13:21:57 -0500	57	Fix btree_gist's timetz opclass for inequality searches.
+dd4b3eb2034	Dean Rasheed	2026-12-03 21:27:20 +0000	100	Fix virtual generated column evaluation in MERGE RETURNING.
+307f3edfb7e	Fujii Masao	2026-12-04 09:28:27 +0900	10	pg_receivewal: Fix stale trailing data in compressed WAL files on restart
+9084a08a205	Fujii Masao	2026-12-04 09:33:28 +0900	7	postgres_fdw: Prevent crashes on malformed remote query results
+dc60252d0be	Fujii Masao	2026-12-04 10:38:52 +0900	4	Add hints for missing WAL summaries during incremental backup
+64ec87dec52	John Naylor	2026-12-04 10:02:09 +0700	3	Fix memory leak in bounded sorts
+e5215b83a4d	Michael Paquier	2026-12-04 13:52:59 +0900	31	Track HOT and new-page updates per (sub)transaction in relation stats
+7d3351719bd	John Naylor	2026-12-04 13:39:29 +0700	11	Fix macro substitution in sort_template.h
+76ac7f718d8	John Naylor	2026-12-04 15:25:34 +0700	38	Specialize the sorting of pagetable entries for bitmap heap scans
+f4849f29155	Daniel Gustafsson	2026-12-04 12:52:15 +0100	12	Fix off-by-one in -T tablespace mapping length check
+a069c996804	Daniel Gustafsson	2026-12-04 13:35:36 +0100	6	doc: Remove reference to TODO in bug reporting guidelines and link FAQ

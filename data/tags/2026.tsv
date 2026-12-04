@@ -12204,3 +12204,93 @@ f68727292ae	Backpatch-through	16
 70fc594194b	Author	Xnerv Wang <xnervwang@gmail.com>
 70fc594194b	Discussion	https://postgr.es/m/CAFEh72CNz0qxQfCatatbuAUJBuoYFk0kxfL_5nccShcdgkWsyQ@mail.gmail.com
 70fc594194b	Backpatch-through	15
+f7f7101e7a0	Author	Antonin Houska <ah@cybertec.at>
+f7f7101e7a0	Reviewed-by	Hayato Kuroda <kuroda.hayato@fujitsu.com>
+f7f7101e7a0	Reviewed-by	Álvaro Herrera <alvherre@kurilemu.de>
+f7f7101e7a0	Discussion	https://postgr.es/m/57140.1795542599@chrudos
+f7f7101e7a0	Discussion	https://postgr.es/m/awnhlX_buPR4Vsqy@alvherre.pgsql
+2096f10e73b	Author	Takeshi Ideriha <iderihatakeshi@gmail.com>
+2096f10e73b	Reviewed-by	Fujii Masao <masao.fujii@gmail.com>
+2096f10e73b	Discussion	https://postgr.es/m/afc6425d-3f95-4aa0-ae65-e483c93b2436@gmail.com
+defee54a4ff	Reported-by	Aman Ganapathy <aman@stack-auth.com>
+defee54a4ff	Author	Fujii Masao <masao.fujii@gmail.com>
+defee54a4ff	Reviewed-by	Ayush Tiwari <ayushtiwari.slg01@gmail.com>
+defee54a4ff	Reviewed-by	Aman Ganapathy <aman@stack-auth.com>
+defee54a4ff	Discussion	https://postgr.es/m/19967-20b057703e28f235@postgresql.org
+defee54a4ff	Backpatch-through	15
+7f81519ec3f	Author	Shihao Zhong <zhong950419@gmail.com>
+7f81519ec3f	Reviewed-by	Daniel Gustafsson <daniel@yesql.se>
+7f81519ec3f	Reviewed-by	Masahiko Sawada <sawada.mshk@gmail.com>
+7f81519ec3f	Reported-by	Qifan Liu <imchifan@163.com>
+7f81519ec3f	Reported-by	Atish Prakash <125atishprak@gmail.com>
+7f81519ec3f	Discussion	https://postgr.es/m/19702-9ed4a131fcfadb9d@postgresql.org
+7f81519ec3f	Discussion	https://postgr.es/m/19843-ebef332578fa09da@postgresql.org
+7f81519ec3f	Backpatch-through	19
+d637007e62a	Reported-by	Buildfarm member sunfish
+d637007e62a	Discussion	https://postgr.es/m/19702-9ed4a131fcfadb9d@postgresql.org
+4c6dcb9dcc8	Reviewed-by	Chao Li <li.evan.chao@gmail.com>
+4c6dcb9dcc8	Discussion	https://www.postgresql.org/message-id/flat/70b86618-4038-4b19-8847-1a400d99d477%40eisentraut.org
+1e5ccbddf0d	Reviewed-by	Chao Li <li.evan.chao@gmail.com>
+1e5ccbddf0d	Discussion	https://www.postgresql.org/message-id/flat/70b86618-4038-4b19-8847-1a400d99d477%40eisentraut.org
+cf4b7b3bf9c	Reported-by	Dirkjan Bussink <d.bussink@gmail.com>
+cf4b7b3bf9c	Author	Shihao Zhong <zhong950419@gmail.com>
+cf4b7b3bf9c	Reviewed-by	Abraham Pérez <abraham1798@gmail.com>
+cf4b7b3bf9c	Discussion	https://postgr.es/m/03583FE7-A5EE-407C-907D-67865F3F8BFC%40gmail.com
+cf4b7b3bf9c	Discussion	https://postgr.es/m/CAF6dGh2OL-8s6ra2fcLKboCJ4RoknhGkCMFRJ-EYgP4u8-L7Zg%40mail.gmail.com
+cf4b7b3bf9c	Backpatch-through	17
+c061fd5547e	Bug	#19965
+c061fd5547e	Reported-by	Aman Ganapathy <aman@stack-auth.com>
+c061fd5547e	Author	Tom Lane <tgl@sss.pgh.pa.us>
+c061fd5547e	Reviewed-by	Kirill Reshke <reshkekirill@gmail.com>
+c061fd5547e	Discussion	https://postgr.es/m/19965-be9751b45fab7607@postgresql.org
+c061fd5547e	Backpatch-through	15
+dd4b3eb2034	Bug	#19942
+dd4b3eb2034	Reported-by	Chi Zhang <798604270@qq.com>
+dd4b3eb2034	Author	Tender Wang <tndrwang@gmail.com>
+dd4b3eb2034	Author	Dean Rasheed <dean.a.rasheed@gmail.com>
+dd4b3eb2034	Reviewed-by	Kirill Reshke <reshkekirill@gmail.com>
+dd4b3eb2034	Discussion	https://postgr.es/m/19942-267f90afad1dc4e1%40postgresql.org
+dd4b3eb2034	Backpatch-through	17
+307f3edfb7e	Author	Ayush Tiwari <ayushtiwari.slg01@gmail.com>
+307f3edfb7e	Reviewed-by	Fujii Masao <masao.fujii@gmail.com>
+307f3edfb7e	Discussion	https://postgr.es/m/CAJTYsWXoBUOjpcdEP=O+oFXzFT1NfqjF1K33Sx-6sjrvosu9hw@mail.gmail.com
+307f3edfb7e	Backpatch-through	15
+9084a08a205	Author	Ayush Tiwari <ayushtiwari.slg01@gmail.com>
+9084a08a205	Reviewed-by	Corey Huinker <corey.huinker@gmail.com>
+9084a08a205	Reviewed-by	Fujii Masao <masao.fujii@gmail.com>
+9084a08a205	Discussion	https://postgr.es/m/CAJTYsWUHPUhbQLBH0iyo4cviNOD8sJ5hh9bBrJUyU04DAN741Q@mail.gmail.com
+9084a08a205	Backpatch-through	15
+dc60252d0be	Author	Raja Sai Pranav <rajasaipranav0@gmail.com>
+dc60252d0be	Reviewed-by	Chao Li <li.evan.chao@gmail.com>
+dc60252d0be	Reviewed-by	Manuel Reyes Bravo <manuelreyesbravo@gmail.com>
+dc60252d0be	Reviewed-by	Fujii Masao <masao.fujii@gmail.com>
+dc60252d0be	Reviewed-by	Daniel Gustafsson <daniel@yesql.se>
+dc60252d0be	Reviewed-by	Xuneng Zhou <xunengzhou@gmail.com>
+dc60252d0be	Discussion	https://postgr.es/m/CAPHduZC1gKfjn%2BnWkRE%3Dt_JckKW9VGA259v0uuz%3D8tW%2BCwFn8g%40mail.gmail.com
+64ec87dec52	Reviewed-by	Chengpeng Yan <chengpeng_yan@outlook.com>
+64ec87dec52	Reported-by	Rui Zhao <zhaorui126@gmail.com>
+64ec87dec52	Discussion	https://postgr.es/m/CANWCAZZs8rmJhsO9PSj9m5fJmasJOhrXM3FcC%3DQ5LnBqKey8Pw%40mail.gmail.com
+64ec87dec52	Backpatch-through	15
+e5215b83a4d	Author	Sami Imseih <samimseih.pg@gmail.com>
+e5215b83a4d	Reviewed-by	Bertrand Drouvot <bertranddrouvot.pg@gmail.com>
+e5215b83a4d	Reviewed-by	Zsolt Parragi <zsolt.parragi@percona.com>
+e5215b83a4d	Discussion	https://postgr.es/m/CAA5RZ0uA-4qcD3+2hjcE_-zQUBhvWf5foPM2vzYneFKrJLsBDQ@mail.gmail.com
+7d3351719bd	Author	Thomas Munro <thomas.munro@gmail.com>
+7d3351719bd	Author	David Geier <geidav.pg@gmail.com>
+7d3351719bd	Reviewed-by	Shihao Zhong <zhong950419@gmail.com>
+7d3351719bd	Discussion	https://postgr.es/m/29f27b97-b3d7-476b-acae-832b3443b0c4@gmail.com
+7d3351719bd	Discussion	https://postgr.es/m/CA+hUKGKztHEWm676csTFjYzortziWmOcf8HDss2Zr0muZ2xfEg@mail.gmail.com
+76ac7f718d8	Author	Thomas Munro <thomas.munro@gmail.com>
+76ac7f718d8	Author	David Geier <geidav.pg@gmail.com>
+76ac7f718d8	Reviewed-by	Shihao Zhong <zhong950419@gmail.com>
+76ac7f718d8	Discussion	https://postgr.es/m/29f27b97-b3d7-476b-acae-832b3443b0c4@gmail.com
+76ac7f718d8	Discussion	https://postgr.es/m/CA+hUKGKztHEWm676csTFjYzortziWmOcf8HDss2Zr0muZ2xfEg@mail.gmail.com
+f4849f29155	Author	Raja Sai pranav <rajasaipranav0@gmail.com>
+f4849f29155	Reviewed-by	Daniel Gustafsson <daniel@yesql.se>
+f4849f29155	Discussion	https://postgr.es/m/nh-b01668d2-38f8-49fb-801e-612ed4fbf891@google.com
+a069c996804	Author	Daniel Gustafsson <daniel@yesql.se>
+a069c996804	Reported-by	Jeroen Vermeulen <jtvjtv@gmail.com>
+a069c996804	Reviewed-by	Magnus Hagander <magnus@hagander.net>
+a069c996804	Reviewed-by	Tom Lane <tgl@sss.pgh.pa.us>
+a069c996804	Discussion	https://postgr.es/m/179561963769.1273.11121584826766306368@wrigleys.postgresql.org
+a069c996804	Backpatch-through	15

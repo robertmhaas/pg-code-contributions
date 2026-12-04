@@ -1536,6 +1536,8 @@ Canonical: Buildfarm member porpoise
 
 Canonical: buildfarm member sifaka
 
+Canonical: Buildfarm member sunfish
+
 Canonical: buildfarm member walleye
 
 Canonical: buildfarm member wrasse
