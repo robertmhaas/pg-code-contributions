@@ -7671,6 +7671,8 @@ Canonical: Samuel Cochran <sj26(at)sj26(dot)com>
 
 Canonical: Samuel D. Leslie <sdl(at)nexiom(dot)net>
 
+Canonical: Samuel Laferriere
+
 Canonical: Samuel Marks <samuelmarks(at)gmail(dot)com>
 
 Canonical: Samuel Olaoye <dapsalmy(at)gmail(dot)com>

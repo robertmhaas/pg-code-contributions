@@ -12294,3 +12294,20 @@ a069c996804	Reviewed-by	Magnus Hagander <magnus@hagander.net>
 a069c996804	Reviewed-by	Tom Lane <tgl@sss.pgh.pa.us>
 a069c996804	Discussion	https://postgr.es/m/179561963769.1273.11121584826766306368@wrigleys.postgresql.org
 a069c996804	Backpatch-through	15
+9cd6fe0d0ab	Author	Evan Si <evsi@amazon.com>
+9cd6fe0d0ab	Reviewed-by	Ewan Young <kdbase.hack@gmail.com>
+9cd6fe0d0ab	Discussion	https://postgr.es/m/23C40DD6-1C47-46FC-A746-8A1D8530AD3E@amazon.com
+a775ff711a0	Author	Evan Si <evsi@amazon.com>
+a775ff711a0	Reviewed-by	Ewan Young <kdbase.hack@gmail.com> (prior revision)
+a775ff711a0	Reviewed-by	Daniel Gustafsson <daniel@yesql.se> (prior revision)
+a775ff711a0	Reviewed-by	surya poondla <suryapoondla4@gmail.com>
+a775ff711a0	Discussion	https://postgr.es/m/273BE242-48AE-41EE-8CDD-7A981502B056%40amazon.com
+f7ee583aa76	Author	Zsolt Parragi <zsolt.parragi@percona.com>
+f7ee583aa76	Co-authored-by	Alexander Korotkov <aekorotkov@gmail.com>
+f7ee583aa76	Reviewed-by	Xuneng Zhou <xunengzhou@gmail.com>
+f7ee583aa76	Discussion	https://postgr.es/m/CAN4CZFOSUrFZoJQA8cLY5Qt6wZW7AT9dkdipwMBUTj4zgGdV4A@mail.gmail.com
+f7ee583aa76	Backpatch-through	19
+91d71a71cbe	Reported-by	Samuel Laferriere
+91d71a71cbe	Author	Samuel Laferriere
+91d71a71cbe	Discussion	https://postgr.es/m/179536012475.884072.16862161969047767835@wrigleys.postgresql.org
+91d71a71cbe	Backpatch-through	master

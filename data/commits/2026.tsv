@@ -3246,3 +3246,7 @@ e5215b83a4d	Michael Paquier	2026-12-04 13:52:59 +0900	31	Track HOT and new-page 
 76ac7f718d8	John Naylor	2026-12-04 15:25:34 +0700	38	Specialize the sorting of pagetable entries for bitmap heap scans
 f4849f29155	Daniel Gustafsson	2026-12-04 12:52:15 +0100	12	Fix off-by-one in -T tablespace mapping length check
 a069c996804	Daniel Gustafsson	2026-12-04 13:35:36 +0100	6	doc: Remove reference to TODO in bug reporting guidelines and link FAQ
+9cd6fe0d0ab	Jacob Champion	2026-12-04 11:08:16 -0800	8	Improve the description of the ssl_groups GUC
+a775ff711a0	Jacob Champion	2026-12-04 11:39:07 -0800	8	Further improve ssl_groups description/internals
+f7ee583aa76	Alexander Korotkov	2026-12-05 18:16:05 +0200	74	Fix WAIT docs and tests for targets past a WAL page header
+91d71a71cbe	Bruce Momjian	2026-12-05 12:00:55 -0500	72	doc:  add expansion details to page layout diagram
