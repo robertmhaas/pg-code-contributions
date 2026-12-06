@@ -12311,3 +12311,20 @@ f7ee583aa76	Backpatch-through	19
 91d71a71cbe	Author	Samuel Laferriere
 91d71a71cbe	Discussion	https://postgr.es/m/179536012475.884072.16862161969047767835@wrigleys.postgresql.org
 91d71a71cbe	Backpatch-through	master
+2e66cb5bdfe	Reported-by	Kirill Reshke <reshkekirill@gmail.com>
+2e66cb5bdfe	Author	Raja Sai pranav <rajasaipranav0@gmail.com>
+2e66cb5bdfe	Author	shihao zhong <zhong950419@gmail.com>
+2e66cb5bdfe	Reviewed-by	Tom Lane <tgl@sss.pgh.pa.us>
+2e66cb5bdfe	Discussion	https://postgr.es/m/CALdSSPjzdHawT5H6xBH52L1HRZu-QUfstv2Fgdp603tO0qA0Lw@mail.gmail.com
+2e66cb5bdfe	Discussion	https://postgr.es/m/CAPHduZAbtVJRG_SGN-TY6r71Z7Wa2_e_EC_8eUepRrhbXbb-bQ@mail.gmail.com
+2e66cb5bdfe	Backpatch-through	17
+8d90516d76d	Bug	#19960
+8d90516d76d	Reported-by	James Moore <james.moore@g5labs.ai>
+8d90516d76d	Author	shihao zhong <zhong950419@gmail.com>
+8d90516d76d	Reviewed-by	Tom Lane <tgl@sss.pgh.pa.us>
+8d90516d76d	Discussion	https://postgr.es/m/19960-29734b8086b69aec@postgresql.org
+8d90516d76d	Backpatch-through	15
+e130c1ddb1f	Author	Tomas Vondra <tomas@vondra.me>
+e130c1ddb1f	Reviewed-by	Tom Lane <tgl@sss.pgh.pa.us>
+e130c1ddb1f	Discussion	https://postgr.es/m/0918c1c1-4055-4a95-ad7d-1dbac43c15b5@vondra.me
+e130c1ddb1f	Backpatch-through	19

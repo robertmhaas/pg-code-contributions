@@ -3250,3 +3250,6 @@ a069c996804	Daniel Gustafsson	2026-12-04 13:35:36 +0100	6	doc: Remove reference 
 a775ff711a0	Jacob Champion	2026-12-04 11:39:07 -0800	8	Further improve ssl_groups description/internals
 f7ee583aa76	Alexander Korotkov	2026-12-05 18:16:05 +0200	74	Fix WAIT docs and tests for targets past a WAL page header
 91d71a71cbe	Bruce Momjian	2026-12-05 12:00:55 -0500	72	doc:  add expansion details to page layout diagram
+2e66cb5bdfe	Tom Lane	2026-12-05 14:49:34 -0500	144	Further improve btree_gist's handling of infinite and large intervals.
+8d90516d76d	Tom Lane	2026-12-05 16:02:05 -0500	26	Fix wraparound of lexeme positions in tsquery execution.
+e130c1ddb1f	Tomas Vondra	2026-12-06 13:15:40 +0100	10	Drop int8alias1/int8alias2 types before pg_upgrade tests
