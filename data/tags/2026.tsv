@@ -12328,3 +12328,34 @@ e130c1ddb1f	Author	Tomas Vondra <tomas@vondra.me>
 e130c1ddb1f	Reviewed-by	Tom Lane <tgl@sss.pgh.pa.us>
 e130c1ddb1f	Discussion	https://postgr.es/m/0918c1c1-4055-4a95-ad7d-1dbac43c15b5@vondra.me
 e130c1ddb1f	Backpatch-through	19
+fce7b0a7dff	Reviewed-by	Kirill Reshke <reshkekirill@gmail.com>
+fce7b0a7dff	Reviewed-by	Heikki Linnakangas <hlinnaka@iki.fi>
+fce7b0a7dff	Discussion	https://www.postgresql.org/message-id/flat/35169b31-3c1a-4042-8e4f-119e6bb813b6%40eisentraut.org
+ca3c51ac433	Reviewed-by	Kirill Reshke <reshkekirill@gmail.com>
+ca3c51ac433	Reviewed-by	Heikki Linnakangas <hlinnaka@iki.fi>
+ca3c51ac433	Discussion	https://www.postgresql.org/message-id/flat/35169b31-3c1a-4042-8e4f-119e6bb813b6%40eisentraut.org
+91c9dd840c8	Reviewed-by	Heikki Linnakangas <hlinnaka@iki.fi>
+91c9dd840c8	Discussion	https://www.postgresql.org/message-id/flat/35169b31-3c1a-4042-8e4f-119e6bb813b6%40eisentraut.org
+a6657e0bbaf	Reviewed-by	Heikki Linnakangas <hlinnaka@iki.fi>
+a6657e0bbaf	Discussion	https://www.postgresql.org/message-id/flat/35169b31-3c1a-4042-8e4f-119e6bb813b6%40eisentraut.org
+cfd973719ba	Reviewed-by	Dave Sharpe <davesharpe13@gmail.com>
+cfd973719ba	Reviewed-by	Heikki Linnakangas <hlinnaka@iki.fi>
+cfd973719ba	Discussion	https://www.postgresql.org/message-id/flat/35169b31-3c1a-4042-8e4f-119e6bb813b6%40eisentraut.org
+7e9ec6b2650	Reviewed-by	Chao Li <li.evan.chao@gmail.com>
+7e9ec6b2650	Discussion	https://postgr.es/m/axYRs0Sqh4luqsxG@paquier.xyz
+7e9ec6b2650	Backpatch-through	17
+120b0097ad1	Reviewed-by	Chao Li <li.evan.chao@gmail.com>
+120b0097ad1	Discussion	https://www.postgresql.org/message-id/flat/70b86618-4038-4b19-8847-1a400d99d477%40eisentraut.org
+c6bcee4a022	Reviewed-by	Chao Li <li.evan.chao@gmail.com>
+c6bcee4a022	Discussion	https://www.postgresql.org/message-id/flat/70b86618-4038-4b19-8847-1a400d99d477%40eisentraut.org
+b8868ea57ed	Reported-by	Baji Shaik <baji.pgdev@gmail.com>
+b8868ea57ed	Suggested-by	Etsuro Fujita <etsuro.fujita@gmail.com>
+b8868ea57ed	Author	Baji Shaik <baji.pgdev@gmail.com>
+b8868ea57ed	Reviewed-by	Kyotaro Horiguchi <horikyota.ntt@gmail.com>
+b8868ea57ed	Reviewed-by	Etsuro Fujita <etsuro.fujita@gmail.com>
+b8868ea57ed	Discussion	https://postgr.es/m/CA%2Bfm-ROJ14%3DX9h-yBBdCJF87Da3Nq4Zzp3f1NttjGhC6sz0uAA%40mail.gmail.com
+b8868ea57ed	Backpatch-through	19
+3c777324f92	Author	Jelte Fennema-Nio <postgres@jeltef.nl>
+3c777324f92	Discussion	https://www.postgresql.org/message-id/flat/DEY0N7FS8NCU.1F7QXGG37MQ09@jeltef.nl
+0c9486b3236	Reviewed-by	Peter Eisentraut <peter@eisentraut.org>
+0c9486b3236	Discussion	https://www.postgresql.org/message-id/ef6f4582-4046-4721-92dd-9934b7e6fafa@iki.fi
