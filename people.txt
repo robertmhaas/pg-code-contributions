@@ -6651,6 +6651,9 @@ URL-Name: pavan-deolasee
 
 Canonical: pavan gudivada <pavangudivada163202(at)gmail(dot)com>
 
+Canonical: Pavan Krishna Rampalli <prampalli30(at)gmail(dot)com>
+Alternate: Pavan <prampalli30(at)gmail(dot)com>
+
 Canonical: Pavan Maddamsetti <pavan(dot)maddamsetti(at)gmail(dot)com>
 
 Canonical: pavan95 <pavan(dot)postgresdba(at)gmail(dot)com>
@@ -9278,6 +9281,8 @@ Canonical: Wood May <asdf_pg(at)outlook(dot)com>
 # Known only by a handle, or an organization with a one-word name.
 Canonical: wrb
 
+Canonical: Wren <idrissaajalloh(at)gmail(dot)com>
+
 Canonical: Wu Haotian <whtsky(at)gmail(dot)com>
 
 Canonical: Wu Ivy <ivywuyzl(at)gmail(dot)com>
@@ -9637,6 +9642,8 @@ Canonical: Zaorang Yang <zaorangy(at)gmail(dot)com>
 Canonical: Zdenek Kotala <zdenek(dot)kotala(at)sun(dot)com>
 
 Canonical: Zehra Gül Çabuk <zgul(dot)cabuk(at)gmail(dot)com>
+
+Canonical: Zejiang Zhang <rushsky518(at)gmail(dot)com>
 
 Canonical: Zepeng Zhang <redraiment(at)gmail(dot)com>
 

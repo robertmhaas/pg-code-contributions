@@ -12359,3 +12359,67 @@ b8868ea57ed	Backpatch-through	19
 3c777324f92	Discussion	https://www.postgresql.org/message-id/flat/DEY0N7FS8NCU.1F7QXGG37MQ09@jeltef.nl
 0c9486b3236	Reviewed-by	Peter Eisentraut <peter@eisentraut.org>
 0c9486b3236	Discussion	https://www.postgresql.org/message-id/ef6f4582-4046-4721-92dd-9934b7e6fafa@iki.fi
+f07f981726f	Discussion	https://postgr.es/m/CAPmGK17L0SU7O7RX4rUJrqrhoDqVPfyTqNKjvo0iNfO8QEXv4A%40mail.gmail.com
+f07f981726f	Backpatch-through	19
+822a146091c	Reported-by	Wren <idrissaajalloh@gmail.com>
+822a146091c	Author	Pavan Krishna Rampalli <prampalli30@gmail.com>
+822a146091c	Reviewed-by	Michael Paquier <michael@paquier.xyz>
+822a146091c	Reviewed-by	Nazir Bilal Yavuz <byavuz81@gmail.com>
+822a146091c	Discussion	https://postgr.es/m/19953-1b7093dad1f8093f@postgresql.org
+fe7e2244e48	Reported-by	Faye <imchifan@mail.com>
+fe7e2244e48	Author	Srinath Reddy Sadipiralla <srinath2133@gmail.com>
+fe7e2244e48	Reviewed-by	Pavan <prampalli30@gmail.com>
+fe7e2244e48	Reviewed-by	Fujii Masao <masao.fujii@gmail.com>
+fe7e2244e48	Discussion	https://postgr.es/m/19952-0ef0a4ab62beb6b5@postgresql.org
+fe7e2244e48	Backpatch-through	15
+39cc1abcd37	Reported-by	Zejiang Zhang <rushsky518@gmail.com>
+39cc1abcd37	Author	Ishjaap Singh <ishjaap.singh07@gmail.com>
+39cc1abcd37	Reviewed-by	Fujii Masao <masao.fujii@gmail.com>
+39cc1abcd37	Discussion	https://postgr.es/m/19975-c35e4d582fa4cca0@postgresql.org
+39cc1abcd37	Backpatch-through	17
+e22c0936ff5	Author	Vignesh C <vignesh21@gmail.com>
+e22c0936ff5	Suggested-by	Amit Kapila <amit.kapila16@gmail.com>
+e22c0936ff5	Reviewed-by	Peter Smith <smithpb2250@gmail.com>
+e22c0936ff5	Reviewed-by	Shlok Kyal <shlok.kyal.oss@gmail.com>
+e22c0936ff5	Reviewed-by	Amit Kapila <amit.kapila16@gmail.com>
+e22c0936ff5	Discussion	https://postgr.es/m/CALDaNm18vRLzXTe1yj=aCn2fW6_ZpX2jxN=LmbF+4a9t6Ga0GQ@mail.gmail.com
+5466252798a	Author	Michael Paquier <michael@paquier.xyz>
+5466252798a	Discussion	https://postgr.es/m/axZv206GTRjbsECq@paquier.xyz
+5466252798a	Backpatch-through	15
+4562b005fdc	Reported-by	Jeff Davis <pgsql@j-davis.com>
+4562b005fdc	Author	Michael Paquier <michael@paquier.xyz>
+4562b005fdc	Discussion	https://postgr.es/m/axZv206GTRjbsECq@paquier.xyz
+4562b005fdc	Backpatch-through	15
+5e638260066	Reported-by	Alexander Lakhin <exclusion@gmail.com>
+5e638260066	Author	Sami Imseih <samimseih.pg@gmail.com>
+5e638260066	Discussion	https://postgr.es/m/8ba54b87-9c26-4a87-9f7b-4e83df23ed2a@gmail.com
+65018c398dd	Reported-by	Kirill Reshke <reshkekirill@gmail.com>
+65018c398dd	Author	Zhijie Hou <houzhijie22@gmail.com>
+65018c398dd	Reviewed-by	Shlok Kyal <shlok.kyal.oss@gmail.com>
+65018c398dd	Reviewed-by	Hayato Kuroda <kuroda.hayato@fujitsu.com>
+65018c398dd	Reviewed-by	Amit Kapila <amit.kapila16@gmail.com>
+65018c398dd	Reviewed-by	Nisha Moond <nisha.moond412@gmail.com>
+65018c398dd	Discussion	https://postgr.es/m/CALdSSPhJJsrpVFroxSNLYCN=Pxj6Son6RzSLzxwYzmQwxWh4Rw@mail.gmail.com
+58ebf589798	Reported-by	Kirill Reshke <reshkekirill@gmail.com>
+58ebf589798	Author	Zhijie Hou <houzhijie22@gmail.com>
+58ebf589798	Reviewed-by	Shlok Kyal <shlok.kyal.oss@gmail.com>
+58ebf589798	Reviewed-by	Hayato Kuroda <kuroda.hayato@fujitsu.com>
+58ebf589798	Reviewed-by	Amit Kapila <amit.kapila16@gmail.com>
+58ebf589798	Reviewed-by	Nisha Moond <nisha.moond412@gmail.com>
+58ebf589798	Discussion	https://postgr.es/m/CALdSSPhJJsrpVFroxSNLYCN=Pxj6Son6RzSLzxwYzmQwxWh4Rw@mail.gmail.com
+1badb997dd3	Bug	#19929
+1badb997dd3	Reported-by	Robins Tharakan <tharakan@gmail.com>
+1badb997dd3	Author	Tender Wang <tndrwang@gmail.com>
+1badb997dd3	Author	Dean Rasheed <dean.a.rasheed@gmail.com>
+1badb997dd3	Discussion	https://postgr.es/m/19929-85ce6f65d351c7a2%40postgresql.org
+1badb997dd3	Backpatch-through	18
+a2d14299f69	Author	Dean Rasheed <dean.a.rasheed@gmail.com>
+a2d14299f69	Discussion	https://postgr.es/m/CAEZATCUx0sOk%2BnuS0AEK572SH7K6CkvKJt6wnJ7-oHv08tx%2BHg%40mail.gmail.com
+a2d14299f69	Backpatch-through	19
+36b0c95ba96	Backpatch-through	15
+36b0c95ba96	Reviewed-by	Tomas Vondra <tomas@vondra.me>
+36b0c95ba96	Reviewed-by	Jonathan Gonzalez V <jonathan@abdiel.eu>
+36b0c95ba96	Discussion	https://www.postgresql.org/message-id/27f171ed-7037-4dc7-aae2-aac3556da833%40vondra.me
+5fb7b34d541	Co-authored-by	Andres Freund <andres@anarazel.de>
+5fb7b34d541	Co-authored-by	Melanie Plageman <melanieplageman@gmail.com>
+5fb7b34d541	Discussion	https://postgr.es/m/oqcsevg35xjan2327x5kdfth6q4fgeqboxfo3v3imeyih2uiny%406sez5dzxl6nt
