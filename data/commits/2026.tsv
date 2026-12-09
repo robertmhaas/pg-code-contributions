@@ -3278,3 +3278,16 @@ e22c0936ff5	Amit Kapila	2026-12-08 08:26:49 +0530	18	Doc: Document how to find a
 a2d14299f69	Dean Rasheed	2026-12-08 12:26:26 +0000	26	Set jit = on in regression tests intended to force JIT compilation.
 36b0c95ba96	Tomas Vondra	2026-12-08 16:14:18 +0100	275	Fix BRIN minmax-multi losing concurrently inserted values
 5fb7b34d541	Melanie Plageman	2026-12-08 15:23:07 -0500	49	Assert that redo accounts for each WAL block reference
+a0a236a2417	Michael Paquier	2026-12-09 09:29:41 +0900	83	Fix infinite loop when a GUC_REPORT value cannot be sent to the client
+c3e81be3b00	Michael Paquier	2026-12-09 13:44:49 +0900	30	Allow sequences named like data types
+4e088f253bf	Fujii Masao	2026-12-09 16:37:14 +0900	33	Fix snapshot cache invalidation at the end of recovery
+6f988409231	Richard Guo	2026-12-09 17:12:17 +0900	29	Create PlaceHolderInfos for PlaceHolderVars in security quals
+f6c9e03c608	Fujii Masao	2026-12-09 21:37:26 +0900	79	Add sampling statistics to autoanalyze completion logs
+7b26e7981ae	Heikki Linnakangas	2026-12-09 15:31:23 +0200	108	Avoid quadratic behavior in MergeConstraintsIntoExisting()
+4292525584a	Andres Freund	2026-12-09 10:54:30 -0500	13	ci: Make macOS job faster
+5fa3fa39b05	Nathan Bossart	2026-12-09 14:31:55 -0600	95	Make use of check_mut_excl_opts() in more places.
+68a3fb95c97	Álvaro Herrera	2026-12-09 22:42:01 +0100	565	Fix NOT NULL validation in ALTER TABLE re. descendant tables
+f6216390ef5	Nathan Bossart	2026-12-09 16:17:07 -0600	141	pg_upgrade: Add --transfer-mode.
+4bb9d212782	Nathan Bossart	2026-12-09 16:17:07 -0600	127	pg_combinebackup: Add --transfer-mode.
+aab0a37d406	Andres Freund	2026-12-09 17:40:00 -0500	12	ci: Locate Visual Studio dynamically on Windows
+607fb3403e5	Andres Freund	2026-12-09 17:40:00 -0500	8	ci: Upgrade GitHub Actions' runner OS versions

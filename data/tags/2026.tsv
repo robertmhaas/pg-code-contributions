@@ -12423,3 +12423,63 @@ a2d14299f69	Backpatch-through	19
 5fb7b34d541	Co-authored-by	Andres Freund <andres@anarazel.de>
 5fb7b34d541	Co-authored-by	Melanie Plageman <melanieplageman@gmail.com>
 5fb7b34d541	Discussion	https://postgr.es/m/oqcsevg35xjan2327x5kdfth6q4fgeqboxfo3v3imeyih2uiny%406sez5dzxl6nt
+a0a236a2417	Reported-by	Rucha Kulkarni <rirukool@gmail.com>
+a0a236a2417	Reviewed-by	Jiho Lee <jiho99322@gmail.com>
+a0a236a2417	Discussion	https://postgr.es/m/CAPsneqrNPWd8gQyip+=v7AO2wizN5TC=hsUzm5WxDxyep5X0+w@mail.gmail.com
+a0a236a2417	Backpatch-through	15
+c3e81be3b00	Reported-by	Alexander Lakhin <exclusion@gmail.com>
+c3e81be3b00	Author	Laurenz Albe <laurenz.albe@cybertec.at>
+c3e81be3b00	Discussion	https://postgr.es/m/19991-4dd6df1bbda09fe8@postgresql.org
+c3e81be3b00	Backpatch-through	15
+4e088f253bf	Reported-by	Fujii Masao <masao.fujii@gmail.com>
+4e088f253bf	Reported-by	Hannu Krosing <hannuk@google.com>
+4e088f253bf	Author	Fujii Masao <masao.fujii@gmail.com>
+4e088f253bf	Reviewed-by	Hannu Krosing <hannuk@google.com>
+4e088f253bf	Reviewed-by	Surya Poondla <suryapoondla4@gmail.com>
+4e088f253bf	Discussion	https://postgr.es/m/CAHGQGwEduAjaWsb239RaMOkhVDT_XeX885Os_G=mEB7Wr9Ot0g@mail.gmail.com
+4e088f253bf	Discussion	https://postgr.es/m/CAMT0RQQbXGtGz_zhgZuyrCq7wjDYqQCOPFz-FNTbxgiRYFnGdg@mail.gmail.com
+4e088f253bf	Backpatch-through	15
+6f988409231	Bug	#19976
+6f988409231	Reported-by	Chi Zhang <798604270@qq.com>
+6f988409231	Author	Richard Guo <guofenglinux@gmail.com>
+6f988409231	Reviewed-by	shihao zhong <zhong950419@gmail.com>
+6f988409231	Discussion	https://postgr.es/m/19976-05b16a5c4cc2e4dd@postgresql.org
+6f988409231	Backpatch-through	18
+f6c9e03c608	Author	Tatsuya Kawata <kawatatatsuya0913@gmail.com>
+f6c9e03c608	Co-authored-by	Fujii Masao <masao.fujii@gmail.com>
+f6c9e03c608	Reviewed-by	Sami Imseih <samimseih@gmail.com>
+f6c9e03c608	Reviewed-by	Chao Li <li.evan.chao@gmail.com>
+f6c9e03c608	Reviewed-by	Ishjaap Singh <ishjaap.singh07@gmail.com>
+f6c9e03c608	Discussion	https://postgr.es/m/CAHza6qcTZd-eUBchXafeU2RwkhmBP1MVnoJthHbgi_Jy_UiyQA@mail.gmail.com
+7b26e7981ae	Author	Manu <manuelreyesbravo@gmail.com>
+7b26e7981ae	Reviewed-by	Chao Li <li.evan.chao@gmail.com>
+7b26e7981ae	Discussion	https://www.postgresql.org/message-id/179644808358.206883.15402438759779843470@gmail.com
+4292525584a	Reviewed-by	Nazir Bilal Yavuz <byavuz81@gmail.com>
+4292525584a	Discussion	https://postgr.es/m/vnj6b4gih7ejq5pmhnsshnjbltw27a4ag4mlyjwzhp4tjktmd3@lxpebpn5vl6x
+4292525584a	Backpatch-through	19
+5fa3fa39b05	Reviewed-by	Rui Zhao <zhaorui126@gmail.com>
+5fa3fa39b05	Reviewed-by	Chao Li <li.evan.chao@gmail.com>
+5fa3fa39b05	Reviewed-by	Shihao Zhong <zhong950419@gmail.com>
+5fa3fa39b05	Discussion	https://postgr.es/m/axCi4fN5neOBiPHA%40nathan
+68a3fb95c97	Author	Haibo Yan <tristan.yim@gmail.com>
+68a3fb95c97	Reviewed-by	Osama Abdul Qader <osamaabdulqaderpostgres@gmail.com>
+68a3fb95c97	Reviewed-by	shihao zhong <zhong950419@gmail.com>
+68a3fb95c97	Backpatch-through	18
+68a3fb95c97	Discussion	https://postgr.es/m/CACJufxGm_97F-iELOrOzXbv-gzV4fr0VjhfdikSys1pA%3D7JXJw%40mail.gmail.com
+f6216390ef5	Reviewed-by	Xueyu Gao <gaoxueyu_hope@163.com>
+f6216390ef5	Reviewed-by	Jakub Wartak <jakub.wartak@enterprisedb.com>
+f6216390ef5	Reviewed-by	Shihao Zhong <zhong950419@gmail.com>
+f6216390ef5	Discussion	https://postgr.es/m/axGSXghPd_TNT5qZ%40nathan
+4bb9d212782	Reviewed-by	Jakub Wartak <jakub.wartak@enterprisedb.com>
+4bb9d212782	Reviewed-by	Shihao Zhong <zhong950419@gmail.com>
+4bb9d212782	Discussion	https://postgr.es/m/axGSXghPd_TNT5qZ%40nathan
+aab0a37d406	Suggested-by	Andres Freund <andres@anarazel.de>
+aab0a37d406	Author	Nazir Bilal Yavuz <byavuz81@gmail.com>
+aab0a37d406	Reviewed-by	Andres Freund <andres@anarazel.de>
+aab0a37d406	Discussion	https://postgr.es/m/CAN55FZ1BcWBsWgCCk2GQkYN6tzDxCw2hVK2m3qeiwaNXUnjLVg%40mail.gmail.com
+aab0a37d406	Backpatch-through	19
+607fb3403e5	Suggested-by	Andres Freund <andres@anarazel.de>
+607fb3403e5	Author	Nazir Bilal Yavuz <byavuz81@gmail.com>
+607fb3403e5	Reviewed-by	Andres Freund <andres@anarazel.de>
+607fb3403e5	Discussion	https://postgr.es/m/CAN55FZ1BcWBsWgCCk2GQkYN6tzDxCw2hVK2m3qeiwaNXUnjLVg%40mail.gmail.com
+607fb3403e5	Backpatch-through	19

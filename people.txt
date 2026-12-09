@@ -8510,6 +8510,7 @@ URL-Name: tatsuro-yamada
 
 Canonical: Tatsuya Kawata <kawatatatsuya0913(at)gmail(dot)com>
 Alternate: 河田達也 <kawatatatsuya0913(at)gmail(dot)com>
+URL-Name: tatsuya-kawata
 
 Canonical: Taylor Vesely <tvesely(at)pivotal(dot)io>
 
