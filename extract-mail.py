@@ -3,6 +3,7 @@
 Extract per-message sender metadata from PostgreSQL mailing list archives.
 
     python3 extract-mail.py --mbox-dir DIR
+    python3 extract-mail.py --mbox-dir DIR --append
 
 Reads the archive's monthly mbox files, named LIST.YYYYMM or LIST.YYYYMM.mbox
 (for example pgsql-hackers.202503), from anywhere under --mbox-dir, and for every year
@@ -24,11 +25,25 @@ month column, YYYY-MM, so a year that's missing months can be told apart
 from a quiet one.  It replaces the months of the years it writes and keeps
 the others'.
 
-Downloading the mbox files needs a postgresql.org community account, so
-this isn't automated: download them from the mbox link on the archive's
-month pages.  A year's file is rebuilt from all of that year's mbox files
-found, so give it every month of the years you want written; --years
-limits which are written.  Ten years take about 20 seconds.
+The archive serves a month's mbox file behind a published anti-spam
+password, for example
+
+    curl -u archives:antispam -O \
+      https://www.postgresql.org/list/pgsql-hackers/mbox/pgsql-hackers.202611
+
+A pgsql-hackers month is about 100MB.  Without --append, a year's file is
+rebuilt from all of that year's mbox files found, so give it every month
+of the years you want written; --years limits which are written.  Ten
+years take about 20 seconds.
+
+With --append, only the months after the last one in months.tsv are read,
+and their rows are added to the end of their years' files, starting a
+year's file at January; files for months already recorded are skipped.
+The new months must follow on from the last recorded one without a gap,
+and the current month (in UTC) isn't accepted, since the archive is
+still adding to it; otherwise nothing is written.  A message already in
+the year's file is not added again.  To redo a recorded month, rebuild
+its year without --append.
 
 The archive starts each message with a "From " line whose envelope sender
 is a list's owner address (pgsql-hackers-owner+..., or another list's for
@@ -253,12 +268,57 @@ def escape(value):
             .replace('\n', '\\n').replace('\r', '\\r'))
 
 
-def write_tsv(path, columns, rows):
+def write_tsv(path, columns, rows, append=False):
+    """Write rows to path, or add them to its end if append and it exists."""
     os.makedirs(os.path.dirname(path), exist_ok=True)
-    with open(path, 'w', encoding='utf-8', newline='\n') as f:
-        f.write('\t'.join(columns) + '\n')
+    append = append and os.path.exists(path)
+    with open(path, 'a' if append else 'w', encoding='utf-8', newline='\n') as f:
+        if not append:
+            f.write('\t'.join(columns) + '\n')
         for row in rows:
             f.write('\t'.join(escape(v) for v in row) + '\n')
+
+
+def read_ids(path):
+    """Return the escaped message_ids in an existing year's file."""
+    with open(path, encoding='utf-8') as f:
+        lines = f.read().splitlines()
+    if not lines or lines[0].split('\t') != COLUMNS:
+        sys.exit(f'{path}: expected a header row {COLUMNS}')
+    return {line.split('\t', 1)[0] for line in lines[1:]}
+
+
+def collect(parsed, seen):
+    """
+    Return (rows, stats) for a year's months, given each month's
+    parse_mbox result in order, leaving out messages whose escaped
+    message_id is in seen and adding the others' to it.
+    """
+    rows = []
+    stats = collections.Counter()
+    for month_rows, month_stats in parsed:
+        stats.update(month_stats)
+        for row in month_rows:
+            # The archive files each message once, but guard anyway.
+            key = escape(row[0])
+            if key and key in seen:
+                stats['duplicates dropped'] += 1
+                continue
+            seen.add(key)
+            rows.append(row)
+    return rows, stats
+
+
+def report(label, rows, stats, note=''):
+    print(f'{label}: {len(rows)} messages'
+          + ''.join(f', {n} {k}' for k, n in sorted(stats.items())
+                    if k != 'messages')
+          + note, file=sys.stderr)
+
+
+def parse_all(paths):
+    with concurrent.futures.ProcessPoolExecutor(os.cpu_count()) as pool:
+        return dict(zip(paths, pool.map(parse_mbox, paths)))
 
 
 def find_mboxes(directory, mailing_list):
@@ -289,6 +349,74 @@ def read_months(path):
     return lines[1:]
 
 
+def rebuild(args, found, months_path):
+    """Rewrite the chosen years' files from all of their months' files."""
+    years = sorted(y for y in found if not args.years or y in args.years)
+    if not years:
+        sys.exit(f'no {args.list}.YYYYMM files found under {args.mbox_dir}')
+    parsed = parse_all([p for y in years for _, p in found[y]])
+
+    loaded = [m for m in read_months(months_path) if int(m[:4]) not in years]
+    for year in years:
+        loaded += [f'{year}-{m:02d}' for m, _ in found[year]]
+    for year in years:
+        rows, stats = collect([parsed[p] for _, p in found[year]], set())
+        write_tsv(os.path.join(args.data, 'mail', args.list, f'{year}.tsv'),
+                  COLUMNS, rows)
+        missing = sorted(set(range(1, 13)) - {m for m, _ in found[year]})
+        report(year, rows, stats,
+               f'; no file for months {missing}' if missing else '')
+    write_tsv(months_path, MONTH_COLUMNS, [[m] for m in sorted(loaded)])
+
+
+def append(args, found, months_path):
+    """Add the months after the last one recorded to their years' files."""
+    recorded = read_months(months_path)
+    if not recorded:
+        sys.exit(f'{months_path}: no months recorded, so nothing to append to')
+    last = tuple(int(x) for x in max(recorded).split('-'))
+    months = sorted((y, m, p) for y, ms in found.items() for m, p in ms)
+    new = [(y, m, p) for y, m, p in months if (y, m) > last]
+    if len(new) < len(months):
+        n = len(months) - len(new)
+        print(f'skipping {n} file{"s" if n > 1 else ""} for months up to '
+              f'{max(recorded)}, already recorded', file=sys.stderr)
+    if not new:
+        sys.exit(f'no {args.list}.YYYYMM files found under {args.mbox_dir} '
+                 f'for months after {max(recorded)}')
+
+    # Check everything before writing anything.
+    expected = last
+    for y, m, _ in new:
+        expected = (expected[0] + expected[1] // 12, expected[1] % 12 + 1)
+        if (y, m) != expected:
+            sys.exit(f'no file for {expected[0]}-{expected[1]:02d}, '
+                     f'which comes before {y}-{m:02d}')
+    now = datetime.datetime.now(datetime.timezone.utc)
+    if (y, m) >= (now.year, now.month):
+        sys.exit(f'{y}-{m:02d} is not over yet')
+    years = sorted({y for y, _, _ in new})
+    paths = {}
+    for year in years:
+        path = os.path.join(args.data, 'mail', args.list, f'{year}.tsv')
+        first = min(m for y, m, _ in new if y == year)
+        if os.path.exists(path) != (first > 1):
+            sys.exit(f'{path} {"exists" if first == 1 else "is missing"}, '
+                     f'but the last month recorded is {max(recorded)}')
+        paths[year] = path
+
+    parsed = parse_all([p for _, _, p in new])
+    for year in years:
+        path = paths[year]
+        seen = read_ids(path) if os.path.exists(path) else set()
+        year_new = [(m, p) for y, m, p in new if y == year]
+        rows, stats = collect([parsed[p] for _, p in year_new], seen)
+        write_tsv(path, COLUMNS, rows, append=True)
+        report(', '.join(f'{year}-{m:02d}' for m, _ in year_new), rows, stats)
+    write_tsv(months_path, MONTH_COLUMNS,
+              [[m] for m in sorted(recorded + [f'{y}-{m:02d}' for y, m, _ in new])])
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__.strip().split('\n')[0])
     parser.add_argument('--mbox-dir', required=True,
@@ -297,46 +425,17 @@ def main():
                         help='mailing list (default: pgsql-hackers)')
     parser.add_argument('--data', default='data',
                         help='output directory (default: data)')
-    parser.add_argument('--years', type=int, nargs='+',
-                        help='only write these years')
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument('--years', type=int, nargs='+',
+                      help='only write these years')
+    mode.add_argument('--append', action='store_true',
+                      help='add the months after the last one recorded '
+                           'to the ends of their years\' files')
     args = parser.parse_args()
 
     found = find_mboxes(args.mbox_dir, args.list)
-    years = sorted(y for y in found if not args.years or y in args.years)
-    if not years:
-        sys.exit(f'no {args.list}.YYYYMM files found under {args.mbox_dir}')
-    paths = [p for y in years for _, p in found[y]]
-    with concurrent.futures.ProcessPoolExecutor(os.cpu_count()) as pool:
-        parsed = dict(zip(paths, pool.map(parse_mbox, paths)))
-
     months_path = os.path.join(args.data, 'mail', args.list, 'months.tsv')
-    loaded = [m for m in read_months(months_path) if int(m[:4]) not in years]
-    for year in years:
-        loaded += [f'{year}-{m:02d}' for m, _ in found[year]]
-    for year in years:
-        rows = []
-        stats = collections.Counter()
-        seen = set()
-        for _, path in found[year]:
-            month_rows, month_stats = parsed[path]
-            stats.update(month_stats)
-            for row in month_rows:
-                # The archive files each message once, but guard anyway.
-                if row[0] and row[0] in seen:
-                    stats['duplicates dropped'] += 1
-                    continue
-                seen.add(row[0])
-                rows.append(row)
-        write_tsv(os.path.join(args.data, 'mail', args.list, f'{year}.tsv'),
-                  COLUMNS, rows)
-        months = [m for m, _ in found[year]]
-        missing = sorted(set(range(1, 13)) - set(months))
-        print(f'{year}: {len(rows)} messages'
-              + ''.join(f', {n} {k}' for k, n in sorted(stats.items())
-                        if k != 'messages')
-              + (f'; no file for months {missing}' if missing else ''),
-              file=sys.stderr)
-    write_tsv(months_path, MONTH_COLUMNS, [[m] for m in sorted(loaded)])
+    (append if args.append else rebuild)(args, found, months_path)
 
 
 if __name__ == '__main__':
