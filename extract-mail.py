@@ -2,8 +2,8 @@
 """
 Extract per-message sender metadata from PostgreSQL mailing list archives.
 
-    python3 extract-mail.py --mbox-dir DIR
-    python3 extract-mail.py --mbox-dir DIR --append
+    python3 extract-mail.py --append
+    python3 extract-mail.py --mbox-dir DIR [--append]
 
 Reads the archive's monthly mbox files, named LIST.YYYYMM or LIST.YYYYMM.mbox
 (for example pgsql-hackers.202503), from anywhere under --mbox-dir, and for every year
@@ -31,19 +31,29 @@ password, for example
     curl -u archives:antispam -O \
       https://www.postgresql.org/list/pgsql-hackers/mbox/pgsql-hackers.202611
 
-A pgsql-hackers month is about 100MB.  Without --append, a year's file is
-rebuilt from all of that year's mbox files found, so give it every month
-of the years you want written; --years limits which are written.  Ten
-years take about 20 seconds.
+A pgsql-hackers month is about 100MB and takes about a minute.  Without
+--append, a year's file is rebuilt from all of that year's mbox files
+found under --mbox-dir, so give it every month of the years you want
+written; --years limits which are written.  Ten years take about 20
+seconds.
 
 With --append, only the months after the last one in months.tsv are read,
 and their rows are added to the end of their years' files, starting a
-year's file at January; files for months already recorded are skipped.
-The new months must follow on from the last recorded one without a gap,
-and the current month (in UTC) isn't accepted, since the archive is
-still adding to it; otherwise nothing is written.  A message already in
-the year's file is not added again.  To redo a recorded month, rebuild
-its year without --append.
+year's file at January.  Without --mbox-dir, it downloads every month
+that's over and not yet recorded, to a temporary directory that's removed
+afterwards, so once a month is over (better a few days after, since a
+message sent at the end of the month can arrive in the next), a plain
+
+    python3 extract-mail.py --append
+
+brings the data up to date.  With --mbox-dir, files for months already
+recorded are skipped.  The new months must follow on from the last
+recorded one without a gap, and the current month (in UTC) isn't
+accepted, since the archive is still adding to it; otherwise nothing is
+written.  A message already in the year's file is not added again.  When
+it has added something to this repository's data, it then runs
+update-people.py.  To redo a recorded month, rebuild its year without
+--append.
 
 The archive starts each message with a "From " line whose envelope sender
 is a list's owner address (pgsql-hackers-owner+..., or another list's for
@@ -79,9 +89,18 @@ import datetime
 import email.utils
 import os
 import re
+import shutil
+import subprocess
 import sys
+import tempfile
+import urllib.error
+import urllib.request
 
 COLUMNS = ['message_id', 'sent_at', 'from_name', 'from_address']
+ROOT = os.path.dirname(os.path.abspath(__file__))
+ARCHIVE = 'https://www.postgresql.org/list/{0}/mbox/{0}.{1}{2:02d}'
+# The archive's published anti-spam password; not a secret.
+ARCHIVE_AUTH = 'archives:antispam'
 MONTH_COLUMNS = ['month']
 
 # The archive starts every message with a "From " line whose envelope sender
@@ -316,6 +335,28 @@ def report(label, rows, stats, note=''):
           + note, file=sys.stderr)
 
 
+def download(mailing_list, year, month, directory):
+    """Download one month's mbox file into directory."""
+    url = ARCHIVE.format(mailing_list, year, month)
+    auth = base64.b64encode(ARCHIVE_AUTH.encode()).decode()
+    request = urllib.request.Request(url, headers={'Authorization': f'Basic {auth}'})
+    path = os.path.join(directory, f'{mailing_list}.{year}{month:02d}')
+    print(f'downloading {url} ... ', end='', file=sys.stderr, flush=True)
+    try:
+        with urllib.request.urlopen(request, timeout=300) as response:
+            kind = response.headers.get_content_type()
+            if kind != 'application/mbox':
+                sys.exit(f'got {kind}, not an mbox file')
+            with open(path, 'wb') as f:
+                shutil.copyfileobj(response, f, 1 << 20)
+                size = f.tell()
+    except (urllib.error.URLError, OSError) as e:
+        sys.exit(f'failed: {e}')
+    if not size:
+        sys.exit('the file is empty')
+    print(f'{size / 1e6:.0f}MB', file=sys.stderr)
+
+
 def parse_all(paths):
     with concurrent.futures.ProcessPoolExecutor(os.cpu_count()) as pool:
         return dict(zip(paths, pool.map(parse_mbox, paths)))
@@ -349,8 +390,9 @@ def read_months(path):
     return lines[1:]
 
 
-def rebuild(args, found, months_path):
+def rebuild(args, months_path):
     """Rewrite the chosen years' files from all of their months' files."""
+    found = find_mboxes(args.mbox_dir, args.list)
     years = sorted(y for y in found if not args.years or y in args.years)
     if not years:
         sys.exit(f'no {args.list}.YYYYMM files found under {args.mbox_dir}')
@@ -369,12 +411,44 @@ def rebuild(args, found, months_path):
     write_tsv(months_path, MONTH_COLUMNS, [[m] for m in sorted(loaded)])
 
 
-def append(args, found, months_path):
-    """Add the months after the last one recorded to their years' files."""
+def following(year, month):
+    return year + month // 12, month % 12 + 1
+
+
+def append(args, months_path):
+    """
+    Add the months after the last one recorded to their years' files,
+    downloading them if there's no --mbox-dir.  Return whether it added
+    any.
+    """
     recorded = read_months(months_path)
     if not recorded:
         sys.exit(f'{months_path}: no months recorded, so nothing to append to')
     last = tuple(int(x) for x in max(recorded).split('-'))
+    if args.mbox_dir:
+        append_from(args, find_mboxes(args.mbox_dir, args.list),
+                    months_path, recorded, last)
+        return True
+    now = datetime.datetime.now(datetime.timezone.utc)
+    wanted = []
+    month = following(*last)
+    while month < (now.year, now.month):
+        wanted.append(month)
+        month = following(*month)
+    if not wanted:
+        print(f'{args.list} is up to date: the last month recorded is '
+              f'{max(recorded)}', file=sys.stderr)
+        return False
+    with tempfile.TemporaryDirectory() as directory:
+        for year, month in wanted:
+            download(args.list, year, month, directory)
+        append_from(args, find_mboxes(directory, args.list),
+                    months_path, recorded, last)
+    return True
+
+
+def append_from(args, found, months_path, recorded, last):
+    """Add the months in found after last to their years' files."""
     months = sorted((y, m, p) for y, ms in found.items() for m, p in ms)
     new = [(y, m, p) for y, m, p in months if (y, m) > last]
     if len(new) < len(months):
@@ -388,7 +462,7 @@ def append(args, found, months_path):
     # Check everything before writing anything.
     expected = last
     for y, m, _ in new:
-        expected = (expected[0] + expected[1] // 12, expected[1] % 12 + 1)
+        expected = following(*expected)
         if (y, m) != expected:
             sys.exit(f'no file for {expected[0]}-{expected[1]:02d}, '
                      f'which comes before {y}-{m:02d}')
@@ -419,8 +493,9 @@ def append(args, found, months_path):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__.strip().split('\n')[0])
-    parser.add_argument('--mbox-dir', required=True,
-                        help='directory to search for LIST.YYYYMM mbox files')
+    parser.add_argument('--mbox-dir',
+                        help='directory to search for LIST.YYYYMM mbox files; '
+                             'with --append, the default is to download them')
     parser.add_argument('--list', default='pgsql-hackers',
                         help='mailing list (default: pgsql-hackers)')
     parser.add_argument('--data', default='data',
@@ -432,10 +507,21 @@ def main():
                       help='add the months after the last one recorded '
                            'to the ends of their years\' files')
     args = parser.parse_args()
+    if not args.mbox_dir and not args.append:
+        parser.error('--mbox-dir is required without --append')
 
-    found = find_mboxes(args.mbox_dir, args.list)
     months_path = os.path.join(args.data, 'mail', args.list, 'months.tsv')
-    (append if args.append else rebuild)(args, found, months_path)
+    if not args.append:
+        rebuild(args, months_path)
+    elif append(args, months_path):
+        # update-people.py reads this repository's data, so it has nothing
+        # new to find if the data was written somewhere else.
+        if os.path.realpath(args.data) != os.path.realpath(os.path.join(ROOT, 'data')):
+            print('not running update-people.py, since --data is not this '
+                  "repository's data directory", file=sys.stderr)
+        else:
+            subprocess.run([sys.executable, os.path.join(ROOT, 'update-people.py')],
+                           check=True)
 
 
 if __name__ == '__main__':

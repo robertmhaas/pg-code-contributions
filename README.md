@@ -177,9 +177,9 @@ first.
 
 `extract-mail.py` processes `mbox` files downloaded from `postgresql.org`
 and writes the results into `data/mail`. There is nothing to override
-here. Once a month is over, download its `mbox` file and run
-`extract-mail.py --append` to add it to the data without rebuilding the
-whole year.
+here. Once a month is over, `python3 extract-mail.py --append` downloads
+it, adds it to the data without rebuilding the whole year, and runs
+`update-people.py`.
 
 ## Contributors
 
