@@ -3,13 +3,44 @@
 # each preceded by a comment.  See README.md for what each verb does.
 hash	verb	tag	value
 
+# "Thanks to Henson Choi for putting together an example case showing the ALTER PUBLICATION issue."
+6ca8506ea59	append	Reported-by	Henson Choi
+
+# "Thanks to Tom Lane for the poke."
+a2e632ece16	append	Reported-by	Tom Lane
+
+# "Extracted from a larger patch by the same author, with many adjustments and fixes by me."
+32e27bd3208	append	Co-authored-by	Michael Paquier (adjustments and fixes)
+
+# "Thanks to Alexander Lakhin for reproducing and analyzing the test failure, and Tom Lane for the report."
+1c64d2fcbe7	append	Reported-by	Tom Lane
+1c64d2fcbe7	append	Diagnosed-by	Alexander Lakhin
+
+# "Based on an initial suggestion from Noah Misch, with some input from me about the design."
+a36164e7465	append	Suggested-by	Noah Misch
+
+# "Patch by Jelte Fennema-Nio, with some additional refactoring of the PQconnectdbParams() logic by me."
+9b9eaf08ab2	append	Co-authored-by	Jacob Champion (refactoring)
+
 # Misspelled key: "Co-authored-bu".
 96e2af60504	delete	Co-authored-bu	Srinath Reddy Sadipiralla <srinath2133@gmail.com>
 96e2af60504	append	Co-authored-by	Srinath Reddy Sadipiralla <srinath2133@gmail.com>
 
+# "This issue was reported and diagnosed by Alexander Lakhin."
+36ead712329	append	Diagnosed-by	Alexander Lakhin
+
+# "Extracted from the larger patch by Andres Freund."
+308622edf17	insert	Author	Andres Freund
+
 # "Co-Author" is Co-authored-by.
 763aaa06f03	delete	Co-Author	Andrew Dunstan <andrew@dunslane.net>
 763aaa06f03	append	Co-authored-by	Andrew Dunstan <andrew@dunslane.net>
+
+# "Per suggestion from Andres Freund."
+7b9b620d8fc	append	Suggested-by	Andres Freund
+
+# "Per gripe from Tom Lane"
+d6d9b96b404	append	Reported-by	Tom Lane
 
 # Repeated key: "Author: Author:".
 1887d822f14	replace	Author	Jelte Fennema-Nio <postgres@jeltef.nl>
@@ -24,25 +55,88 @@ hash	verb	tag	value
 2a525cc97e1	replace	Reviewed-by	Matheus Alcantara <matheusssilv97@gmail.com>
 2a525cc97e1	replace	Reviewed-by	Peter Eisentraut <peter@eisentraut.org>
 
+# "per gripe from Peter Eistentrut. ... Slightly tweaked by me."
+01c729e0c7a	append	Reported-by	Peter Eistentrut
+01c729e0c7a	append	Co-authored-by	Andrew Dunstan (slightly tweaked)
+
+# "Suggestion from Alvaro Herrera following a bug discovered by Coverity."
+c7572cd48d3	append	Suggested-by	Alvaro Herrera
+
+# "With small tweaks by me."
+3c19983cc08	append	Co-authored-by	Andrew Dunstan (small tweaks)
+
+# "Patch by Jonathan Gonzalez V., with some additional tests and tweaks by me."
+a6483f5ac96	append	Co-authored-by	Jacob Champion (tests and tweaks)
+
 # "Analyzed-by: Alexander Lakhin <exclusion@gmail.com>", one tag per person.
 138592d1b06	delete	Analyzed-by	Alexander Lakhin <exclusion@gmail.com>
 138592d1b06	append	Diagnosed-by	Alexander Lakhin <exclusion@gmail.com>
+
+# "Initial patch by Andreas Karlsson, improved by Peter Geoghegan  Minor tweaks by me."
+943e881733c	append	Co-authored-by	Tomas Vondra (minor tweaks)
+
+# "The logic for verifying the non-nullability of the subquery outputs was adapted from prior work by David Rowley and Tom Lane."
+383eb21ebff	append	Co-authored-by	David Rowley (prior work)
+383eb21ebff	append	Co-authored-by	Tom Lane (prior work)
+
+# "Initial investigation by me, root cause identified by Andres Freund."
+b1f14c96720	append	Diagnosed-by	Andres Freund
+
+# "This test addition has come up as a suggestion by me"
+cbf9a72993e	append	Suggested-by	Michael Paquier
+
+# "... based on an original suggestion from Heikki Linnakangas"
+aa73838a5c9	append	Suggested-by	Heikki Linnakangas (UTF-8 range check)
+
+# "Per report from Tom Lane."
+5868372bbfb	append	Reported-by	Tom Lane
 
 # "Analyzed-by: Tom Lane <tgl@sss.pgh.pa.us>", one tag per person.
 89210037a0a	delete	Analyzed-by	Tom Lane <tgl@sss.pgh.pa.us>
 89210037a0a	append	Diagnosed-by	Tom Lane <tgl@sss.pgh.pa.us>
 
+# "Patch by Zsolt Parragi, with some additional comments added by me."
+e020a897efe	append	Co-authored-by	Jacob Champion (comments)
+
+# "Per a suggestion from Mihail Nikalayeu."
+33bf7318f94	append	Suggested-by	Mihail Nikalayeu
+
+# "This descriptor-based scheme is based on an idea from Euler Taveira."
+4881981f920	append	Suggested-by	Euler Taveira
+
 # "Analyzed-by: Alexander Lakhin <exclusion@gmail.com>", one tag per person.
 283c5fb22b4	delete	Analyzed-by	Alexander Lakhin <exclusion@gmail.com>
 283c5fb22b4	append	Diagnosed-by	Alexander Lakhin <exclusion@gmail.com>
+
+# "The patch was originally proposed by Maxim Orlov, but the implementation has undergone significant architectural changes"
+1ff3180ca01	append	Co-authored-by	Maxim Orlov (earlier patch)
+
+# "Report an initial patch by me." ("and", surely)
+9c18b47e610	append	Reported-by	Tomas Vondra
+9c18b47e610	append	Co-authored-by	Tomas Vondra (initial patch)
 
 # "Analyzed-by: Evan Montgomery-Recht <montge@mianetworks.net>", one tag per person.
 34a30786293	delete	Analyzed-by	Evan Montgomery-Recht <montge@mianetworks.net>
 34a30786293	append	Diagnosed-by	Evan Montgomery-Recht <montge@mianetworks.net>
 
+# "Per complaint from Thomas Munro"
+3f8913f683b	append	Reported-by	Thomas Munro
+
 # "Analyzed-by: Tender Wang <tndrwang@gmail.com>", one tag per person.
 4321dcad475	delete	Analyzed-by	Tender Wang <tndrwang@gmail.com>
 4321dcad475	append	Diagnosed-by	Tender Wang <tndrwang@gmail.com>
+
+# "... in case of future programming mistakes when computing next_level, suggested by ChangAo Chen."
+ca9807dfec5	append	Suggested-by	ChangAo Chen
+
+# "As noted by Andres Freund, this is wasteful in the core regression suite"
+c529ee38b9e	append	Reported-by	Andres Freund
+
+# "Per complaint from Tom Lane."
+2fd787d0aac	append	Reported-by	Tom Lane
+
+# "The deparsing issue was reported by Tom Lane."
+8d829f5a020	append	Reported-by	Tom Lane
 
 # "Calif.io in collaboration with Claude and Anthropic Research", with "Research"
 # on an unindented line; one tag per reporter.  Claude is an AI tool; the people
@@ -51,12 +145,29 @@ b63f25bddfe	replace	Reported-by	Calif.io
 b63f25bddfe	replace	Reported-by	Claude
 b63f25bddfe	replace	Reported-by	Anthropic Research
 
+# "... per a suggestion and an investigation by Tom Lane."
+27bdae84137	append	Suggested-by	Tom Lane
+27bdae84137	append	Diagnosed-by	Tom Lane
+
 # "Analyzed-by: Tender Wang <tndrwang@gmail.com>", one tag per person.
 # "Analyzed-by: Ayush Tiwari <ayushtiwari.slg01@gmail.com>", one tag per person.
 b1901e2895e	delete	Analyzed-by	Tender Wang <tndrwang@gmail.com>
 b1901e2895e	append	Diagnosed-by	Tender Wang <tndrwang@gmail.com>
 b1901e2895e	delete	Analyzed-by	Ayush Tiwari <ayushtiwari.slg01@gmail.com>
 b1901e2895e	append	Diagnosed-by	Ayush Tiwari <ayushtiwari.slg01@gmail.com>
+
+# "Reported-by: duplicates reported by Yugo Nagata": a gloss in front of the name.
+b45137f315b	delete	Reported-by	duplicates reported by Yugo Nagata
+b45137f315b	append	Reported-by	Yugo Nagata (duplicates)
+
+# "Patch by Chao Li with some additional wordsmithing by me."
+4cb2e2fe0aa	append	Co-authored-by	Daniel Gustafsson (wordsmithing)
+
+# "Based on a suggestion by me."
+7905416eef9	append	Suggested-by	Michael Paquier
+
+# "This builds on some previous work by Thomas Munro"
+2ef57e636fc	append	Co-authored-by	Thomas Munro (previous work)
 
 # "Co-author: Jim Jones <jim.jones@uni-muenster.de>", one tag per person.
 1863452a4bf	delete	Co-author	Jim Jones <jim.jones@uni-muenster.de>
@@ -69,12 +180,18 @@ b1901e2895e	append	Diagnosed-by	Ayush Tiwari <ayushtiwari.slg01@gmail.com>
 637aa273e63	delete	Test-authored-by	Maaz Syed Adeeb <maaz.adeeb@gmail.com>
 637aa273e63	append	Co-authored-by	Maaz Syed Adeeb <maaz.adeeb@gmail.com> (test)
 
+# "... as per previous research by Bryan Green"
+f5dfd52553d	append	Diagnosed-by	Bryan Green (previous research)
+
 # "Reported-by: Phil" is Phil Gibbins, from the doc comment form.
 85df8c5bc7f	replace	Reported-by	Phil Gibbins
 
 # "Analyzed-by: Thom Brown <thom@linux.com> (using claude)", one tag per person.
 8767a10cb8c	delete	Analyzed-by	Thom Brown <thom@linux.com> (using claude)
 8767a10cb8c	append	Diagnosed-by	Thom Brown <thom@linux.com> (using claude)
+
+# "Thanks to Tomas Vondra for finding the offending commit."
+60826a352d4	append	Diagnosed-by	Tomas Vondra
 
 # "Analyzed-by: Jeff Davis <pgsql@j-davis.com>", one tag per person.
 a3fed7608f7	delete	Analyzed-by	Jeff Davis <pgsql@j-davis.com>
@@ -85,6 +202,10 @@ a3fed7608f7	append	Diagnosed-by	Jeff Davis <pgsql@j-davis.com>
 23d9ad77181	replace	Reported-by	Zhenpeng Lin
 23d9ad77181	replace	Reported-by	Zheng Yu <zheng@depthfirst.com>
 23d9ad77181	replace	Reported-by	Hcamael <baiyjrh@gmail.com>
+
+# "Sajeeb Lohani with TrendAI Zero Day Initiative": the affiliation is a gloss.
+1e2795ddeaf	delete	Reported-by	Sajeeb Lohani with TrendAI Zero Day Initiative
+1e2795ddeaf	append	Reported-by	Sajeeb Lohani (with TrendAI Zero Day Initiative)
 
 # "Reported-by" lists several people; one tag per person.
 776467301ea	replace	Reported-by	Tulya Project
@@ -110,6 +231,9 @@ f9729b5078d	replace	Reported-by	Anthropic Research
 918683d12d8	replace	Reported-by	Claude
 918683d12d8	replace	Reported-by	Anthropic Research
 
+# "Benchmarks by me."
+931c9701f25	append	Tested-by	Tomas Vondra (benchmarks)
+
 # "Claude Code (via Noah Misch)": the AI tool found it and Noah Misch passed it
 # on; one tag each.
 131444cd167	replace	Reported-by	Claude Code
@@ -130,15 +254,31 @@ e6cac7fab36	replace	Reported-by	Noah Misch
 c0641ae4e16	replace	Reported-by	Claude Code
 c0641ae4e16	replace	Reported-by	Noah Misch
 
+# "Based on a suggestion by me."
+89d091f602f	append	Suggested-by	Michael Paquier
+
 # "Requested-by" is Suggested-by.
 e502f9aa817	delete	Requested-by	Daniel Verite <daniel@manitou-mail.org>
 e502f9aa817	delete	Requested-by	Noah Misch <noah@leadboat.com>
 e502f9aa817	append	Suggested-by	Daniel Verite <daniel@manitou-mail.org>
 e502f9aa817	append	Suggested-by	Noah Misch <noah@leadboat.com>
 
+# "Patch by Sergei Patiakin, with tests added by me."
+10b6e2a3d66	append	Co-authored-by	Masahiko Sawada (tests)
+
 # "Fix-suggested-by: Andrew Dunstan <andrew@dunslane.net>", one tag per person.
 30d4a6daac8	delete	Fix-suggested-by	Andrew Dunstan <andrew@dunslane.net>
 30d4a6daac8	append	Suggested-by	Andrew Dunstan <andrew@dunslane.net> (fix)
+
+# "Sajeeb Lohani working with TrendAI Zero Day Initiative": the affiliation is a gloss.
+fcfd2456078	delete	Reported-by	Sajeeb Lohani working with TrendAI Zero Day Initiative
+fcfd2456078	append	Reported-by	Sajeeb Lohani (with TrendAI Zero Day Initiative)
+
+# "This has been slightly simplified by me compared to what the author has sent."
+27417270ab4	append	Co-authored-by	Michael Paquier (simplified)
+
+# "Fix, per a suggestion from Tom Lane, by requiring SvTYPE(SvRV(sv)) to be SVt_PVHV"
+832857532f4	append	Suggested-by	Tom Lane
 
 # "Reported-by" lists several people; one tag per person.
 398eb35f001	replace	Reported-by	Jacek Bylina <jacek@enveritas.org>
@@ -161,3 +301,6 @@ ff2e66f4953	replace	Reported-by	Ada Logics
 # "Analyzed-by: Luc Vlaming Hummel <luc.vlaming@servicenow.com>", one tag per person.
 67c10344ddb	delete	Analyzed-by	Luc Vlaming Hummel <luc.vlaming@servicenow.com>
 67c10344ddb	append	Diagnosed-by	Luc Vlaming Hummel <luc.vlaming@servicenow.com>
+
+# "Original patch by Evan Si, with some small additions by me."
+9cd6fe0d0ab	append	Co-authored-by	Jacob Champion (small additions)

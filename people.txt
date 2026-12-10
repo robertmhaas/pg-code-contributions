@@ -1527,20 +1527,28 @@ Canonical: Buildfarm
 Kind: none
 
 Canonical: Buildfarm member axolotl
+Kind: none
 
 Canonical: buildfarm member fairywren
+Kind: none
 
 Canonical: buildfarm member florican
+Kind: none
 
 Canonical: Buildfarm member porpoise
+Kind: none
 
 Canonical: buildfarm member sifaka
+Kind: none
 
 Canonical: Buildfarm member sunfish
+Kind: none
 
 Canonical: buildfarm member walleye
+Kind: none
 
 Canonical: buildfarm member wrasse
+Kind: none
 
 Canonical: by Yang <mobile(dot)yang(at)outlook(dot)com>
 
@@ -2507,8 +2515,6 @@ Canonical: Drew Callahan
 Canonical: Drew DeVault
 
 Canonical: Duncan Sands <duncan(dot)sands(at)deepbluecap(dot)com>
-
-Canonical: duplicates reported by Yugo Nagata
 
 Canonical: DUVAL REMI <remi(dot)duval(at)cheops(dot)fr>
 
@@ -6750,6 +6756,7 @@ Canonical: Peter Eisentraut <peter(at)eisentraut(dot)org>
 Alternate: Peter Eisentraut <peter_e(at)gmx(dot)net>
 Alternate: Peter Eisentraut <peter(dot)eisentraut(at)2ndquadrant(dot)com>
 Alternate: Peter Eisentraunt
+Alternate: Peter Eistentrut
 Alternate: Peter Eisentraut <peter(dot)eisentraut(at)enterprisedb(dot)com>
 URL-Name: peter-eisentraut
 
@@ -7620,9 +7627,7 @@ Canonical: Sairam Gaddam <gaddamsairam(at)gmail(dot)com>
 
 Canonical: Sait Talha Nisanci <sait(dot)nisanci(at)microsoft(dot)com>
 
-Canonical: Sajeeb Lohani with TrendAI Zero Day Initiative
-
-Canonical: Sajeeb Lohani working with TrendAI Zero Day Initiative
+Canonical: Sajeeb Lohani
 
 Canonical: Sajti Zsolt Zoltán <qnwbq9(at)inf(dot)elte(dot)hu>
 
