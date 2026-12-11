@@ -557,6 +557,8 @@ Canonical: Allison Kaptur <allison(dot)kaptur(at)gmail(dot)com>
 
 Canonical: Alperen Keles <alpkeles99(at)gmail(dot)com>
 
+Canonical: ALT Linux Team
+
 Canonical: Altan Birler <altan(dot)birler(at)tum(dot)de>
 
 Canonical: Alvar Freude <af(at)alvar-freude(dot)de>
@@ -1033,6 +1035,7 @@ Canonical: Arne Scheffer <arne(dot)scheffer(at)uni-muenster(dot)de>
 Canonical: Arnold Müller
 
 Canonical: Arseniy Mukhin <arseniy(dot)mukhin(dot)dev(at)gmail(dot)com>
+URL-Name: arseniy-mukhin
 
 Canonical: Arseny Kositsin <a(dot)kositsyn(at)postgrespro(dot)ru>
 Alternate: Арсений Косицын <a(dot)kositsyn(at)postgrespro(dot)ru>
@@ -7164,6 +7167,7 @@ Canonical: Ran Benita <ran(at)unusedvar(dot)com>
 Canonical: Randy Terbush <randy(at)zyzzyva(dot)com>
 
 Canonical: Ranier Vilela <ranier(dot)vf(at)gmail(dot)com>
+Alternate: Rainier Vilela
 Alternate: Ranier VF <ranier_gyn(at)hotmail(dot)com>
 Alternate: Ranier Vilela <ranier_gyn(at)hotmail(dot)com>
 Alternate: Ranier Vf <ranier(dot)vf(at)gmail(dot)com>
@@ -7879,6 +7883,8 @@ Alternate: Sergey Solovev <sergey(dot)soloviev(at)tantorlabs(dot)ru>
 Alternate: Сергей Соловьев <sergey(dot)soloviev(at)tantorlabs(dot)ru>
 
 Canonical: Sergey Tatarintsev <s(dot)tatarintsev(at)postgrespro(dot)ru>
+
+Canonical: Sergey Zhuravlev
 
 Canonical: Sergey Zubkovsky
 

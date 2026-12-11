@@ -163,6 +163,9 @@ b45137f315b	append	Reported-by	Yugo Nagata (duplicates)
 # "Patch by Chao Li with some additional wordsmithing by me."
 4cb2e2fe0aa	append	Co-authored-by	Daniel Gustafsson (wordsmithing)
 
+# "Reviewed-by; Ewan Young": a semicolon for the colon.
+f29299c42b0	append	Reviewed-by	Ewan Young <kdbase.hack@gmail.com>
+
 # "Based on a suggestion by me."
 7905416eef9	append	Suggested-by	Michael Paquier
 

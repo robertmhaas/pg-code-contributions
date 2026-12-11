@@ -3,6 +3,16 @@
 # each preceded by a comment.  See README.md for what each verb does.
 hash	verb	tag	value
 
+# "Patch by me, reported and reviewed by Masahiko Sawada"
+960013f2a1f	append	Reported-by	Masahiko Sawada
+960013f2a1f	append	Reviewed-by	Masahiko Sawada
+
+# "Reviewed by Masahiko Sawada"
+e8a6f1f908d	append	Reviewed-by	Masahiko Sawada
+
+# "Reviewed by Masahiko Sawada"
+3e70da2781e	append	Reviewed-by	Masahiko Sawada
+
 # "Reviewed-by" lists several people; one tag per person.
 c758119e5bf	replace	Reviewed-by	Sami Imseih
 c758119e5bf	replace	Reviewed-by	Justin Pryzby
@@ -18,6 +28,10 @@ f7e1b3828a9	replace	Reviewed-by	Tomas Vondra
 f7e1b3828a9	replace	Reviewed-by	Bertrand Drouvot
 f7e1b3828a9	replace	Reviewed-by	Japin Li
 
+# "Report and fix by Yugo Nagata"
+3c49d462dbc	insert	Author	Yugo Nagata
+3c49d462dbc	append	Reported-by	Yugo Nagata
+
 # "Reviewed-by" lists several people; one tag per person.
 3d0b4b10680	replace	Reviewed-by	Jingtang Zhang
 3d0b4b10680	replace	Reviewed-by	Andres Freund
@@ -28,17 +42,43 @@ a9dcbb4d5c0	replace	Reviewed-by	David Rowley
 a9dcbb4d5c0	replace	Reviewed-by	Michael Paquier
 a9dcbb4d5c0	replace	Reviewed-by	Gurjeet Singh
 
+# "Mat Arye and Tom Lane, per report from Mat Arye"
+29dfffae0a6	append	Author	Mat Arye
+29dfffae0a6	append	Author	Tom Lane
+29dfffae0a6	append	Reported-by	Mat Arye
+
+# "Dean Rasheed, reviewed by Tom Lane."
+d673eefd410	append	Reviewed-by	Tom Lane
+
+# "Dean Rasheed, reviewed by Tom Lane."
+a93e2a1e25a	append	Reviewed-by	Tom Lane
+
 # "Reviewed-by" lists several people; one tag per person.
 f92c854cf40	replace	Reviewed-by	Bertrand Drouvot
 f92c854cf40	replace	Reviewed-by	Melanie Plageman
+
+# "Yugo Nagata, reviewed by Erik Wienhold and Dean Rasheed."
+2355e51110e	insert	Author	Yugo Nagata
+2355e51110e	append	Reviewed-by	Erik Wienhold
+2355e51110e	append	Reviewed-by	Dean Rasheed
+
+# "Yugo Nagata."
+4cb560b53f8	insert	Author	Yugo Nagata
 
 # "Reviewed-by" lists several people; one tag per person.
 94b914f601b	replace	Reviewed-by	Hayato Kuroda
 94b914f601b	replace	Reviewed-by	Tom Lane
 
+# "Dean Rasheed, reviewed by Greg Sabino Mullane."
+00f4c2959d6	append	Reviewed-by	Greg Sabino Mullane
+
 # "Reviewed-by" lists several people; one tag per person.
 2ae98ea5ab8	replace	Reviewed-by	Álvaro Herrera
 2ae98ea5ab8	replace	Reviewed-by	Alena Rybakina
+
+# "Report from Andy Fan, diagnosis by Fujii Masao, patch by me"
+9a45a89c38f	append	Reported-by	Andy Fan
+9a45a89c38f	append	Diagnosed-by	Fujii Masao
 
 # "Reviewed-by" lists several people; one tag per person.
 3edc67d337c	replace	Reviewed-by	Alena Rybakina
@@ -50,10 +90,29 @@ f92c854cf40	replace	Reviewed-by	Melanie Plageman
 965b2cc0a40	replace	Reviewed-by	Laurenz Albe
 965b2cc0a40	replace	Reviewed-by	Amit Kapila
 
+# "Dean Rasheed, reviewed by Jian He and Jeff Davis."
+80feb727c86	append	Reviewed-by	Jian He
+80feb727c86	append	Reviewed-by	Jeff Davis
+
+# "Per report from Aleksander Alekseev and additional investigation."
+bc10219b9c8	append	Reported-by	Aleksander Alekseev
+
+# "Per report from Aleksander Alekseev and additional investigation."
+d7674c9fab0	append	Reported-by	Aleksander Alekseev
+
 # "Reviewed-by" lists several people; one tag per person.
 7b6468cc952	replace	Reviewed-by	Bertrand Drouvot
 7b6468cc952	replace	Reviewed-by	Tom Lane
 7b6468cc952	replace	Reviewed-by	Nazir Bilal Yavuz
+
+# "Reviewed by Tom Lane, Michael Paquier, Nathan Bossart, David Rowley"
+e24d77080b3	append	Reviewed-by	Tom Lane
+e24d77080b3	append	Reviewed-by	Michael Paquier
+e24d77080b3	append	Reviewed-by	Nathan Bossart
+e24d77080b3	append	Reviewed-by	David Rowley
+
+# "Reported by Richard Guo."
+43830ecb8a9	append	Reported-by	Richard Guo
 
 # "Reviewed-by" lists several people; one tag per person.
 286a365b9c2	replace	Reviewed-by	Peter Eisentraut
@@ -71,6 +130,9 @@ d3d09831691	replace	Reviewed-by	Daniel Verite
 4feba03d8b9	replace	Author	Bertrand Drouvot
 4feba03d8b9	replace	Author	Michael Paquier
 
+# "The refactoring approach implemented here is based on a proposal by David Rowley"
+fb9f955025f	append	Suggested-by	David Rowley
+
 # "Diagnosys-by: Sami Imseih <samimseih@gmail.com>", one tag per person.
 9b21f203dd8	delete	Diagnosys-by	Sami Imseih <samimseih@gmail.com>
 9b21f203dd8	append	Diagnosed-by	Sami Imseih <samimseih@gmail.com>
@@ -85,9 +147,21 @@ ce1b0f9da03	replace	Reviewed-by	Michael Paquier
 ce1b0f9da03	replace	Reviewed-by	Peter Smith
 ce1b0f9da03	replace	Reviewed-by	Euler Taveira
 
+# "Based on a suggestion by Andrew Dunstan"
+ce1b0f9da03	append	Suggested-by	Andrew Dunstan
+
 # "Author" lists several people; one tag per person.
 eef4a33f62f	replace	Author	Dagfinn Ilmari Mannsåker
 eef4a33f62f	replace	Author	Michael Paquier
+
+# "Reviewed by Michael Paquier."
+81772a495ec	append	Reviewed-by	Michael Paquier
+
+# "Reviewed by Thomas Munro."
+2f12df7eb46	append	Reviewed-by	Thomas Munro
+
+# "Per report from Tom Lane, via buildfarm member drongo."
+14793f47192	append	Reported-by	Tom Lane
 
 # "Reviewed-by" lists several people; one tag per person.
 30a6ed0ce4b	replace	Reviewed-by	Bertrand Drouvot
@@ -110,6 +184,16 @@ a051e71e28a	replace	Reviewed-by	Michael Paquier
 a051e71e28a	replace	Reviewed-by	Melanie Plageman
 a051e71e28a	replace	Reviewed-by	Bharath Rupireddy
 
+# "Andres Freund, Noah Misch, Tom Lane"
+5bf12323b6b	append	Author	Andres Freund
+5bf12323b6b	append	Author	Noah Misch
+5bf12323b6b	append	Author	Tom Lane
+
+# "Original design idea from Robert Haas, with enhancements from Andres Freund, Tomas Vondra, and me"
+052026c9b90	append	Suggested-by	Robert Haas (original design idea)
+052026c9b90	append	Suggested-by	Andres Freund (design enhancements)
+052026c9b90	append	Suggested-by	Tomas Vondra (design enhancements)
+
 # "Reviewed-by" lists several people; one tag per person.
 072ee847ad4	replace	Reviewed-by	Amit Kapila
 072ee847ad4	replace	Reviewed-by	Peter Smith
@@ -131,9 +215,18 @@ abfb29648f9	replace	Reviewed-by	Peter Smith
 a1b4f289bee	replace	Reviewed-by	Melanie Plageman
 a1b4f289bee	replace	Reviewed-by	Robert Haas
 
+# "The idea of deferring some locks to executor startup ... was first proposed by Tom Lane."
+525392d5727	append	Suggested-by	Tom Lane
+
 # "Author" lists several people; one tag per person.
 1fd1bd87101	replace	Author	Corey Huinker
 1fd1bd87101	replace	Author	Jeff Davis
+
+# "The "wrong varnullingrels" error was reported by Alexander Lakhin"
+1e4351af329	append	Reported-by	Alexander Lakhin
+
+# "As per a suggestion from Tom Lane, we do this by declaring "struct ExplainState" here"
+77cb08be510	append	Suggested-by	Tom Lane
 
 # "Author" lists several people; one tag per person.
 # "Reviewed-by" lists several people; one tag per person.
@@ -153,6 +246,13 @@ b229c101647	replace	Reviewed-by	Matthias van de Meent
 b229c101647	replace	Reviewed-by	Andy Fan
 b229c101647	replace	Reviewed-by	Kirill Reshke
 
+# "Per report from Ranier Vilela."
+f7c566a1a27	append	Reported-by	Ranier Vilela
+
+# "Thanks to David G. Johnston and Álvaro Herrera for design suggestions."
+8b1b342544b	append	Suggested-by	David G. Johnston (design suggestions)
+8b1b342544b	append	Suggested-by	Álvaro Herrera (design suggestions)
+
 # "Diagnozed-by: Tender Wang <tndrwang@gmail.com>", one tag per person.
 # "Diagnozed-by: Dean Rasheed <dean.a.rasheed@gmail.com>", one tag per person.
 28317de723b	delete	Diagnozed-by	Tender Wang <tndrwang@gmail.com>
@@ -160,13 +260,33 @@ b229c101647	replace	Reviewed-by	Kirill Reshke
 28317de723b	delete	Diagnozed-by	Dean Rasheed <dean.a.rasheed@gmail.com>
 28317de723b	append	Diagnosed-by	Dean Rasheed <dean.a.rasheed@gmail.com>
 
+# "This improvement has been suggested by Daniel Vérité."
+2cce0fe440f	append	Suggested-by	Daniel Vérité
+
+# "Andres Freund first spotted this assertion failure on buildfarm member 'skink'.  Reproduction and analysis by Tomas Vondra."
+2817525f0d5	append	Reported-by	Andres Freund
+2817525f0d5	append	Diagnosed-by	Tomas Vondra
+
+# "... extracted from a larger set proposed originally by Lukas Fittl ... with a few tweaks sprinkled by me."
+2a0cd38da5c	append	Co-authored-by	Michael Paquier (tweaks)
+
 # "Author:Jelte Fennema-Nio <github-tech@jeltef.nl>."
 # No space after "Author:".
 a8eeb22f171	insert	Author	Jelte Fennema-Nio <github-tech@jeltef.nl>
 
+# "The original idea from Christoph Berg used catalog lookups ... The idea to use RangeTblEntry.eref and the relation name ... has been proposed by Tom Lane."
+787514b30bb	append	Suggested-by	Christoph Berg (original idea)
+787514b30bb	append	Suggested-by	Tom Lane
+
 # "Reviweed-by" is Reviewed-by.
 8d5ceb113e3	delete	Reviweed-by	Andrei Lepikhov <lepihov@gmail.com> (who didn't like it)
 8d5ceb113e3	append	Reviewed-by	Andrei Lepikhov <lepihov@gmail.com> (who didn't like it)
+
+# "Reported and fixed by Andrey Borodin, with cosmetic changes and regression tests by me."
+a5419bc72e2	append	Co-authored-by	Masahiko Sawada (cosmetic changes and regression tests)
+
+# "The GIN verification is based on work by Grigory Kryachko, reworked by Heikki Linnakangas and with various improvements by Andrey Borodin"
+14ffaece0fb	append	Co-authored-by	Heikki Linnakangas (reworked)
 
 # "Author: Reviewed-by: Peter Smith"; Peter Smith is the author.
 d1d83827ba4	replace	Author	Peter Smith <smithpb2250@gmail.com>
@@ -175,8 +295,29 @@ d1d83827ba4	replace	Author	Peter Smith <smithpb2250@gmail.com>
 f104192e52f	delete	Confirmed-by	Ashutosh Bapat <ashutosh.bapat.oss@gmail.com>
 f104192e52f	append	Diagnosed-by	Ashutosh Bapat <ashutosh.bapat.oss@gmail.com>
 
+# "Per complaint from Andres Freund."
+64fba9c6178	append	Reported-by	Andres Freund
+
+# "Per suggestion from Tom Lane."
+643a1a61985	append	Suggested-by	Tom Lane
+
 # Repeated key with no space: "Reviewed-by:Reviewed-by:".
 12eece5fd54	append	Reviewed-by	Amit Kapila <amit.kapila16@gmail.com>
+
+# "Report and fix by Noriyoshi Shinoda."
+b8a6078ca8f	insert	Author	Noriyoshi Shinoda
+
+# "Per Rainier Vilela"
+39729ec01d2	append	Reported-by	Rainier Vilela
+
+# "Per Mahendra Singh Thalor <mahi6run@gmail.com>"
+f09088a01d3	append	Reported-by	Mahendra Singh Thalor <mahi6run@gmail.com>
+
+# "This split has been suggested by Noah Misch."
+78231baaf96	append	Suggested-by	Noah Misch
+
+# "Report and fix by Vinod Sridharan."
+1681a70df3d	append	Reported-by	Vinod Sridharan
 
 # "Fix-suggested-by: Jacob Champion <jacob.champion@enterprisedb.com>", one tag per person.
 d98cefe1143	delete	Fix-suggested-by	Jacob Champion <jacob.champion@enterprisedb.com>
@@ -190,15 +331,85 @@ e9a3615a522	append	Diagnosed-by	Andres Freund <andres@anarazel.de>
 e9a3615a522	append	Diagnosed-by	Alexander Lakhin <exclusion@gmail.com>
 e9a3615a522	append	Diagnosed-by	Konstantin Knizhnik <knizhnik@garret.ru>
 
+# "Issues reported by Arseniy Mukhin, along with a proposed patch ... cleanup and minor improvements by me."
+8dd41c0bff5	append	Reported-by	Arseniy Mukhin
+8dd41c0bff5	append	Co-authored-by	Tomas Vondra (cleanup and minor improvements)
+
+# "Issues reported by Arseniy Mukhin, along with a proposed patch ... cleanup and improvements by me."
+0b54b392334	append	Reported-by	Arseniy Mukhin
+0b54b392334	append	Co-authored-by	Tomas Vondra (cleanup and improvements)
+
+# "Issues reported by Arseniy Mukhin, along with a proposed patch ... cleanup and improvements by me."
+cdd1a431f21	append	Reported-by	Arseniy Mukhin
+cdd1a431f21	append	Co-authored-by	Tomas Vondra (cleanup and improvements)
+
+# "Issues reported by Arseniy Mukhin, along with a proposed patch ... cleanup and improvements by me."
+0cf205e122a	append	Reported-by	Arseniy Mukhin
+0cf205e122a	append	Co-authored-by	Tomas Vondra (cleanup and improvements)
+
+# "Based on ideas from Vitaly Davydov, Hayato Kuroda (Fujitsu), Vignesh C, Amit Kapila."
+70d8a91f82f	append	Suggested-by	Vitaly Davydov <v.davydov@postgrespro.ru>
+70d8a91f82f	append	Suggested-by	Hayato Kuroda <kuroda.hayato@fujitsu.com>
+70d8a91f82f	append	Suggested-by	Vignesh C <vignesh21@gmail.com>
+70d8a91f82f	append	Suggested-by	Amit Kapila <amit.kapila16@gmail.com>
+
+# "Based on ideas from Dilip Kumar and Hayato Kuroda."
+7195c804bd1	append	Suggested-by	Dilip Kumar <dilipbalaut@gmail.com>
+7195c804bd1	append	Suggested-by	Hayato Kuroda <kuroda.hayato@fujitsu.com>
+
+# "Per gripe from Oleg Tselebrovskiy and adapted from his patch."
+c3e28e9fd93	append	Reported-by	Oleg Tselebrovskiy <o.tselebrovskiy@postgrespro.ru>
+c3e28e9fd93	append	Co-authored-by	Oleg Tselebrovskiy <o.tselebrovskiy@postgrespro.ru> (adapted patch)
+
+# "The test addition is a suggestion by me"
+5a6c39b6df3	append	Suggested-by	Michael Paquier (test addition)
+
+# "But we don't need that with a simple query change, tested by Tom Lane."
+144ad723a44	append	Tested-by	Tom Lane
+
+# "Reported by Michael Paquier as per cfbot."
+df335618ed8	append	Reported-by	Michael Paquier
+
+# "Per buildfarm member koel, Nathan Bossart, and David Rowley."
+1d1612aec76	append	Reported-by	Nathan Bossart
+1d1612aec76	append	Reported-by	David Rowley
+
+# "Report and fix by Dagfinn Ilmari Mannsåker"
+dbf5a83d465	append	Reported-by	Dagfinn Ilmari Mannsåker
+
+# "Report and fix by Dagfinn Ilmari Mannsåker"
+ca09ef3a6aa	append	Reported-by	Dagfinn Ilmari Mannsåker
+
+# "Extracted from a larger patch by the same author, tweaked by me."
+df9133fa638	append	Co-authored-by	Michael Paquier (tweaked)
+
+# "This was found by ALT Linux Team."
+c61d51d5000	append	Reported-by	ALT Linux Team
+
 # The same person is in Reported-by twice, the second time as "Reported-By".
 ef03ea01fe4	replace	Reported-by	Shenhao Wang <wangsh.fnst@fujitsu.com>
 
 # Repeated key: "Author: Author:".
 36aed19fd99	replace	Author	Corey Huinker <corey.huinker@gmail.com>
 
+# "Based on a related suggestion by Kirill Reshke on an in-progress patchset."
+e3d5ddb7ca9	append	Suggested-by	Kirill Reshke
+
+# "Reported by Tom Lane as per Coverity"
+5ac3c1ac22c	append	Reported-by	Tom Lane
+
 # "Diagnozed-by: Fei Changhong <feichanghong@qq.com>", one tag per person.
 8741e48e5dd	delete	Diagnozed-by	Fei Changhong <feichanghong@qq.com>
 8741e48e5dd	append	Diagnosed-by	Fei Changhong <feichanghong@qq.com>
+
+# "Based on suggestions by Tom Lane"
+8aac5923a36	append	Suggested-by	Tom Lane
+
+# "Thanks to Matt Long for the suggestion that we could apply this idea even when there are more than zero MCEs."
+261f89a976b	append	Suggested-by	Matt Long
+
+# "Support for base64url was originally suggested by Przemysław Sztoch."
+e1d917182c1	append	Suggested-by	Przemysław Sztoch
 
 # "Co-Author" is Co-authored-by.
 b2922562726	delete	Co-Author	Andrew Dunstan <andrew@dunslane.net>
@@ -208,21 +419,96 @@ b2922562726	append	Co-authored-by	Andrew Dunstan <andrew@dunslane.net>
 27da1a796ff	delete	Test-authored-by	Tom Lane <tgl@sss.pgh.pa.us>
 27da1a796ff	append	Co-authored-by	Tom Lane <tgl@sss.pgh.pa.us> (test)
 
+# "Per idea from Robert Haas, though applied differently than originally suggested."
+185e3042633	append	Suggested-by	Robert Haas
+
+# "Per buildfarm animal skink and Amit Langote."
+c819d1017dd	append	Reported-by	Amit Langote
+
+# "This commit uses the alternative approach that has been suggested by Andres Freund back in 2019"
+912af1c7e9c	append	Suggested-by	Andres Freund
+
+# "Per complaint from David Rowley, Robert Haas."
+1206df04c20	append	Reported-by	David Rowley
+1206df04c20	append	Reported-by	Robert Haas
+
+# "The other issues were noticed by me and Melanie Plageman"
+b85c4700fc5	append	Reported-by	Melanie Plageman
+
+# "Many thanks to Yuri Zamyatin for reporting and helping to debug this issue."
+5c0a20003b4	append	Diagnosed-by	Yuri Zamyatin
+
+# "This refactoring has been suggested by Robert Haas"
+6ae08d9583e	append	Suggested-by	Robert Haas
+
+# "Idea suggested by Noah Misch."
+65f4976189b	append	Suggested-by	Noah Misch
+
+# "Report by Greg Smith, investigation and fix by me"
+c98dffcb7c7	append	Reported-by	Greg Smith
+
 # "Fix-suggested-by: Jacob Champion <jacob.champion@enterprisedb.com>", one tag per person.
 d4baa327a1c	delete	Fix-suggested-by	Jacob Champion <jacob.champion@enterprisedb.com>
 d4baa327a1c	append	Suggested-by	Jacob Champion <jacob.champion@enterprisedb.com> (fix)
+
+# "Extracted from a larger patch by the same author, reworded by me for consistency with relation_stats.c."
+d6c132d83bf	append	Co-authored-by	Michael Paquier (reworded)
 
 # "Author" lists several people; one tag per person.
 e8bfad4ca84	replace	Author	Daisuke Higuchi
 e8bfad4ca84	replace	Author	Erik Wienhold
 
+# "Fixes bugs #18863 and #18865 reported by Dmitry Kovalenko."
+94939c5f3ab	append	Reported-by	Dmitry Kovalenko (bugs #18863 and #18865)
+
+# "This was first reported by Sergey Zhuravlev in 2021"
+8eeb4a0f7c0	append	Reported-by	Sergey Zhuravlev
+
+# "Per Tom Lane's idea"
+797e9ea6e54	append	Suggested-by	Tom Lane
+
+# "This format has been suggested by Tomas Vondra"
+1f927cce449	append	Suggested-by	Tomas Vondra
+
+# "This format has been suggested by Tomas Vondra"
+e76defbcf09	append	Suggested-by	Tomas Vondra
+
+# "Original patch by Paul A Jungwirth with some wordsmithing by me"
+20bff3d7945	append	Co-authored-by	Daniel Gustafsson (wordsmithing)
+
 # "Author: idea from David Rowley" credits an idea, not authorship.
 5d4dc112c7c	delete	Author	idea from David Rowley
 5d4dc112c7c	append	Suggested-by	David Rowley
 
+# "... per buildfarm member prion as reported by Tom Lane"
+be25c776772	append	Reported-by	Tom Lane
+
+# "Suggested by Andres Freund."
+bd298f54a0d	append	Suggested-by	Andres Freund
+
+# "Per Tom Lane's suggestion."
+366dcdaf577	append	Suggested-by	Tom Lane
+
+# "Per complaint from Andres Freund."
+77038d6d0b4	append	Reported-by	Andres Freund
+
 # "Analyzed-by: Andres Freund <andres@anarazel.de>", one tag per person.
 dc7c77f825d	delete	Analyzed-by	Andres Freund <andres@anarazel.de>
 dc7c77f825d	append	Diagnosed-by	Andres Freund <andres@anarazel.de>
+
+# "Report and analysis by Jelte Fennema-Nio, Andres Freund, Thomas Munro."
+5cbaa00592d	append	Reported-by	Jelte Fennema-Nio
+5cbaa00592d	append	Reported-by	Andres Freund
+5cbaa00592d	append	Reported-by	Thomas Munro
+5cbaa00592d	append	Diagnosed-by	Jelte Fennema-Nio
+5cbaa00592d	append	Diagnosed-by	Andres Freund
+5cbaa00592d	append	Diagnosed-by	Thomas Munro
+
+# "Per suggestion from Christoph Berg."
+5b4fb2b97d2	append	Suggested-by	Christoph Berg
+
+# "Per code review from Tom Lane."
+bec2a0aa306	append	Reviewed-by	Tom Lane
 
 # "Analyzed-by: Michael Paquier <michael@paquier.xyz>", one tag per person.
 8e0d32a4a1b	delete	Analyzed-by	Michael Paquier <michael@paquier.xyz>
