@@ -29,9 +29,9 @@ import roles
 PERSON_TAGS = {'author', 'co-authored-by', 'reviewed-by', 'reported-by',
                'tested-by', 'suggested-by', 'diagnosed-by'}
 CREDIT = re.compile(
-    r"(report|review|test|diagnos|analy[sz]|suggest|propos|idea|patch|fix|investigat|spotted|noticed|pointed out|"
+    r"(?i:report|review|test|diagnos|analy[sz]|suggest|propos|idea|patch|fix|investigat|spotted|noticed|pointed out|"
     r"found|discovered|noted|complain|gripe|written|author|help|input|feedback|research|identified|traced|tracked|"
-    r"isolat|reproduc|work|edit|tweak|revis|adjust|rework|polish)\w*\s+(?:\([^)]*\)\s+)?(by|from)\s+[A-Z]"
+    r"isolat|reproduc|work|edit|tweak|revis|adjust|rework|polish)\w*\s+(?:\([^)]*\)\s+)?(?i:by|from)\s+[A-Z]"
     r"|\b[Pp]er\s+(?:a\s+|the\s+)?(?:(?:bug\s+)?reports?|suggestions?|complaints?|gripes?|ideas?|analysis)?\s*(?:by|from|of)?\s*[A-Z][a-z]"
     r"|\b[Tt]hanks to\s+[A-Z]|\bby me\b|\bcredit")
 
@@ -72,7 +72,14 @@ def main():
         out = []
         for para in re.split(r'\n\s*\n', body):
             for sent in roles.sentences(para):
-                if not CREDIT.search(sent):
+                # "Yugo Nagata." or "Andres Freund, Noah Misch, Tom Lane":
+                # nothing but names of people we know
+                names = roles.people(sent, c.git_author)
+                bare_names = bool(names) and all(
+                    ident(n) and ('<' in n or all(w[0].isupper() or w in roles.PARTICLES
+                                                  for w in roles.bare(n).split()))
+                    for n in names)
+                if not CREDIT.search(sent) and not bare_names:
                     continue
                 result, confident, used, reasons = roles.parse(sent, c.git_author)
                 found = []
