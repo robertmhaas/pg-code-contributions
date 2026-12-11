@@ -1196,6 +1196,7 @@ Canonical: Back patched
 Canonical: Badrul Chowdhury <bachow(at)microsoft(dot)com>
 
 Canonical: Baji Shaik <baji(dot)pgdev(at)gmail(dot)com>
+URL-Name: baji-shaik
 
 Canonical: Bakhtiyar Neyman <bakhtiyarneyman(at)gmail(dot)com>
 Alternate: Bəxtiyar Neyman <bakhtiyarneyman(at)gmail(dot)com>

@@ -12483,3 +12483,60 @@ aab0a37d406	Backpatch-through	19
 607fb3403e5	Reviewed-by	Andres Freund <andres@anarazel.de>
 607fb3403e5	Discussion	https://postgr.es/m/CAN55FZ1BcWBsWgCCk2GQkYN6tzDxCw2hVK2m3qeiwaNXUnjLVg%40mail.gmail.com
 607fb3403e5	Backpatch-through	19
+316196181dd	Author	Shihao Zhong <zhong950419@gmail.com>
+316196181dd	Reviewed-by	Fujii Masao <masao.fujii@gmail.com>
+316196181dd	Reviewed-by	Jan Nidzwetzki <jan@planetscale.com>
+316196181dd	Reviewed-by	Michael Paquier <michael@paquier.xyz>
+316196181dd	Reviewed-by	Zsolt Parragi <zsolt.parragi@percona.com>
+316196181dd	Reviewed-by	Surya Poondla <suryapoondla4@gmail.com>
+316196181dd	Discussion	https://postgr.es/m/CAGRkXqQMo6LH+hFwkDoFEZV-BRLs1NOj_XV2O-Cdqf1YAxvnpA@mail.gmail.com
+316196181dd	Discussion	https://postgr.es/m/0491e46f-a1c3-48db-b171-705ca95c8263@planetscale.com
+316196181dd	Backpatch-through	15
+bcc3fe494cf	Author	Zhijie Hou <houzhijie22@gmail.com>
+bcc3fe494cf	Author	shveta malik <shveta.malik@gmail.com>
+bcc3fe494cf	Reviewed-by	Hayato Kuroda <kuroda.hayato@fujitsu.com>
+bcc3fe494cf	Reviewed-by	Zhijie Hou <houzhijie22@gmail.com>
+bcc3fe494cf	Reviewed-by	Amit Kapila <amit.kapila16@gmail.com>
+bcc3fe494cf	Discussion	https://postgr.es/m/CALdSSPhJJsrpVFroxSNLYCN=Pxj6Son6RzSLzxwYzmQwxWh4Rw@mail.gmail.com
+bcc3fe494cf	Discussion	https://postgr.es/m/CAJpy0uCT-VvYVHiySQs+FJwGy=qFfcQqQgd+qpdF+ZRxe3fUKw@mail.gmail.com
+71e406cf4ca	Author	Richard Guo <guofenglinux@gmail.com>
+71e406cf4ca	Reviewed-by	shihao zhong <zhong950419@gmail.com>
+71e406cf4ca	Reviewed-by	Roberto Mello <roberto.mello@gmail.com>
+71e406cf4ca	Discussion	https://postgr.es/m/CAMbWs49sJWD6_pSaS_JVjKfks6A6iSUCcAcNYoPCZ+oycasE9Q@mail.gmail.com
+71e406cf4ca	Backpatch-through	18
+a5dafd064aa	Backpatch-through	18
+a5dafd064aa	Discussion	https://postgr.es/m/e44a35a6-726e-406b-98a4-8ffad63cd85f@gmail.com
+c5f5984d823	Discussion	https://postgr.es/m/e4bmm6ikj7356gj3d5jbq7jagzrsck2raj2ig4czgv6j77grhp@oyrpghcsmw6s
+c5f5984d823	Backpatch-through	19
+c5f5984d823	Assisted-by	LLM
+6f3d894723f	Discussion	https://postgr.es/m/e4bmm6ikj7356gj3d5jbq7jagzrsck2raj2ig4czgv6j77grhp@oyrpghcsmw6s
+6f3d894723f	Backpatch-through	19
+6f3d894723f	Assisted-by	LLM
+aab9f7ae030	Suggested-by	Andres Freund <andres@anarazel.de>
+aab9f7ae030	Author	Nazir Bilal Yavuz <byavuz81@gmail.com>
+aab9f7ae030	Reviewed-by	Andres Freund <andres@anarazel.de>
+aab9f7ae030	Discussion	https://postgr.es/m/CAN55FZ1BcWBsWgCCk2GQkYN6tzDxCw2hVK2m3qeiwaNXUnjLVg%40mail.gmail.com
+aab9f7ae030	Backpatch-through	19
+135bf9179a7	Bug	#19839
+135bf9179a7	Reported-by	Atish Prakash <125atishprak@gmail.com>
+135bf9179a7	Author	Atish Prakash <125atishprak@gmail.com>
+135bf9179a7	Reviewed-by	Zhijie Hou <houzhijie22@gmail.com>
+135bf9179a7	Reviewed-by	Bertrand Drouvot <bertranddrouvot.pg@gmail.com>
+135bf9179a7	Reviewed-by	Masahiko Sawada <sawada.mshk@gmail.com>
+135bf9179a7	Discussion	https://postgr.es/m/19839-ead02c2208a3f8bd@postgresql.org
+135bf9179a7	Backpatch-through	15
+b312f9c6586	Author	Baji Shaik <baji.pgdev@gmail.com>
+b312f9c6586	Reviewed-by	Masahiko Sawada <sawada.mshk@gmail.com>
+b312f9c6586	Reviewed-by	Zsolt Parragi <zsolt.parragi@percona.com>
+b312f9c6586	Reviewed-by	Chao Li <li.evan.chao@gmail.com>
+b312f9c6586	Reviewed-by	Roberto Mello <roberto.mello@gmail.com>
+b312f9c6586	Discussion	https://postgr.es/m/CA+fm-RNDXWK9WwfQykPj3sui_GcmUtqo1T-xWGHNnpVSumZ=tQ@mail.gmail.com
+126142616fd	Author	Melanie Plageman <melanieplageman@gmail.com>
+126142616fd	Reviewed-by	Heikki Linnakangas <hlinnaka@iki.fi>
+126142616fd	Reviewed-by	Ayush Tiwari <ayushtiwari.slg01@gmail.com>
+126142616fd	Reviewed-by	Kirill Reshke <reshkekirill@gmail.com>
+126142616fd	Discussion	https://postgr.es/m/flat/CAAKRu_Yn7PDGad%2BhXm-1n9K16h0xNvmVp5jeO%2BneNSfdyY5uVQ%40mail.gmail.com
+abb53b68000	Author	Melanie Plageman <melanieplageman@gmail.com>
+abb53b68000	Reviewed-by	Robert Treat <rob@xzilla.net>
+abb53b68000	Discussion	https://postgr.es/m/CAJSLCQ1Xe1BRMn0zu4410FPvpTLUU%2BM3fBP-ZTZgsaP8ricS%3Dg%40mail.gmail.com
+abb53b68000	Backpatch-through	18
