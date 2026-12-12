@@ -12540,3 +12540,62 @@ abb53b68000	Author	Melanie Plageman <melanieplageman@gmail.com>
 abb53b68000	Reviewed-by	Robert Treat <rob@xzilla.net>
 abb53b68000	Discussion	https://postgr.es/m/CAJSLCQ1Xe1BRMn0zu4410FPvpTLUU%2BM3fBP-ZTZgsaP8ricS%3Dg%40mail.gmail.com
 abb53b68000	Backpatch-through	18
+fc378a784f2	Author	Kyotaro Horiguchi <horikyota.ntt@gmail.com>
+fc378a784f2	Reviewed-by	Roberto Mello <roberto.mello@gmail.com>
+fc378a784f2	Discussion	https://postgr.es/m/20261209.164019.2298334146567309229.horikyota.ntt@gmail.com
+bacc0de81d7	Author	Ayoub Kazar <ayoub.kazar@data-bene.io>
+bacc0de81d7	Reviewed-by	Chao Li <lic@highgo.com>
+bacc0de81d7	Reviewed-by	Prashant Chinnam <crprashant@hotmail.com>
+bacc0de81d7	Reviewed-by	Fujii Masao <masao.fujii@gmail.com>
+bacc0de81d7	Discussion	https://postgr.es/m/2da457c8-a9a1-49b1-a89f-719190dff7ae@data-bene.io
+bacc0de81d7	Backpatch-through	16
+687ecabef6a	Reported-by	Ewan Young <kdbase.hack@gmail.com>
+687ecabef6a	Reviewed-by	Ewan Young <kdbase.hack@gmail.com>
+687ecabef6a	Discussion	https://postgr.es/m/CAON2xHPRbm1zpZ6Z0MLSbz8qMMwqPjE7Xb%3Dr%2Byxq-PXRNt8sqA%40mail.gmail.com
+687ecabef6a	Backpatch-through	15
+ae32e8800e6	Author	Dave Sharpe <dave.sharpe@datastone.ca>
+ae32e8800e6	Backpatch-through	19
+ae32e8800e6	Discussion	https://postgr.es/m/CAKFmFJ9ZHmOEN+wkPwUiP8nB6gppQAm9sGYMMfLw+21FvZ-+pw@mail.gmail.com
+2d42e3fb2fc	Reported-by	Fujii Masao <masao.fujii@gmail.com>
+2d42e3fb2fc	Author	Manu <manuelreyesbravo@gmail.com>
+2d42e3fb2fc	Co-authored-by	Raja Sai Pranav <rajasaipranav0@gmail.com>
+2d42e3fb2fc	Reviewed-by	Daria Lepikhova <daria.n.lepikhova@gmail.com>
+2d42e3fb2fc	Reviewed-by	Shihao Zhong <zhong950419@gmail.com>
+2d42e3fb2fc	Reviewed-by	Zsolt Parragi <zsolt.parragi@percona.com>
+2d42e3fb2fc	Reviewed-by	João Rito <joaovictor.rito@gmail.com>
+2d42e3fb2fc	Reviewed-by	Fujii Masao <masao.fujii@gmail.com>
+2d42e3fb2fc	Discussion	https://postgr.es/m/CAHGQGwFbpzR2Wkrku9J8w6E+-rzD6Ovazs8n_kxvzfccfnJ0tg@mail.gmail.com
+2d42e3fb2fc	Discussion	https://postgr.es/m/CADMs5OOiP7Cfnah6XWXZYEMbsNAJF2Cy+TOwjGPCa=pbxU4ATw@mail.gmail.com
+2d42e3fb2fc	Backpatch-through	17
+92affd60ad6	Reported-by	Shihao Zhong <zhong950419@gmail.com>
+92affd60ad6	Author	Manu <manuelreyesbravo@gmail.com>
+92affd60ad6	Co-authored-by	Shihao Zhong <zhong950419@gmail.com>
+92affd60ad6	Co-authored-by	Raja Sai Pranav <rajasaipranav0@gmail.com>
+92affd60ad6	Reviewed-by	Zsolt Parragi <zsolt.parragi@percona.com>
+92affd60ad6	Reviewed-by	João Rito <joaovictor.rito@gmail.com>
+92affd60ad6	Reviewed-by	Fujii Masao <masao.fujii@gmail.com>
+92affd60ad6	Discussion	https://postgr.es/m/CAHGQGwFbpzR2Wkrku9J8w6E+-rzD6Ovazs8n_kxvzfccfnJ0tg@mail.gmail.com
+92affd60ad6	Discussion	https://postgr.es/m/CADMs5OOiP7Cfnah6XWXZYEMbsNAJF2Cy+TOwjGPCa=pbxU4ATw@mail.gmail.com
+92affd60ad6	Backpatch-through	17
+a06f5636f62	Author	Vik Fearing <vik@postgresfriends.org>
+a06f5636f62	Co-authored-by	Nathan Bossart <nathandbossart@gmail.com>
+a06f5636f62	Reviewed-by	Zsolt Parragi <zsolt.parragi@percona.com>
+a06f5636f62	Tested-by	solai v <solai.cdac@gmail.com>
+a06f5636f62	Discussion	https://postgr.es/m/37c76707-e6fa-4ee3-b57f-aa0bf1b0bba8%40postgresfriends.org
+1ed5efcde58	Backpatch-through	18
+4bd6c7938e9	Author	Jelte Fennema-Nio <postgres@jeltef.nl>
+4bd6c7938e9	Reported-by	Alexander Lakhin <exclusion@gmail.com>
+4bd6c7938e9	Reviewed-by	Anthonin Bonnefoy <anthonin.bonnefoy@datadoghq.com>
+4bd6c7938e9	Backpatch-through	17
+4bd6c7938e9	Discussion	https://postgr.es/m/CAGECzQQD5f9ce-D1v6vCTT94hG=JbGdTHuf8vQ=HBLz9T4dA1g@mail.gmail.com
+4bd6c7938e9	Discussion	https://postgr.es/m/AM5PR83MB0178D3B31CA1B6EC4A8ECC42F7529@AM5PR83MB0178.EURPRD83.prod.outlook.com
+993a628ed8b	Author	Arvind Kandpal <arvind.kandpal@ksolves.com>
+993a628ed8b	Reported-by	y.saburov@gmail.com
+993a628ed8b	Reviewed-by	Matemática A3K <matematica.a3k@gmail.com>
+993a628ed8b	Reviewed-by	Vedant Gharat <vedantgharat37@gmail.com>
+993a628ed8b	Discussion	https://postgr.es/m/178782026936.2606573.10270614257871556098@wrigleys.postgresql.org
+5338f870722	Reported-by	Andres Freund <andres@anarazel.de>
+5338f870722	Author	Hayato Kuroda <kuroda.hayato@fujitsu.com>
+5338f870722	Reviewed-by	Alexander Korotkov <aekorotkov@gmail.com>
+5338f870722	Discussion	https://postgr.es/m/3u7cqsuisjkmzqhqs2rwjaurpcktv5z2qcgv5igrvomjcaq2sk%40tasjfwvwggv6
+5338f870722	Backpatch-through	17

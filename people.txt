@@ -1074,6 +1074,8 @@ Canonical: Arun Thirupathi <arunth(at)google(dot)com>
 
 Canonical: Arunprasad Rajkumar <ar(dot)arunprasad(at)gmail(dot)com>
 
+Canonical: Arvind Kandpal <arvind(dot)kandpal(at)ksolves(dot)com>
+
 Canonical: as per buildfarm
 
 Canonical: Asaba Takanori
@@ -2095,6 +2097,7 @@ URL-Name: dave-page
 
 Canonical: Dave Sharpe <dave(dot)sharpe(at)lzlabs(dot)com>
 Alternate: Dave Sharpe <davesharpe13(at)gmail(dot)com>
+Alternate: Dave Sharpe <dave(dot)sharpe(at)datastone(dot)ca>
 
 Canonical: David Arnold <dar(at)xoe(dot)solutions>
 
