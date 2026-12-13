@@ -12599,3 +12599,9 @@ a06f5636f62	Discussion	https://postgr.es/m/37c76707-e6fa-4ee3-b57f-aa0bf1b0bba8%
 5338f870722	Reviewed-by	Alexander Korotkov <aekorotkov@gmail.com>
 5338f870722	Discussion	https://postgr.es/m/3u7cqsuisjkmzqhqs2rwjaurpcktv5z2qcgv5igrvomjcaq2sk%40tasjfwvwggv6
 5338f870722	Backpatch-through	17
+608fae30bce	Discussion	https://www.postgresql.org/message-id/flat/70b86618-4038-4b19-8847-1a400d99d477%40eisentraut.org
+53f0278cba3	Author	Peter Smith <smithpb2250@gmail.com>
+53f0278cba3	Reviewed-by	Hayato Kuroda (Fujitsu) <kuroda.hayato@fujitsu.com>
+53f0278cba3	Reviewed-by	Hüseyin Demir <huseyin.d3r@gmail.com>
+53f0278cba3	Reviewed-by	solai v <solai.cdac@gmail.com>
+53f0278cba3	Discussion	https://www.postgresql.org/message-id/flat/CAHut+Pu8dii_zX95C0UKRCwWoCmSFLdUQ1p-bwFC4d9ReQ0W9A@mail.gmail.com
