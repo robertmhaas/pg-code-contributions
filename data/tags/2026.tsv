@@ -12605,3 +12605,8 @@ a06f5636f62	Discussion	https://postgr.es/m/37c76707-e6fa-4ee3-b57f-aa0bf1b0bba8%
 53f0278cba3	Reviewed-by	Hüseyin Demir <huseyin.d3r@gmail.com>
 53f0278cba3	Reviewed-by	solai v <solai.cdac@gmail.com>
 53f0278cba3	Discussion	https://www.postgresql.org/message-id/flat/CAHut+Pu8dii_zX95C0UKRCwWoCmSFLdUQ1p-bwFC4d9ReQ0W9A@mail.gmail.com
+b194e239b37	Author	Peter Geoghegan <pg@bowt.ie>
+b194e239b37	Discussion	https://postgr.es/m/CAH2-Wzn2Gh1aQq+BXzoPnyQY8AvxgoSG3f=XUQbPOS94UcLgmg@mail.gmail.com
+b4f18db9746	Reviewed-by	Nazir Bilal Yavuz <byavuz81@gmail.com>
+b4f18db9746	Discussion	https://postgr.es/m/axt4nOLqVj1aeUXt@paquier.xyz
+b4f18db9746	Backpatch-through	16
