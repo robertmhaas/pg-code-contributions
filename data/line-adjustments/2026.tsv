@@ -131,3 +131,4 @@ cc9a8eb112f	revert	reverted-by=6fe9b62914b,revert-date=2026-09-03,rule=revert-me
 e73841ffbce	revert	reverted-by=2c6f2c5e177,revert-date=2026-09-24,rule=revert-message
 23e2a332dd2	revert	reverted-by=c07545dfe1a,revert-date=2026-11-06,rule=revert-message
 d0a4f66217c	mechanical	rule=translation
+4bd6c7938e9	revert	reverted-by=882a01ede80,revert-date=2026-12-14,rule=revert-message

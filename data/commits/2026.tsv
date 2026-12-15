@@ -3319,3 +3319,10 @@ a06f5636f62	Nathan Bossart	2026-12-11 10:01:58 -0600	255	Add IMPLIES logical ope
 53f0278cba3	Peter Eisentraut	2026-12-13 00:21:11 +0100	149	psql: tab-completion of pub/sub options
 b194e239b37	Peter Geoghegan	2026-12-13 15:20:14 -0500	19	Rename READ_STREAM_SEQUENTIAL to READ_STREAM_NO_ADVICE.
 b4f18db9746	Michael Paquier	2026-12-14 08:27:38 +0900	6	Fix pg_stat_io for autovacuum workers
+e76e0864ecc	Michael Paquier	2026-12-14 13:07:46 +0900	28	Fix DROP OWNED of both the owner and a grantee of a default ACL
+225b4e08c26	Amit Kapila	2026-12-14 09:53:34 +0530	7	Fix assertion failure when two_phase is enabled during sequence sync.
+882a01ede80	Álvaro Herrera	2026-12-14 13:42:35 +0100	33	Revert "Do not reset statement_timeout indicator outside of ProcessInterrupts"
+1b7e95c5d76	Nathan Bossart	2026-12-14 11:00:05 -0600	19	Check privileges before locking partitions/children in VACUUM.
+e4c395d4247	Masahiko Sawada	2026-12-14 11:15:44 -0800	58	Fix permission check for signaling parallel autovacuum workers.
+caacd857cf9	Peter Eisentraut	2026-12-14 22:22:40 +0100	12	meson: Add PL generated headers to generated_sources
+1565d90ff73	Noah Misch	2026-12-14 17:03:58 -0800	109	Sort dump objects independent of OIDs, for the 3 holdout object types.

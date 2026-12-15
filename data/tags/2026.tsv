@@ -12610,3 +12610,28 @@ b194e239b37	Discussion	https://postgr.es/m/CAH2-Wzn2Gh1aQq+BXzoPnyQY8AvxgoSG3f=X
 b4f18db9746	Reviewed-by	Nazir Bilal Yavuz <byavuz81@gmail.com>
 b4f18db9746	Discussion	https://postgr.es/m/axt4nOLqVj1aeUXt@paquier.xyz
 b4f18db9746	Backpatch-through	16
+e76e0864ecc	Author	Jim Jones <jim.jones@uni-muenster.de>
+e76e0864ecc	Reviewed-by	Michael Paquier <michael@paquier.xyz>
+e76e0864ecc	Discussion	https://postgr.es/m/5c214302-2b26-40e3-aa33-a653fded0dbb@uni-muenster.de
+e76e0864ecc	Backpatch-through	15
+225b4e08c26	Author	Vignesh C <vignesh21@gmail.com>
+225b4e08c26	Reviewed-by	Shlok Kyal <shlok.kyal.oss@gmail.com>
+225b4e08c26	Reviewed-by	Nisha Moond <nisha.moond412@gmail.com>
+225b4e08c26	Reviewed-by	Amit Kapila <amit.kapila16@gmail.com>
+225b4e08c26	Discussion	https://postgr.es/m/CALDaNm0qHWr=kRFfg1xuYXV3jt-G3pu_KgSJ8BvisRqFSjgesQ@mail.gmail.com
+225b4e08c26	Backpatch-through	19
+1b7e95c5d76	Author	Sami Imseih <samimseih.pg@gmail.com>
+1b7e95c5d76	Tested-by	solai v <solai.cdac@gmail.com>
+1b7e95c5d76	Discussion	https://postgr.es/m/CAN12%2BY%2B%3De2DOV1LBOy-sYRabbGgXo8PykY3kLVm6nn7uQGY9tw%40mail.gmail.com
+e4c395d4247	Reported-by	Adesh Thakare <adeshthakare10@gmail.com>
+e4c395d4247	Author	Adesh Thakare <adeshthakare10@gmail.com>
+e4c395d4247	Co-authored-by	Masahiko Sawada <sawada.mshk@gmail.com>
+e4c395d4247	Discussion	https://postgr.es/m/CAFoBUgLv5gxtp7Svt-9fAzdUTb=gHftEkVSP7D4jeSnhOfok3w@mail.gmail.com
+e4c395d4247	Backpatch-through	19
+caacd857cf9	Author	Zsolt Parragi <zsolt.parragi@percona.com>
+caacd857cf9	Discussion	https://www.postgresql.org/message-id/CAN4CZFPJ2-Whr4vQ8T8YXZyxqgKkCra%3DJbUg5r1PYJCwVZyT9Q%40mail.gmail.com
+1565d90ff73	Reported-by	Alexander Kukushkin <cyberdemn@gmail.com>
+1565d90ff73	Author	Alexander Kukushkin <cyberdemn@gmail.com>
+1565d90ff73	Reviewed-by	Nitin Jadhav <nitinjadhavpostgres@gmail.com>
+1565d90ff73	Discussion	https://postgr.es/m/CAFh8B=nb2KLugfF5pFgOLY2Q0db8KOqp=46kxvWNzgvTQeP8oQ@mail.gmail.com
+1565d90ff73	Backpatch-through	15
