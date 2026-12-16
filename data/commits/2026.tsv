@@ -3343,3 +3343,6 @@ e619d88032b	Masahiko Sawada	2026-12-15 10:34:38 -0800	32	Fix COPY FROM to not ev
 3b4301fce33	Heikki Linnakangas	2026-12-15 22:48:20 +0200	1	basebackup: Bump SINK_BUFFER_LENGTH to 256kB, for performance
 248ecaffc87	Fujii Masao	2026-12-16 09:56:17 +0900	22	Fix incremental backups after relation truncation and extension
 4896cb1be3b	Fujii Masao	2026-12-16 11:09:37 +0900	31	doc: Correct ECPG connection target syntax and examples
+2a77930d64d	Michael Paquier	2026-12-16 13:21:37 +0900	3	Make 046_checkpoint_logical_slot independent of WAL block size
+6f2ea595240	Daniel Gustafsson	2026-12-16 09:27:16 +0100	57	doc: Wording and spelling improvements
+1cf0bd0a829	Peter Eisentraut	2026-12-16 17:29:38 +0100	21	Free the tuple fetched for BEFORE/INSTEAD OF row triggers

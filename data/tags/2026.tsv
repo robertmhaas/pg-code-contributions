@@ -12707,3 +12707,16 @@ e619d88032b	Backpatch-through	18
 4896cb1be3b	Reviewed-by	Xavier Del Campo Romero <xdelcampo@symas.com>
 4896cb1be3b	Discussion	https://postgr.es/m/179639646324.3206136.2603561154702741667@wrigleys.postgresql.org
 4896cb1be3b	Backpatch-through	15
+2a77930d64d	Author	Hayato Kuroda <kuroda.hayato@fujitsu.com>
+2a77930d64d	Discussion	https://postgr.es/m/OS7PR01MB1831703C45651288DB5BD84B2F5502@OS7PR01MB18317.jpnprd01.prod.outlook.com
+2a77930d64d	Backpatch-though	17
+6f2ea595240	Author	Oleg Sibiryakov <o.sibiryakov@postgrespro.ru>
+6f2ea595240	Reviewed-by	Peter Smith <smithpb2250@gmail.com>
+6f2ea595240	Reviewed-by	Daniel Gustafsson <daniel@yesql.se>
+6f2ea595240	Reviewed-by	David G. Johnston <david.g.johnston@gmail.com>
+6f2ea595240	Reviewed-by	Matemática A3K <matematica.a3k@gmail.com>
+1cf0bd0a829	Reported-by	Andres Freund <andres@anarazel.de>
+1cf0bd0a829	Author	Paul A. Jungwirth <pj@illuminatedcomputing.com>
+1cf0bd0a829	Reviewed-by	Chao Li <li.evan.chao@gmail.com>
+1cf0bd0a829	Reviewed-by	Surya Poondla <suryapoondla4@gmail.com>
+1cf0bd0a829	Discussion	https://www.postgresql.org/message-id/flat/CA+renyVvS8K0YypfwYfRNT8-8OHoDKPPNv=pcSC0RdZx+uV__w@mail.gmail.com
