@@ -12635,3 +12635,75 @@ caacd857cf9	Discussion	https://www.postgresql.org/message-id/CAN4CZFPJ2-Whr4vQ8T
 1565d90ff73	Reviewed-by	Nitin Jadhav <nitinjadhavpostgres@gmail.com>
 1565d90ff73	Discussion	https://postgr.es/m/CAFh8B=nb2KLugfF5pFgOLY2Q0db8KOqp=46kxvWNzgvTQeP8oQ@mail.gmail.com
 1565d90ff73	Backpatch-through	15
+63ff11a408f	Author	Etsuro Fujita <etsuro.fujita@gmail.com>
+63ff11a408f	Reviewed-by	Jeevan Chalke <jeevan.chalke@enterprisedb.com>
+63ff11a408f	Discussion	https://postgr.es/m/CAPmGK15iokjftof%2BH31322JWK5ModPy91J-AAqeP3htDy%2BOrkg%40mail.gmail.com
+63ff11a408f	Backpatch-through	18
+16951c4ef81	Author	Robert I Nilsson <robert.i.nilsson@callclue.com>
+16951c4ef81	Author	Michael Paquier <michael@paquier.xyz>
+16951c4ef81	Discussion	https://postgr.es/m/df1355ae-830c-466e-ae9e-6230b0f4a945@app.fastmail.com
+8043be0fe57	Reported-by	Hironobu SUZUKI <hironobu@interdb.jp>
+8043be0fe57	Author	Hironobu SUZUKI <hironobu@interdb.jp>
+8043be0fe57	Reviewed-by	Dean Rasheed <dean.a.rasheed@gmail.com>
+8043be0fe57	Discussion	https://postgr.es/m/7992298c-6f88-4784-bef7-94a860e3a706%40interdb.jp
+8043be0fe57	Backpatch-through	15
+f32e57ca107	Author	Vignesh C <vignesh21@gmail.com>
+f32e57ca107	Reviewed-by	Nisha Moond <nisha.moond412@gmail.com>
+f32e57ca107	Reviewed-by	Zhijie Hou <houzhijie22@gmail.com>
+f32e57ca107	Reviewed-by	Amit Kapila <amit.kapila16@gmail.com>
+f32e57ca107	Reviewed-by	Peter Smith <smithpb2250@gmail.com>
+f32e57ca107	Discussion	https://postgr.es/m/CALDaNm2AHanL0BrBXdNQ9spkbOnSM4vd-5jE8K2y5Tnpw9OJCw@mail.gmail.com
+f32e57ca107	Backpatch-through	19
+ac04bf0183a	Author	Peter Smith <smithpb2250@gmail.com>
+ac04bf0183a	Reviewed-by	shveta malik <shveta.malik@gmail.com>
+ac04bf0183a	Reviewed-by	Amit Kapila <amit.kapila16@gmail.com>
+ac04bf0183a	Reviewed-by	Amit Prabhudesai <prabhudesai.amit@gmail.com>
+ac04bf0183a	Reviewed-by	Chao Li <li.evan.chao@gmail.com>
+ac04bf0183a	Discussion	https://postgr.es/m/CAHut+PtZt_FzqiR3Qq6ZrnovkQcxztzaJe5WwTsthcB0KR2r+Q@mail.gmail.com
+9fa4febedde	Reported-by	Tender Wang <tndrwang@gmail.com>
+9fa4febedde	Reported-by	Joao Rito <joaovictor.rito@gmail.com>
+9fa4febedde	Author	Tender Wang <tndrwang@gmail.com>
+9fa4febedde	Author	Dean Rasheed <dean.a.rasheed@gmail.com>
+9fa4febedde	Reviewed-by	Joao Rito <joaovictor.rito@gmail.com>
+9fa4febedde	Discussion	https://postgr.es/m/CAHewXNmZAG1i0PkRy%2Bb3koucghYn-ApBrYmtCgXDzYbRESA6Kg%40mail.gmail.com
+9fa4febedde	Backpatch-through	15
+dab44045ce0	Bug	#20015
+dab44045ce0	Reported-by	Yankai Rong <yankairong@ruc.edu.cn>
+dab44045ce0	Discussion	https://postgr.es/m/20015-4f466d9b4b0f0f62@postgresql.org
+dab44045ce0	Backpatch-through	15
+2f2e51e9a28	Co-authored-by	Jakub Wartak <jakub.wartak@enterprisedb.com>
+2f2e51e9a28	Discussion	https://www.postgresql.org/message-id/CAKZiRmzyxuiKvjP1A4xGWees5skwuuwS78hme_tAE06t-NNDBw@mail.gmail.com
+2f2e51e9a28	Backpatch-through	17
+adf981f7f6b	Co-authored-by	Jakub Wartak <jakub.wartak@enterprisedb.com>
+adf981f7f6b	Discussion	https://www.postgresql.org/message-id/CAKZiRmzyxuiKvjP1A4xGWees5skwuuwS78hme_tAE06t-NNDBw@mail.gmail.com
+adf981f7f6b	Backpatch-through	17
+e619d88032b	Bug	#20043
+e619d88032b	Reported-by	Yankai Rong <yankairong@ruc.edu.cn>
+e619d88032b	Reviewed-by	Ajin Cherian <itsajin@gmail.com>
+e619d88032b	Reviewed-by	Chao Li <li.evan.chao@gmail.com>
+e619d88032b	Discussion	https://postgr.es/m/CAD21AoBoLjV2y6+163D80s7_eDQV-B7udxaph+mCw-7uAgZYHA@mail.gmail.com
+e619d88032b	Discussion	https://postgr.es/m/20043-84aa2b959f7cee41@postgresql.org
+e619d88032b	Backpatch-through	18
+565e7badd0a	Co-authored-by	Jakub Wartak <jakub.wartak@enterprisedb.com>
+565e7badd0a	Discussion	https://www.postgresql.org/message-id/CAKZiRmzyxuiKvjP1A4xGWees5skwuuwS78hme_tAE06t-NNDBw@mail.gmail.com
+8e59cb649d2	Co-authored-by	Jakub Wartak <jakub.wartak@enterprisedb.com>
+8e59cb649d2	Discussion	https://www.postgresql.org/message-id/CAKZiRmzyxuiKvjP1A4xGWees5skwuuwS78hme_tAE06t-NNDBw@mail.gmail.com
+2e203d3239c	Reviewed-by	Sami Imseih <samimseih.pg@gmail.com>
+2e203d3239c	Reviewed-by	Greg Burd <greg@burd.me>
+2e203d3239c	Discussion	https://postgr.es/m/awCp4lLuKC-4GBcU%40nathan
+3b4301fce33	Author	Jakub Wartak <jakub.wartak@enterprisedb.com>
+3b4301fce33	Reviewed-by	Heikki Linnakangas <heikki.linnakangas@iki.fi>
+3b4301fce33	Discussion	https://postgr.es/m/CAKZiRmwwW-hDc3B6ERJB%2BpaX7RNSBcQLheq1KdsTf42cGuRvuA%40mail.gmail.com
+248ecaffc87	Reported-by	Boyu Yang <pgsql@mail-yby.icu>
+248ecaffc87	Author	Zhijie Hou <houzhijie22@gmail.com>
+248ecaffc87	Reviewed-by	Raja Sai Pranav <rajasaipranav0@gmail.com>
+248ecaffc87	Reviewed-by	zibuyu <zibuyu423@gmail.com>
+248ecaffc87	Reviewed-by	Boyu Yang <pgsql@mail-yby.icu>
+248ecaffc87	Reviewed-by	Fujii Masao <masao.fujii@gmail.com>
+248ecaffc87	Discussion	https://postgr.es/m/CAPnDWbagY0Y91qZmJkuJX4+byVJ-dJysnx4QmW23wgR_AvECVg@mail.gmail.com
+248ecaffc87	Backpatch-through	17
+4896cb1be3b	Reported-by	Xavier Del Campo Romero <xdelcampo@symas.com>
+4896cb1be3b	Author	Fujii Masao <masao.fujii@gmail.com>
+4896cb1be3b	Reviewed-by	Xavier Del Campo Romero <xdelcampo@symas.com>
+4896cb1be3b	Discussion	https://postgr.es/m/179639646324.3206136.2603561154702741667@wrigleys.postgresql.org
+4896cb1be3b	Backpatch-through	15

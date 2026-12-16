@@ -3326,3 +3326,20 @@ e76e0864ecc	Michael Paquier	2026-12-14 13:07:46 +0900	28	Fix DROP OWNED of both 
 e4c395d4247	Masahiko Sawada	2026-12-14 11:15:44 -0800	58	Fix permission check for signaling parallel autovacuum workers.
 caacd857cf9	Peter Eisentraut	2026-12-14 22:22:40 +0100	12	meson: Add PL generated headers to generated_sources
 1565d90ff73	Noah Misch	2026-12-14 17:03:58 -0800	109	Sort dump objects independent of OIDs, for the 3 holdout object types.
+63ff11a408f	Etsuro Fujita	2026-12-15 15:15:00 +0900	21	postgres_fdw: Include virtual generated columns in IMPORT FOREIGN SCHEMA.
+16951c4ef81	Michael Paquier	2026-12-15 17:14:18 +0900	61	Fix SASLprep checks for prohibited and bidirectional characters
+8043be0fe57	Dean Rasheed	2026-12-15 09:35:55 +0000	104	Fix EXPLAIN ANALYZE output of MERGE on partitioned tables.
+f32e57ca107	Amit Kapila	2026-12-15 15:14:55 +0530	159	Fix stale sequence values when a sequence is removed and re-added.
+ac04bf0183a	Amit Kapila	2026-12-15 16:22:41 +0530	34	Doc: Improve wording of the logical replication conflicts.
+9fa4febedde	Dean Rasheed	2026-12-15 11:38:48 +0000	63	Fix EXPLAIN ANALYZE MERGE tuple counts for INSERT blocked by trigger.
+dab44045ce0	Heikki Linnakangas	2026-12-15 15:14:04 +0200	21	Fix trim_array() when trimming all elements at lower bound INT_MIN
+2f2e51e9a28	Heikki Linnakangas	2026-12-15 17:30:25 +0200	50	basebackup: Retry short reads gracefully
+adf981f7f6b	Heikki Linnakangas	2026-12-15 19:33:17 +0200	6	Fix incremental backup with --with-segsize greater than 4 GB
+e619d88032b	Masahiko Sawada	2026-12-15 10:34:38 -0800	32	Fix COPY FROM to not evaluate defaults of omitted columns for skipped rows.
+2c339697056	Heikki Linnakangas	2026-12-15 21:04:44 +0200	5	Fix AIO assertions with segment size greater than 4 GB
+565e7badd0a	Heikki Linnakangas	2026-12-15 21:47:04 +0200	50	basebackup: Improve warning on a relfile with a surprising size
+8e59cb649d2	Heikki Linnakangas	2026-12-15 21:47:08 +0200	167	refactor: Split the sendFile() function
+2e203d3239c	Nathan Bossart	2026-12-15 14:09:38 -0600	3	Remove redundant spinlock code for ARM.
+3b4301fce33	Heikki Linnakangas	2026-12-15 22:48:20 +0200	1	basebackup: Bump SINK_BUFFER_LENGTH to 256kB, for performance
+248ecaffc87	Fujii Masao	2026-12-16 09:56:17 +0900	22	Fix incremental backups after relation truncation and extension
+4896cb1be3b	Fujii Masao	2026-12-16 11:09:37 +0900	31	doc: Correct ECPG connection target syntax and examples

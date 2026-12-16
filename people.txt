@@ -630,6 +630,8 @@ URL-Name: amit-langote
 
 Canonical: Amit Langote and
 
+Canonical: Amit Prabhudesai <prabhudesai(dot)amit(at)gmail(dot)com>
+
 Canonical: Amit Singh <amitksingh(dot)mumbai(at)gmail(dot)com>
 
 Canonical: Amjad Shahzad <amjadshahzad2000(at)gmail(dot)com>
@@ -4186,6 +4188,7 @@ Canonical: João Miguel Afonso <joao_miguel_afonso(at)hotmail(dot)com>
 Canonical: João Paulo Labegalini de Carvalho <jaopaulolc(at)gmail(dot)com>
 
 Canonical: João Rito <joaovictor(dot)rito(at)gmail(dot)com>
+URL-Name: joao-rito
 
 Canonical: Jobin Augustine <jobin(dot)augustine(at)percona(dot)com>
 Alternate: Jobin Augustine <jobin(dot)augustine(at)openscg(dot)com>
@@ -9308,6 +9311,8 @@ Canonical: wuchengwen
 
 Canonical: Wyatt Alt <wyatt(dot)alt(at)gmail(dot)com>
 
+Canonical: Xavier Del Campo Romero <xdelcampo(at)symas(dot)com>
+
 Canonical: Xavier Fischer <xavier_fischer(at)hotmail(dot)fr>
 
 Canonical: Xianbin Zhu <xianbin(dot)aaronzhu(at)gmail(dot)com>
@@ -9409,6 +9414,8 @@ Alternate: yangyz <1197620467(at)qq(dot)com>
 Canonical: Yanis AGGOUNE <y-aggoune(at)uem-metz(dot)fr>
 
 Canonical: Yanjie Zhao
+
+Canonical: Yankai Rong <yankairong(at)ruc(dot)edu(dot)cn>
 
 Canonical: Yanliang Lei <msdnchina(at)163(dot)com>
 
@@ -9762,6 +9769,8 @@ Canonical: Zhou Pengyu <ericzpy1998(at)outlook(dot)com>
 Canonical: <zhoushulin1992(at)gmail(dot)com>
 
 Canonical: Zi Yi Xu <jennyziyi(dot)xu(at)mail(dot)utoronto(dot)ca>
+
+Canonical: zibuyu <zibuyu423(at)gmail(dot)com>
 
 Canonical: Žiga Kranjec <ziga(at)ljudmila(dot)org>
 Alternate: Ziga <ziga(at)ljudmila(dot)org>
