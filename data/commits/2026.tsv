@@ -3346,3 +3346,12 @@ e619d88032b	Masahiko Sawada	2026-12-15 10:34:38 -0800	32	Fix COPY FROM to not ev
 2a77930d64d	Michael Paquier	2026-12-16 13:21:37 +0900	3	Make 046_checkpoint_logical_slot independent of WAL block size
 6f2ea595240	Daniel Gustafsson	2026-12-16 09:27:16 +0100	57	doc: Wording and spelling improvements
 1cf0bd0a829	Peter Eisentraut	2026-12-16 17:29:38 +0100	21	Free the tuple fetched for BEFORE/INSTEAD OF row triggers
+db428715000	Masahiko Sawada	2026-12-16 11:03:37 -0800	12	Fall back to serial vacuum when out of DSM segments.
+1afc18a28eb	Nathan Bossart	2026-12-16 13:21:59 -0600	115	pg_dump: Fix performance regression in dependency sorting.
+f340cd41188	Nathan Bossart	2026-12-16 13:21:59 -0600	9	Merge i386 and x86-64 code in s_lock.h.
+51965055b6a	Nathan Bossart	2026-12-16 13:21:59 -0600	6	Use unlocked test before test-and-set in TAS_SPIN() by default.
+65ac47ad684	Michael Paquier	2026-12-17 10:43:56 +0900	13	Advance minRecoveryPoint before truncating pg_[multi]xact in recovery
+5108d20d0c2	Michael Paquier	2026-12-17 12:15:37 +0900	12	Fix pg_get_acl() for catalogs not in ObjectProperty[]
+7818c625755	Michael Paquier	2026-12-17 12:52:18 +0900	17	Set the digest of an OpenSSL HMAC context only once
+855ab318fa9	Peter Eisentraut	2026-12-17 12:04:40 +0100	3	Disable MSVC warning C4815
+86bbffee8ae	Peter Eisentraut	2026-12-17 15:46:27 +0100	19	Add warning option -Wcast-qual

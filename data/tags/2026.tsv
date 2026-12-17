@@ -12720,3 +12720,31 @@ e619d88032b	Backpatch-through	18
 1cf0bd0a829	Reviewed-by	Chao Li <li.evan.chao@gmail.com>
 1cf0bd0a829	Reviewed-by	Surya Poondla <suryapoondla4@gmail.com>
 1cf0bd0a829	Discussion	https://www.postgresql.org/message-id/flat/CA+renyVvS8K0YypfwYfRNT8-8OHoDKPPNv=pcSC0RdZx+uV__w@mail.gmail.com
+db428715000	Author	Ayush Tiwari <ayushtiwari.slg01@gmail.com>
+db428715000	Reviewed-by	Bharath Rupireddy <bharath.rupireddyforpostgres@gmail.com>
+db428715000	Reviewed-by	Masahiko Sawada <sawada.mshk@gmail.com>
+db428715000	Discussion	https://postgr.es/m/CALj2ACVjBN03Fq4XWgKH1zOfkapK6-P3ufNLHUHnZcW1zPm+Mg@mail.gmail.com
+1afc18a28eb	Author	Sami Imseih <samimseih.pg@gmail.com>
+1afc18a28eb	Co-authored-by	Nazneen Jafri <jafrinazneen@gmail.com>
+1afc18a28eb	Discussion	https://postgr.es/m/CA%2Bm5N8sjZH8Cef_a40%2ByqEOF%2BfPPpYLhiSVU2kBjL95O-n1AWQ%40mail.gmail.com
+f340cd41188	Reviewed-by	Sami Imseih <samimseih.pg@gmail.com>
+f340cd41188	Reviewed-by	Greg Burd <greg@burd.me>
+f340cd41188	Discussion	https://postgr.es/m/awCp4lLuKC-4GBcU%40nathan
+51965055b6a	Reviewed-by	Sami Imseih <samimseih.pg@gmail.com>
+51965055b6a	Reviewed-by	Greg Burd <greg@burd.me>
+51965055b6a	Discussion	https://postgr.es/m/awCp4lLuKC-4GBcU%40nathan
+65ac47ad684	Author	Ewan Young <kdbase.hack@gmail.com>
+65ac47ad684	Discussion	https://postgr.es/m/CAON2xHMQKfB9-CNGktHXkEo9-S2xMQm_gyYcfNn50G-JAWZq7w@mail.gmail.com
+65ac47ad684	Backpatch-through	15
+5108d20d0c2	ERROR	unrecognized class ID: 2604
+5108d20d0c2	Discussion	https://postgr.es/m/ayJScLy4CNmbYSO7@paquier.xyz
+5108d20d0c2	Backpatch-through	18
+7818c625755	Author	Matthew Mochalkin <matthew.mochalkin@gmail.com>
+7818c625755	Reviewed-by	Peter Eisentraut <peter@eisentraut.org>
+7818c625755	Reviewed-by	Michael Paquier <michael@paquier.xyz>
+7818c625755	Discussion	https://postgr.es/m/0B007497-ADC0-43F7-8BE4-BD13F24AA5F2@gmail.com
+855ab318fa9	Reviewed-by	Tom Lane <tgl@sss.pgh.pa.us>
+855ab318fa9	Discussion	https://www.postgresql.org/message-id/flat/37df3001-3fda-4897-88d3-0d3bb53e7915%40eisentraut.org
+86bbffee8ae	Reviewed-by	Rui Zhao <zhaorui126@gmail.com>
+86bbffee8ae	Reviewed-by	Chao Li <li.evan.chao@gmail.com>
+86bbffee8ae	Discussion	https://www.postgresql.org/message-id/flat/70b86618-4038-4b19-8847-1a400d99d477%40eisentraut.org
