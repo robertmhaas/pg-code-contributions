@@ -3355,3 +3355,17 @@ f340cd41188	Nathan Bossart	2026-12-16 13:21:59 -0600	9	Merge i386 and x86-64 cod
 7818c625755	Michael Paquier	2026-12-17 12:52:18 +0900	17	Set the digest of an OpenSSL HMAC context only once
 855ab318fa9	Peter Eisentraut	2026-12-17 12:04:40 +0100	3	Disable MSVC warning C4815
 86bbffee8ae	Peter Eisentraut	2026-12-17 15:46:27 +0100	19	Add warning option -Wcast-qual
+344c9306315	Andres Freund	2026-12-17 11:08:25 -0500	3	ci: Switch windows back to windows-2022
+a6233671cdc	Nathan Bossart	2026-12-17 12:27:22 -0600	13	doc: Clarify when row_security = off raises an error.
+d7acbc69546	Nathan Bossart	2026-12-17 12:27:22 -0600	28	vacuumlo: Fix handling of tables with row-level security.
+9373274b036	Peter Eisentraut	2026-12-17 20:41:59 +0100	14	Fix -Wcast-qual warnings
+cdb9c0540f0	Heikki Linnakangas	2026-12-17 22:14:07 +0200	330	psql: Fix crash on Ctrl-C in a prompt in a nested script
+da13b11c83c	Melanie Plageman	2026-12-17 17:12:00 -0500	7	Include database OID in the checkpoint sort key
+e86c181b76c	Heikki Linnakangas	2026-12-18 00:42:00 +0200	61	psql: Don't process rest of the line after cancellation
+b89cd7ce5c0	Richard Guo	2026-12-18 10:23:28 +0900	60	Fix matching of GROUP BY items that contain no local Vars
+d0aa72bc0f3	Richard Guo	2026-12-18 10:23:52 +0900	24	Fix handling of outer Vars in GROUP BY
+2bccda98aca	Michael Paquier	2026-12-18 14:32:10 +0900	2	Make some GUC comparisons case-insensitive
+72d05da5902	Amit Kapila	2026-12-18 11:42:23 +0530	166	Fix deadlock between subscription ownership changes and other commands.
+8f31a75c500	Michael Paquier	2026-12-18 15:46:23 +0900	13	Fix one more infinite loop with GUC_REPORT values
+a8115800a1b	Amit Kapila	2026-12-18 14:28:38 +0530	30	Doc: Clarify handling of sequences during subscriber upgrade.
+f4b9d6ebb18	Peter Geoghegan	2026-12-18 09:06:29 -0500	4533	Add amgetbatch interface and adopt it in nbtree.

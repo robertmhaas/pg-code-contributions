@@ -12748,3 +12748,60 @@ f340cd41188	Discussion	https://postgr.es/m/awCp4lLuKC-4GBcU%40nathan
 86bbffee8ae	Reviewed-by	Rui Zhao <zhaorui126@gmail.com>
 86bbffee8ae	Reviewed-by	Chao Li <li.evan.chao@gmail.com>
 86bbffee8ae	Discussion	https://www.postgresql.org/message-id/flat/70b86618-4038-4b19-8847-1a400d99d477%40eisentraut.org
+344c9306315	Discussion	https://postgr.es/m/u3azwlewp47wqszjzoqmi6uzkqo35gxza5plj26zrk46jggrsl@mxobuablques
+344c9306315	Backpatch-through	19
+a6233671cdc	Author	Sami Imseih <samimseih.pg@gmail.com>
+a6233671cdc	Discussion	https://postgr.es/m/CAN12%2BYJt9m4a%2BczjS-jaZiE1LW9R%3DFwDSegeZvMN0_tszyhKrw%40mail.gmail.com
+d7acbc69546	Reported-by	wangyang25@otcaix.iscas.ac.cn
+d7acbc69546	Author	Sami Imseih <samimseih.pg@gmail.com>
+d7acbc69546	Discussion	https://postgr.es/m/179542695016.3515577.15766019450284216645%40otcaix.iscas.ac.cn
+d7acbc69546	Discussion	https://postgr.es/m/CAN12%2BYJt9m4a%2BczjS-jaZiE1LW9R%3DFwDSegeZvMN0_tszyhKrw%40mail.gmail.com
+cdb9c0540f0	Note	Before this fix, there was one very long jump (no pun intended)
+cdb9c0540f0	Reported-by	Rui Zhao <zhaorui126@gmail.com>
+cdb9c0540f0	Co-authored-by	Rui Zhao <zhaorui126@gmail.com>
+cdb9c0540f0	Discussion	https://www.postgresql.org/message-id/CAHWVJhF3_3V3v+YcrvB6rV3JRK_vGUpQKL3N5SFmZtQo=2nMbw@mail.gmail.com
+cdb9c0540f0	Backpatch-through	15
+da13b11c83c	Author	Melanie Plageman <melanieplageman@gmail.com>
+da13b11c83c	Reviewed-by	Andres Freund <andres@anarazel.de>
+da13b11c83c	Reviewed-by	Nazir Bilal Yavuz <byavuz81@gmail.com>
+da13b11c83c	Reviewed-by	Chao Li <li.evan.chao@gmail.com>
+da13b11c83c	Discussion	https://postgr.es/m/vj24av4zwezb3ncbz74nu322ija3dqau65vedmof2bql6fx3eq%40tcvvjocotlri
+e86c181b76c	Co-authored-by	Rui Zhao <zhaorui126@gmail.com>
+e86c181b76c	Discussion	https://www.postgresql.org/message-id/CAHWVJhF3_3V3v+YcrvB6rV3JRK_vGUpQKL3N5SFmZtQo=2nMbw@mail.gmail.com
+b89cd7ce5c0	Bug	#19752
+b89cd7ce5c0	Reported-by	Mert Kul <mertkul669@gmail.com>
+b89cd7ce5c0	Suggested-by	Tom Lane <tgl@sss.pgh.pa.us>
+b89cd7ce5c0	Author	Andrey Rachitskiy <pl0h0yp1@gmail.com>
+b89cd7ce5c0	Co-authored-by	Matheus Alcantara <matheusssilv97@gmail.com>
+b89cd7ce5c0	Reviewed-by	Richard Guo <guofenglinux@gmail.com>
+b89cd7ce5c0	Discussion	https://postgr.es/m/19752-928339cd23b58a33@postgresql.org
+b89cd7ce5c0	Backpatch-through	18
+d0aa72bc0f3	Author	Richard Guo <guofenglinux@gmail.com>
+d0aa72bc0f3	Reviewed-by	Andrey Rachitskiy <pl0h0yp1@gmail.com>
+d0aa72bc0f3	Reviewed-by	Matheus Alcantara <matheusssilv97@gmail.com>
+d0aa72bc0f3	Discussion	https://postgr.es/m/19752-928339cd23b58a33@postgresql.org
+d0aa72bc0f3	Backpatch-through	18
+2bccda98aca	ERROR	postgres does not know where to find
+2bccda98aca	Author	Chuanwen Hu <463945512@qq.com>
+2bccda98aca	Discussion	https://postgr.es/m/tencent_989766A3F9C75C09982B76B1D88B23CF9708@qq.com
+72d05da5902	Author	Zhijie Hou <houzhijie22@gmail.com>
+72d05da5902	Reviewed-by	Shveta Malik <shveta.malik@gmail.com>
+72d05da5902	Reviewed-by	Shlok Kyal <shlok.kyal.oss@gmail.com>
+72d05da5902	Reviewed-by	Nisha Moond <nisha.moond412@gmail.com>
+72d05da5902	Reviewed-by	Amit Kapila <amit.kapila16@gmail.com>
+72d05da5902	Discussion	https://postgr.es/m/05160475-0eb3-44ad-a811-d1d7db32eed4@gmail.com
+72d05da5902	Backpatch-through	15
+8f31a75c500	Author	Shihao Zhong <zhong950419@gmail.com>
+8f31a75c500	Discussion	https://postgr.es/m/CAPsneqrNPWd8gQyip+=v7AO2wizN5TC=hsUzm5WxDxyep5X0+w@mail.gmail.com
+8f31a75c500	Backpatch-through	15
+a8115800a1b	Author	Shveta Malik <shveta.malik@gmail.com>
+a8115800a1b	Reviewed-by	Amit Kapila <amit.kapila16@gmail.com>
+a8115800a1b	Discussion	https://postgr.es/m/CALDaNm0iQbdLciWdOMvoz-Acfu8dMH1--9-9RJ0+rX87e4ei8w@mail.gmail.com
+a8115800a1b	Backpatch-through	19
+f4b9d6ebb18	hazards	they must save the page's LSN as amgetbatch unlocks it, and
+f4b9d6ebb18	Author	Tomas Vondra <tomas@vondra.me>
+f4b9d6ebb18	Author	Peter Geoghegan <pg@bowt.ie>
+f4b9d6ebb18	Reviewed-by	Andres Freund <andres@anarazel.de>
+f4b9d6ebb18	Reviewed-by	Thomas Munro <thomas.munro@gmail.com>
+f4b9d6ebb18	Reviewed-by	Rui Zhao <zhaorui126@gmail.com>
+f4b9d6ebb18	Discussion	https://postgr.es/m/efac3238-6f34-41ea-a393-26cc0441b506%40vondra.me

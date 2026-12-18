@@ -5763,6 +5763,8 @@ Canonical: merryok <merryok(at)163(dot)com>
 
 Canonical: Mert Alev <mert(at)futo(dot)org>
 
+Canonical: Mert Kul <mertkul669(at)gmail(dot)com>
+
 Canonical: Metin Doslu <metin(at)citusdata(dot)com>
 
 Canonical: Mi cro <micro6947(at)gmail(dot)com>
@@ -9206,6 +9208,8 @@ Canonical: <wanghaitao0125(at)zju(dot)edu(dot)cn>
 
 Canonical: wanghongyan <wanghongyan2025(at)iscas(dot)ac(dot)cn>
 Alternate: 王红岩 <wanghongyan2025(at)iscas(dot)ac(dot)cn>
+
+Canonical: <wangyang25(at)otcaix(dot)iscas(dot)ac(dot)cn>
 
 Canonical: <wangyukun(at)fujitsu(dot)com>
 
