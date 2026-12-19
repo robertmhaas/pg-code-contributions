@@ -12805,3 +12805,15 @@ f4b9d6ebb18	Reviewed-by	Andres Freund <andres@anarazel.de>
 f4b9d6ebb18	Reviewed-by	Thomas Munro <thomas.munro@gmail.com>
 f4b9d6ebb18	Reviewed-by	Rui Zhao <zhaorui126@gmail.com>
 f4b9d6ebb18	Discussion	https://postgr.es/m/efac3238-6f34-41ea-a393-26cc0441b506%40vondra.me
+d1381d4e831	Author	Peter Geoghegan <pg@bowt.ie>
+d1381d4e831	Suggested-by	Andres Freund <andres@anarazel.de>
+d1381d4e831	Reviewed-by	Andres Freund <andres@anarazel.de>
+d1381d4e831	Reviewed-by	Rui Zhao <zhaorui126@gmail.com>
+d1381d4e831	Discussion	https://postgr.es/m/CAH2-Wz=D4Lru9BkvqaRnFRPDaZbfTOdWcxw13zyG6GVFTtz_vw@mail.gmail.com
+0052a0b245d	Author	Peter Geoghegan <pg@bowt.ie>
+0052a0b245d	Reviewed-by	Tomas Vondra <tomas@vondra.me>
+0052a0b245d	Reviewed-by	Andres Freund <andres@anarazel.de>
+0052a0b245d	Reviewed-by	Rui Zhao <zhaorui126@gmail.com>
+0052a0b245d	Discussion	https://postgr.es/m/CAH2-WzmYqhacBH161peAWb5eF=Ja7CFAQ+0jSEMq=qnfLVTOOg@mail.gmail.com
+b2cf8349454	Reported-by	Tom Lane <tgl@sss.pgh.pa.us>
+b2cf8349454	Discussion	https://www.postgresql.org/message-id/flat/70b86618-4038-4b19-8847-1a400d99d477%40eisentraut.org
